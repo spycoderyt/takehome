@@ -1,0 +1,29 @@
+{
+  "case_id": "001",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "55.133.250.221",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 07:58:01",
+    "stage3_timestamp": "Dec 10 08:28:24",
+    "reasoning": "Found multiple failed attempts from 55.133.250.221, then Accepted password for ubuntu at 07:58:01, followed by lateral movement from internal IP 192.168.2.10 at 08:28:24"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.74,
+    "prompt_tokens": 247854,
+    "completion_tokens": 163,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"55.133.250.221\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 07:58:01\",\n  \"stage3_timestamp\": \"Dec 10 08:28:24\",\n  \"reasoning\": \"Found multiple failed attempts from 55.133.250.221, then Accepted password for ubuntu at 07:58:01, followed by lateral movement from internal IP 192.168.2.10 at 08:28:24\"\n}\n```"
+  }
+}

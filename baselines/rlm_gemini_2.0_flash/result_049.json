@@ -1,0 +1,32 @@
+{
+  "case_id": "049",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "23.222.219.85",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:00:20",
+    "stage3_timestamp": "Dec 10 06:00:23",
+    "reasoning": "Found all three stages of kill chain."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 10.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 49754,
+    "total_output_tokens": 1252,
+    "total_cost": 0.0054762000000000005,
+    "raw_response": "{'attacker_ip': '23.222.219.85', 'compromised_user': 'git', 'stage2_timestamp': 'Dec 10 06:00:20', 'stage3_timestamp': 'Dec 10 06:00:23', 'reasoning': 'Found all three stages of kill chain.'}"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "055",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 18.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 96335,
+    "total_output_tokens": 2535,
+    "total_cost": 0.0106475,
+    "raw_response": "None"
+  }
+}

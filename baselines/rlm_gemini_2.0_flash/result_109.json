@@ -1,0 +1,33 @@
+{
+  "case_id": "109",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "37.61.9.213",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:32:42",
+    "stage3_timestamp": "Dec 10 07:32:57",
+    "reasoning": "Found all three stages of the attack kill chain."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 7.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11421,
+    "total_output_tokens": 1203,
+    "total_cost": 0.0016233000000000003,
+    "raw_response": "{'attacker_ip': '37.61.9.213', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 07:32:42', 'stage3_timestamp': 'Dec 10 07:32:57', 'reasoning': 'Found all three stages of the attack kill chain.'}"
+  }
+}

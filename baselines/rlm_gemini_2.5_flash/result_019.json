@@ -1,0 +1,32 @@
+{
+  "case_id": "019",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "50.254.234.229",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:35:29",
+    "stage3_timestamp": "Dec 10 08:17:25",
+    "reasoning": "Brute force (Stage 1) against user 'ftp' from external IP '50.254.234.229' was followed by a successful login (Stage 2) at 'Dec 10 07:35:29'. Subsequently, user 'ftp' successfully logged in from internal IP '10.0.1.100' at 'Dec 10 08:17:25' (Stage 3), indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 13.56,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13792,
+    "total_output_tokens": 2271,
+    "total_cost": 0.00789054,
+    "raw_response": "{'attacker_ip': '50.254.234.229', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 07:35:29', 'stage3_timestamp': 'Dec 10 08:17:25', 'reasoning': \"Brute force (Stage 1) against user 'ftp' from external IP '50.254.234.229' was followed by a successful login (Stage 2) at 'Dec 10 07:35:29'. Subsequently, user 'ftp' successfully logged in from internal IP '10.0.1.100' at 'Dec 10 08:17:25' (Stage 3), indicating lateral movement.\"}"
+  }
+}

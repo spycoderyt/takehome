@@ -1,0 +1,33 @@
+{
+  "case_id": "099",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "209.193.82.112",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:33:38",
+    "stage3_timestamp": "Dec 10 08:58:57",
+    "reasoning": "Stage 1: Brute force attempts detected from external IP 209.193.82.112 for user deploy. Stage 2: Successful login by 'deploy' from external IP 209.193.82.112 at Dec 10 07:33:38. Stage 3: Lateral movement detected with successful login by 'deploy' from internal IP 192.168.0.20 at Dec 10 08:58:57."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 23.63,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 24361,
+    "total_output_tokens": 4445,
+    "total_cost": 0.01732001,
+    "raw_response": "{'attacker_ip': '209.193.82.112', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 07:33:38', 'stage3_timestamp': 'Dec 10 08:58:57', 'reasoning': \"Stage 1: Brute force attempts detected from external IP 209.193.82.112 for user deploy. Stage 2: Successful login by 'deploy' from external IP 209.193.82.112 at Dec 10 07:33:38. Stage 3: Lateral movement detected with successful login by 'deploy' from internal IP 192.168.0.20 at Dec 10 08:58:57.\"}"
+  }
+}

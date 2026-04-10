@@ -1,0 +1,32 @@
+{
+  "case_id": "109",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "37.61.9.213",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:32:42",
+    "stage3_timestamp": "Dec 10 07:30:03",
+    "reasoning": "The SSH attack began with a brute-force attempt from 37.61.9.213, leading to the compromise of the 'deploy' account at Dec 10 07:32:42. Subsequently, the compromised 'deploy' account was used for lateral movement to an internal IP at Dec 10 07:30:03."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 7.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 21268,
+    "total_output_tokens": 665,
+    "total_cost": 0.00476456,
+    "raw_response": "{'attacker_ip': '37.61.9.213', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 07:32:42', 'stage3_timestamp': 'Dec 10 07:30:03', 'reasoning': \"The SSH attack began with a brute-force attempt from 37.61.9.213, leading to the compromise of the 'deploy' account at Dec 10 07:32:42. Subsequently, the compromised 'deploy' account was used for lateral movement to an internal IP at Dec 10 07:30:03.\"}"
+  }
+}

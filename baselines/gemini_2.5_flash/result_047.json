@@ -1,0 +1,29 @@
+{
+  "case_id": "047",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "113.136.126.145",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:26",
+    "stage3_timestamp": "Dec 10 06:00:28",
+    "reasoning": "Stage 1: Multiple 'Failed password' attempts from 113.136.126.145 for user 'test' between 06:00:03 and 06:00:24. Stage 2: Successful 'Accepted password' for user 'test' from the external IP 113.136.126.145 at 06:00:26. Stage 3: A new 'Accepted password' session for user 'test' from an internal IP 10.0.1.155 at 06:00:28, indicating lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 2.28,
+    "prompt_tokens": 29754,
+    "completion_tokens": 242,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"113.136.126.145\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 06:00:26\",\n  \"stage3_timestamp\": \"Dec 10 06:00:28\",\n  \"reasoning\": \"Stage 1: Multiple 'Failed password' attempts from 113.136.126.145 for user 'test' between 06:00:03 and 06:00:24. Stage 2: Successful 'Accepted password' for user 'test' from the external IP 113.136.126.145 at 06:00:26. Stage 3: A new 'Accepted password' session for user 'test' from an internal IP 10.0.1.155 at 06:00:28, indicating lateral movement from the compromised host.\"\n}\n```"
+  }
+}

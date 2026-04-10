@@ -1,0 +1,32 @@
+{
+  "case_id": "004",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "33.59.131.125",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:21:03",
+    "stage3_timestamp": "Dec 10 06:00:16",
+    "reasoning": "The attack started with a brute-force attempt from IP 33.59.131.125, which eventually led to a successful login as user 'ftp' at Dec 10 06:21:03. Subsequently, lateral movement was detected for user 'ftp' at Dec 10 06:00:16."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 9.05,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14727,
+    "total_output_tokens": 1007,
+    "total_cost": 0.00474077,
+    "raw_response": "{'attacker_ip': '33.59.131.125', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 06:21:03', 'stage3_timestamp': 'Dec 10 06:00:16', 'reasoning': \"The attack started with a brute-force attempt from IP 33.59.131.125, which eventually led to a successful login as user 'ftp' at Dec 10 06:21:03. Subsequently, lateral movement was detected for user 'ftp' at Dec 10 06:00:16.\"}"
+  }
+}

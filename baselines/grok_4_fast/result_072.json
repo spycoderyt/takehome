@@ -1,0 +1,29 @@
+{
+  "case_id": "072",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "140.58.252.114",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:33:56",
+    "stage3_timestamp": "Dec 10 07:34:09",
+    "reasoning": "Found multiple Failed password for invalid user deploy from 140.58.252.114 (7+ attempts immediately prior), then Accepted password for deploy at 07:33:56, followed by lateral movement with Accepted password for deploy from internal IP 192.168.1.254 at 07:34:09"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 35.24,
+    "prompt_tokens": 182215,
+    "completion_tokens": 2861,
+    "raw_response": "{\n  \"attacker_ip\": \"140.58.252.114\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 07:33:56\",\n  \"stage3_timestamp\": \"Dec 10 07:34:09\",\n  \"reasoning\": \"Found multiple Failed password for invalid user deploy from 140.58.252.114 (7+ attempts immediately prior), then Accepted password for deploy at 07:33:56, followed by lateral movement with Accepted password for deploy from internal IP 192.168.1.254 at 07:34:09\"\n}"
+  }
+}

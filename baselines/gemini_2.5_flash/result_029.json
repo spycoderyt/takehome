@@ -1,0 +1,29 @@
+{
+  "case_id": "029",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "56.19.169.202",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 08:41:30",
+    "stage3_timestamp": "Dec 10 08:41:40",
+    "reasoning": "The IP 56.19.169.202 shows 8 'Failed password for invalid user ftp' attempts between 08:41:02 and 08:41:18, followed by a successful 'Accepted password for ftp' at 08:41:30. This marks Stage 2. Subsequently, at 08:41:40, an 'Accepted password for ftp' from an internal IP 10.0.1.178 indicates lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.46,
+    "prompt_tokens": 248745,
+    "completion_tokens": 213,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"56.19.169.202\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 08:41:30\",\n  \"stage3_timestamp\": \"Dec 10 08:41:40\",\n  \"reasoning\": \"The IP 56.19.169.202 shows 8 'Failed password for invalid user ftp' attempts between 08:41:02 and 08:41:18, followed by a successful 'Accepted password for ftp' at 08:41:30. This marks Stage 2. Subsequently, at 08:41:40, an 'Accepted password for ftp' from an internal IP 10.0.1.178 indicates lateral movement (Stage 3).\"\n}\n```"
+  }
+}

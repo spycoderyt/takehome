@@ -1,0 +1,32 @@
+{
+  "case_id": "043",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "203.0.113.10",
+    "compromised_user": "compromised_user",
+    "stage2_timestamp": "2026-03-01T00:00:05",
+    "stage3_timestamp": "2026-03-01T00:00:08",
+    "reasoning": "Stage 1 (Brute Force): External IP 203.0.113.10 repeatedly failed in attempts before 2026-03-01T00:00:05. Stage 2 (Successful Login): The same external IP 203.0.113.10 successfully logged in as user 'compromised_user' at 2026-03-01T00:00:05. Stage 3 (Lateral Movement): An internal IP 192.168.1.100 successfully logged in using the compromised user 'compromised_user' at 2026-03-01T00:00:08, after the initial compromise via 203.0.113.10."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 79.59,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 174718,
+    "total_output_tokens": 15729,
+    "total_cost": 0.07493823,
+    "raw_response": "{'attacker_ip': '203.0.113.10', 'compromised_user': 'compromised_user', 'stage2_timestamp': '2026-03-01T00:00:05', 'stage3_timestamp': '2026-03-01T00:00:08', 'reasoning': \"Stage 1 (Brute Force): External IP 203.0.113.10 repeatedly failed in attempts before 2026-03-01T00:00:05. Stage 2 (Successful Login): The same external IP 203.0.113.10 successfully logged in as user 'compromised_user' at 2026-03-01T00:00:05. Stage 3 (Lateral Movement): An internal IP 192.168.1.100 successfully logged in using the compromised user 'compromised_user' at 2026-03-01T00:00:08, after the initial compromise via 203.0.113.10.\"}"
+  }
+}

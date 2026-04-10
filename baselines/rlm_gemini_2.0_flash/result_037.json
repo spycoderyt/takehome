@@ -1,0 +1,32 @@
+{
+  "case_id": "037",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "50.210.241.246",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:00:17",
+    "stage3_timestamp": "Dec 10 06:00:20",
+    "reasoning": "Found all 3 stages"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 15.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 23043,
+    "total_output_tokens": 2093,
+    "total_cost": 0.0031414999999999998,
+    "raw_response": "{'attacker_ip': '50.210.241.246', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:00:17', 'stage3_timestamp': 'Dec 10 06:00:20', 'reasoning': 'Found all 3 stages'}"
+  }
+}

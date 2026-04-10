@@ -1,0 +1,26 @@
+{
+  "case_id": "033",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "absolute",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 30.08,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 31233,
+    "total_output_tokens": 4505,
+    "total_cost": 0.01624193,
+    "raw_response": "3-Stage Attack Kill Chain Analysis:\n\nStage 1: Brute Force Attack\n  Description: Repeated \"Failed password\" attempts from an external IP address, indicating an adversary attempting to guess credentials.\n  Details: Detected from external IP 211.99.171.237 with 8 failed password attempts. (IP: 211.99.171.237, Attempts: 8)\n\nStage 2: Successful Authentication (Initial Access)\n  Description: A successful login by a user from the previously identified brute-force IP, indicating the adversary has gained initial access to the system.\n  Details: Successful login occurred for user 'test' from IP 211.99.171.237 at Dec 10 06:00:22.\n  Log Entry: 'Dec 10 06:00:22 LabSZ sshd[38370]: Accepted password for test from 211.99.171.237 port 47188 ssh2'\n\nStage 3: Session Established / Post-Exploitation Potential\n  Description: The successful authentication leads to the establishment of an active session for the attacker, enabling them to execute commands and conduct further post-exploitation activities. While no explicit \"session opened\" in a distinct log line beyond the 'Accepted password' was found, the successful login itself signifies a session has been successfully established for the attacker. The adversary now has a foothold in the system.\n  Details: The successful login by user 'test' from IP 211.99.171.237, as detailed in Stage 2, marks the point where the attacker established a session and gained initial control over the system, allowing for subsequent post-exploitation actions."
+  }
+}

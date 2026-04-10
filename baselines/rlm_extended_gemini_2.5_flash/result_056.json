@@ -1,0 +1,32 @@
+{
+  "case_id": "056",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "156.145.41.82",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:00:17",
+    "stage3_timestamp": "Dec 10 06:00:18",
+    "reasoning": "An attacker from IP 156.145.41.82 brute-forced the system, successfully logging in as user 'deploy' at Dec 10 06:00:17. Subsequently, the compromised user 'deploy' initiated lateral movement to an internal IP 10.0.0.157 at Dec 10 06:00:18."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.05,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 22240,
+    "total_output_tokens": 856,
+    "total_cost": 0.00498529,
+    "raw_response": "{'attacker_ip': '156.145.41.82', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:00:17', 'stage3_timestamp': 'Dec 10 06:00:18', 'reasoning': \"An attacker from IP 156.145.41.82 brute-forced the system, successfully logging in as user 'deploy' at Dec 10 06:00:17. Subsequently, the compromised user 'deploy' initiated lateral movement to an internal IP 10.0.0.157 at Dec 10 06:00:18.\"}"
+  }
+}

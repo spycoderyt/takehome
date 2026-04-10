@@ -1,0 +1,30 @@
+{
+  "case_id": "092",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "33.30.185.214",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:03:35",
+    "stage3_timestamp": "Dec 10 07:34:42",
+    "reasoning": "The IP 33.30.185.214 shows 8 failed password attempts for user 'user' between 06:03:01 and 06:03:17, followed by an 'Accepted password' for 'oracle' from an internal IP 10.0.0.25 at 06:03:35. This indicates the attacker successfully gained initial access. Later, at 07:34:42, there's an 'Accepted password' for 'user' from an internal IP 128.130.73.187, indicating lateral movement from a compromised internal host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.3833,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 9.7,
+    "prompt_tokens": 248798,
+    "completion_tokens": 240,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"33.30.185.214\",\n  \"compromised_user\": \"user\",\n  \"stage2_timestamp\": \"Dec 10 06:03:35\",\n  \"stage3_timestamp\": \"Dec 10 07:34:42\",\n  \"reasoning\": \"The IP 33.30.185.214 shows 8 failed password attempts for user 'user' between 06:03:01 and 06:03:17, followed by an 'Accepted password' for 'oracle' from an internal IP 10.0.0.25 at 06:03:35. This indicates the attacker successfully gained initial access. Later, at 07:34:42, there's an 'Accepted password' for 'user' from an internal IP 128.130.73.187, indicating lateral movement from a compromised internal host.\"\n}\n```"
+  }
+}

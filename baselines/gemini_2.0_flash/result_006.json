@@ -1,0 +1,29 @@
+{
+  "case_id": "006",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "71.26.234.222",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:27:17",
+    "stage3_timestamp": "Dec 10 06:27:28",
+    "reasoning": "Found 2 failed attempts from 71.26.234.222, then Accepted password at 06:27:17, followed by lateral movement from internal IP 172.16.0.113 at 06:27:28"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.3667
+  },
+  "usage": {
+    "wall_clock_s": 4.71,
+    "prompt_tokens": 247403,
+    "completion_tokens": 160,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"71.26.234.222\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 06:27:17\",\n  \"stage3_timestamp\": \"Dec 10 06:27:28\",\n  \"reasoning\": \"Found 2 failed attempts from 71.26.234.222, then Accepted password at 06:27:17, followed by lateral movement from internal IP 172.16.0.113 at 06:27:28\"\n}\n```"
+  }
+}

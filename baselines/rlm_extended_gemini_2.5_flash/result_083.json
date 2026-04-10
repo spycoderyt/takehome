@@ -1,0 +1,32 @@
+{
+  "case_id": "083",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "129.143.251.194",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:34:14",
+    "stage3_timestamp": "Dec 10 07:34:25",
+    "reasoning": "Attacker IP: 129.143.251.194 identified from brute force candidates. Compromised user: admin from brute force. Stage 2 (initial successful login) at Dec 10 07:34:14 identified from successful logins for the attacker IP. Stage 3 (first lateral movement) at Dec 10 07:34:25 identified as the first lateral movement by admin AFTER Stage 2."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 14.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 31664,
+    "total_output_tokens": 1744,
+    "total_cost": 0.00893413,
+    "raw_response": "{'attacker_ip': '129.143.251.194', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 07:34:14', 'stage3_timestamp': 'Dec 10 07:34:25', 'reasoning': 'Attacker IP: 129.143.251.194 identified from brute force candidates. Compromised user: admin from brute force. Stage 2 (initial successful login) at Dec 10 07:34:14 identified from successful logins for the attacker IP. Stage 3 (first lateral movement) at Dec 10 07:34:25 identified as the first lateral movement by admin AFTER Stage 2.'}"
+  }
+}

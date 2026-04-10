@@ -1,0 +1,29 @@
+{
+  "case_id": "018",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "209.146.85.154",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:04:38",
+    "stage3_timestamp": "Dec 10 06:16:40",
+    "reasoning": "Found 8 failed attempts from 209.146.85.154, then Accepted password for admin from 192.168.2.10 port 41302 ssh2 at Dec 10 06:04:38, followed by lateral movement from internal IP 192.168.0.40 at Dec 10 06:16:40"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.04,
+    "prompt_tokens": 242539,
+    "completion_tokens": 182,
+    "raw_response": "{\n  \"attacker_ip\": \"209.146.85.154\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:04:38\",\n  \"stage3_timestamp\": \"Dec 10 06:16:40\",\n  \"reasoning\": \"Found 8 failed attempts from 209.146.85.154, then Accepted password for admin from 192.168.2.10 port 41302 ssh2 at Dec 10 06:04:38, followed by lateral movement from internal IP 192.168.0.40 at Dec 10 06:16:40\"\n}"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "065",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "52.1.63.219",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Found 8 failed attempts from 52.1.63.219, then Accepted password at 06:00:22, followed by lateral movement from internal IP 10.0.1.143 at 06:00:26"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 5.61,
+    "prompt_tokens": 58484,
+    "completion_tokens": 588,
+    "raw_response": "{\n  \"attacker_ip\": \"52.1.63.219\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 06:00:22\",\n  \"stage3_timestamp\": \"Dec 10 06:00:26\",\n  \"reasoning\": \"Found 8 failed attempts from 52.1.63.219, then Accepted password at 06:00:22, followed by lateral movement from internal IP 10.0.1.143 at 06:00:26\"\n}"
+  }
+}

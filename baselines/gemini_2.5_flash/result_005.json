@@ -1,0 +1,29 @@
+{
+  "case_id": "005",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "64.155.145.167",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:17:33",
+    "stage3_timestamp": "Dec 10 06:17:52",
+    "reasoning": "The IP 64.155.145.167 shows 8 'Failed password' attempts for user 'git' between 06:17:07 and 06:17:23. At 06:17:33, the same IP successfully authenticates as 'git' (Stage 2). Subsequently, at 06:17:52, an internal IP 172.16.0.128 successfully authenticates as 'git', indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.39,
+    "prompt_tokens": 247674,
+    "completion_tokens": 213,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"64.155.145.167\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 06:17:33\",\n  \"stage3_timestamp\": \"Dec 10 06:17:52\",\n  \"reasoning\": \"The IP 64.155.145.167 shows 8 'Failed password' attempts for user 'git' between 06:17:07 and 06:17:23. At 06:17:33, the same IP successfully authenticates as 'git' (Stage 2). Subsequently, at 06:17:52, an internal IP 172.16.0.128 successfully authenticates as 'git', indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

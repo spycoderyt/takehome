@@ -1,0 +1,33 @@
+{
+  "case_id": "089",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "165.205.117.211",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:44",
+    "stage3_timestamp": "Dec 10 07:33:56",
+    "reasoning": "Stage 1: Brute force attack detected from external IP 165.205.117.211 with multiple 'Failed password' attempts.\nStage 2: Successful login ('Accepted password') by compromised user 'guest' from external IP 165.205.117.211 at Dec 10 07:33:44.\nStage 3: Lateral movement detected with successful login ('Accepted password') by the same compromised user 'guest' from internal IP 10.0.1.45 at Dec 10 07:33:56."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 29.2,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 29755,
+    "total_output_tokens": 5203,
+    "total_cost": 0.019186750000000002,
+    "raw_response": "{'attacker_ip': '165.205.117.211', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 07:33:44', 'stage3_timestamp': 'Dec 10 07:33:56', 'reasoning': \"Stage 1: Brute force attack detected from external IP 165.205.117.211 with multiple 'Failed password' attempts.\\nStage 2: Successful login ('Accepted password') by compromised user 'guest' from external IP 165.205.117.211 at Dec 10 07:33:44.\\nStage 3: Lateral movement detected with successful login ('Accepted password') by the same compromised user 'guest' from internal IP 10.0.1.45 at Dec 10 07:33:56.\"}"
+  }
+}

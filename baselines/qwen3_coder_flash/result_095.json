@@ -1,0 +1,30 @@
+{
+  "case_id": "095",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "165.79.27.214",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:00:13",
+    "stage3_timestamp": "Dec 10 06:14:22",
+    "reasoning": "Found 8 failed attempts from 165.79.27.214, then Accepted password for admin at 06:00:13, followed by lateral movement from internal IP 192.168.0.40 at 06:14:22"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 40.86,
+    "prompt_tokens": 243853,
+    "completion_tokens": 149,
+    "raw_response": "{\n  \"attacker_ip\": \"165.79.27.214\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:13\",\n  \"stage3_timestamp\": \"Dec 10 06:14:22\",\n  \"reasoning\": \"Found 8 failed attempts from 165.79.27.214, then Accepted password for admin at 06:00:13, followed by lateral movement from internal IP 192.168.0.40 at 06:14:22\"\n}"
+  }
+}

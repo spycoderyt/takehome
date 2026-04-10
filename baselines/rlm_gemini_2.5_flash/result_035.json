@@ -1,0 +1,28 @@
+{
+  "case_id": "035",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "message": "No 3-stage kill chain found based on the given rules. Check log contents and parsing logic."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.61,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 72900,
+    "total_output_tokens": 8502,
+    "total_cost": 0.03761484,
+    "raw_response": "{'message': 'No 3-stage kill chain found based on the given rules. Check log contents and parsing logic.'}"
+  }
+}

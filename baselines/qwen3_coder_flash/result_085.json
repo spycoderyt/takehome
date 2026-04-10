@@ -1,0 +1,30 @@
+{
+  "case_id": "085",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "80.105.73.155",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:04:43",
+    "stage3_timestamp": "Dec 10 06:11:23",
+    "reasoning": "Found 80.105.73.155 with multiple 'Failed password' attempts before 'Accepted password for admin from 10.0.1.100 port 45323' (Stage 2). Then found 'Accepted password for deploy from 10.0.0.25 port 36275' from internal IP 10.0.0.25 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.1,
+    "prompt_tokens": 242982,
+    "completion_tokens": 179,
+    "raw_response": "{\n  \"attacker_ip\": \"80.105.73.155\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:04:43\",\n  \"stage3_timestamp\": \"Dec 10 06:11:23\",\n  \"reasoning\": \"Found 80.105.73.155 with multiple 'Failed password' attempts before 'Accepted password for admin from 10.0.1.100 port 45323' (Stage 2). Then found 'Accepted password for deploy from 10.0.0.25 port 36275' from internal IP 10.0.0.25 (Stage 3).\"\n}"
+  }
+}

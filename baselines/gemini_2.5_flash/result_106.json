@@ -1,0 +1,30 @@
+{
+  "case_id": "106",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "208.79.253.227",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:09:45",
+    "stage3_timestamp": "Dec 10 06:09:45",
+    "reasoning": "The IP 208.79.253.227 shows numerous 'Failed password' attempts for user 'test' before a successful 'Accepted password' for 'test' from an internal IP 192.168.0.20 at 06:09:45. This indicates initial access and lateral movement in the same log entry."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 3.91,
+    "prompt_tokens": 248990,
+    "completion_tokens": 176,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"208.79.253.227\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 06:09:45\",\n  \"stage3_timestamp\": \"Dec 10 06:09:45\",\n  \"reasoning\": \"The IP 208.79.253.227 shows numerous 'Failed password' attempts for user 'test' before a successful 'Accepted password' for 'test' from an internal IP 192.168.0.20 at 06:09:45. This indicates initial access and lateral movement in the same log entry.\"\n}\n```"
+  }
+}

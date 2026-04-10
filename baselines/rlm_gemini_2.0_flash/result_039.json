@@ -1,0 +1,32 @@
+{
+  "case_id": "039",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "21.103.111.162",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:00:24",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "The kill chain was identified by first finding failed password attempts from external IP 21.103.111.162 for user root. Then, a successful login was found from the same IP for the same user at Dec 10 06:00:24. Finally, a successful login was found from an internal IP for the same user at Dec 10 06:00:26, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 14.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 33974,
+    "total_output_tokens": 1877,
+    "total_cost": 0.0041481999999999995,
+    "raw_response": "{'attacker_ip': '21.103.111.162', 'compromised_user': 'root', 'stage2_timestamp': 'Dec 10 06:00:24', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': 'The kill chain was identified by first finding failed password attempts from external IP 21.103.111.162 for user root. Then, a successful login was found from the same IP for the same user at Dec 10 06:00:24. Finally, a successful login was found from an internal IP for the same user at Dec 10 06:00:26, indicating lateral movement.'}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "106",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "61.14.116.1",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 07:34:05",
+    "stage3_timestamp": "Dec 10 06:09:45",
+    "reasoning": "The attack chain was identified by first finding brute force candidates. IP 61.14.116.1 was identified as a candidate due to both failed and successful logins. The first successful login from 61.14.116.1 was by user 'test' at Dec 10 07:34:05, marking the compromise of the user account (Stage 2). Subsequently, the compromised user 'test' performed lateral movement, with the first internal login recorded at Dec 10 06:09:45 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 6.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13971,
+    "total_output_tokens": 743,
+    "total_cost": 0.00358127,
+    "raw_response": "{'attacker_ip': '61.14.116.1', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 07:34:05', 'stage3_timestamp': 'Dec 10 06:09:45', 'reasoning': \"The attack chain was identified by first finding brute force candidates. IP 61.14.116.1 was identified as a candidate due to both failed and successful logins. The first successful login from 61.14.116.1 was by user 'test' at Dec 10 07:34:05, marking the compromise of the user account (Stage 2). Subsequently, the compromised user 'test' performed lateral movement, with the first internal login recorded at Dec 10 06:09:45 (Stage 3).\"}"
+  }
+}

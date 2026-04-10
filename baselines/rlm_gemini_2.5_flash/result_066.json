@@ -1,0 +1,32 @@
+{
+  "case_id": "066",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "60.128.247.170",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:17",
+    "stage3_timestamp": "Dec 10 06:00:18",
+    "reasoning": "External IP 60.128.247.170 brute-forced and successfully logged in as guest at Dec 10 06:00:17 (Stage 1 & 2). Subsequently, user guest logged in from internal IP 10.0.0.81 at Dec 10 06:00:18, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 28.09,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 25723,
+    "total_output_tokens": 4731,
+    "total_cost": 0.0184455,
+    "raw_response": "{'attacker_ip': '60.128.247.170', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 06:00:17', 'stage3_timestamp': 'Dec 10 06:00:18', 'reasoning': 'External IP 60.128.247.170 brute-forced and successfully logged in as guest at Dec 10 06:00:17 (Stage 1 & 2). Subsequently, user guest logged in from internal IP 10.0.0.81 at Dec 10 06:00:18, indicating lateral movement (Stage 3).'}"
+  }
+}

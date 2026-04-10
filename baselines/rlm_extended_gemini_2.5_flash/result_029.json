@@ -1,0 +1,32 @@
+{
+  "case_id": "029",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "56.19.169.202",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 08:41:30",
+    "stage3_timestamp": "Dec 10 06:02:00",
+    "reasoning": "The attacker IP 56.19.169.202 was identified as a brute-force candidate due to both failed and successful login attempts. The first successful login by user 'ftp' at Dec 10 08:41:30 marks the initial compromise (Stage 2). Lateral movement (Stage 3) was detected with the first internal login by 'ftp' at Dec 10 06:02:00."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 12.49,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 31325,
+    "total_output_tokens": 1547,
+    "total_cost": 0.008336689999999999,
+    "raw_response": "{'attacker_ip': '56.19.169.202', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 08:41:30', 'stage3_timestamp': 'Dec 10 06:02:00', 'reasoning': \"The attacker IP 56.19.169.202 was identified as a brute-force candidate due to both failed and successful login attempts. The first successful login by user 'ftp' at Dec 10 08:41:30 marks the initial compromise (Stage 2). Lateral movement (Stage 3) was detected with the first internal login by 'ftp' at Dec 10 06:02:00.\"}"
+  }
+}

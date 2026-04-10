@@ -1,0 +1,32 @@
+{
+  "case_id": "069",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "131.221.239.56",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Stage 1 & 2: External IP 131.221.239.56 brute-forced user 'guest' and succeeded at Dec 10 06:00:22.\nStage 3: Lateral movement detected for user 'guest' from internal IP 10.0.1.220 at Dec 10 06:00:26."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 12.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13001,
+    "total_output_tokens": 1963,
+    "total_cost": 0.00825781,
+    "raw_response": "{'attacker_ip': '131.221.239.56', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': \"Stage 1 & 2: External IP 131.221.239.56 brute-forced user 'guest' and succeeded at Dec 10 06:00:22.\\nStage 3: Lateral movement detected for user 'guest' from internal IP 10.0.1.220 at Dec 10 06:00:26.\"}"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "104",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "186.241.128.199",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 07:34:13",
+    "stage3_timestamp": "Dec 10 07:34:26",
+    "reasoning": "External IP 186.241.128.199 performed brute force attacks (Stage 1) and then successfully logged in as 'pi' at Dec 10 07:34:13 (Stage 2). Subsequently, the compromised user 'pi' logged in from an internal IP 172.16.0.181 at Dec 10 07:34:26 (Stage 3), indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 23.14,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 60199,
+    "total_output_tokens": 4240,
+    "total_cost": 0.0228709,
+    "raw_response": "{'attacker_ip': '186.241.128.199', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 07:34:13', 'stage3_timestamp': 'Dec 10 07:34:26', 'reasoning': \"External IP 186.241.128.199 performed brute force attacks (Stage 1) and then successfully logged in as 'pi' at Dec 10 07:34:13 (Stage 2). Subsequently, the compromised user 'pi' logged in from an internal IP 172.16.0.181 at Dec 10 07:34:26 (Stage 3), indicating lateral movement.\"}"
+  }
+}

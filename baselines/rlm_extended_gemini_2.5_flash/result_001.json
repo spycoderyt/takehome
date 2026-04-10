@@ -1,0 +1,32 @@
+{
+  "case_id": "001",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "184.128.120.182",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:19:13",
+    "stage3_timestamp": "Dec 10 06:15:01",
+    "reasoning": "The kill chain started with a brute-force attempt from 'attacker_ip', which resulted in a successful login for 'compromised_user' at 'stage2_timestamp'. This compromised user was then observed performing lateral movement to an internal IP at 'stage3_timestamp'."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 8.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 25826,
+    "total_output_tokens": 787,
+    "total_cost": 0.005075349999999999,
+    "raw_response": "{'attacker_ip': '184.128.120.182', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:19:13', 'stage3_timestamp': 'Dec 10 06:15:01', 'reasoning': \"The kill chain started with a brute-force attempt from 'attacker_ip', which resulted in a successful login for 'compromised_user' at 'stage2_timestamp'. This compromised user was then observed performing lateral movement to an internal IP at 'stage3_timestamp'.\"}"
+  }
+}

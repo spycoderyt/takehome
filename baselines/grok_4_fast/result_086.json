@@ -1,0 +1,30 @@
+{
+  "case_id": "086",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "140.179.235.252",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 09:07:14",
+    "stage3_timestamp": "Dec 10 09:07:15",
+    "reasoning": "Found multiple failed attempts for invalid user pi from 140.179.235.252 (e.g., bursts at 06:00, 06:11, 06:13, etc.), then Accepted password for pi from external IP 130.216.33.48 at 09:34:53 (after 8 failures from that IP), followed by lateral movement Accepted password for pi from internal IP 192.168.1.84 at 09:35:09"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 15.34,
+    "prompt_tokens": 181791,
+    "completion_tokens": 840,
+    "raw_response": "{\n  \"attacker_ip\": \"140.179.235.252\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 09:07:14\",\n  \"stage3_timestamp\": \"Dec 10 09:07:15\",\n  \"reasoning\": \"Found multiple failed attempts for invalid user pi from 140.179.235.252 (e.g., bursts at 06:00, 06:11, 06:13, etc.), then Accepted password for pi from external IP 130.216.33.48 at 09:34:53 (after 8 failures from that IP), followed by lateral movement Accepted password for pi from internal IP 192.168.1.84 at 09:35:09\"\n}"
+  }
+}

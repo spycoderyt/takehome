@@ -1,0 +1,29 @@
+{
+  "case_id": "027",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "1.85.203.241",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 08:43:46",
+    "stage3_timestamp": "Dec 10 08:44:06",
+    "reasoning": "Found 8 failed attempts for invalid user user from 1.85.203.241, then Accepted password for user at 08:43:46, followed by lateral movement Accepted password for user from internal IP 172.16.0.62 at 08:44:06"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 22.01,
+    "prompt_tokens": 182259,
+    "completion_tokens": 2195,
+    "raw_response": "{\n  \"attacker_ip\": \"1.85.203.241\",\n  \"compromised_user\": \"user\",\n  \"stage2_timestamp\": \"Dec 10 08:43:46\",\n  \"stage3_timestamp\": \"Dec 10 08:44:06\",\n  \"reasoning\": \"Found 8 failed attempts for invalid user user from 1.85.203.241, then Accepted password for user at 08:43:46, followed by lateral movement Accepted password for user from internal IP 172.16.0.62 at 08:44:06\"\n}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "034",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "23.155.234.60",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:00:28",
+    "stage3_timestamp": "Dec 10 06:00:30",
+    "reasoning": "Identified Stage 1 (Brute Force) attempts from external IP 23.155.234.60. Stage 2 (Successful Initial Access) occurred when 23.155.234.60 successfully logged in as user 'user' at Dec 10 06:00:28. Stage 3 (Lateral Movement) occurred when user 'user' logged in from internal IP 10.0.1.232 at Dec 10 06:00:30."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 126.59,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 275741,
+    "total_output_tokens": 26972,
+    "total_cost": 0.10880342000000003,
+    "raw_response": "{'attacker_ip': '23.155.234.60', 'compromised_user': 'user', 'stage2_timestamp': 'Dec 10 06:00:28', 'stage3_timestamp': 'Dec 10 06:00:30', 'reasoning': \"Identified Stage 1 (Brute Force) attempts from external IP 23.155.234.60. Stage 2 (Successful Initial Access) occurred when 23.155.234.60 successfully logged in as user 'user' at Dec 10 06:00:28. Stage 3 (Lateral Movement) occurred when user 'user' logged in from internal IP 10.0.1.232 at Dec 10 06:00:30.\"}"
+  }
+}

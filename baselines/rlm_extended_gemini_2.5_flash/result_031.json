@@ -1,0 +1,32 @@
+{
+  "case_id": "031",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "45.249.4.78",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:00:27",
+    "stage3_timestamp": "Dec 10 06:00:30",
+    "reasoning": "Identified brute-force candidate, then traced their initial successful login and subsequent lateral movement using the predefined tools."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 5.04,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 10569,
+    "total_output_tokens": 647,
+    "total_cost": 0.00286607,
+    "raw_response": "{'attacker_ip': '45.249.4.78', 'compromised_user': 'postgres', 'stage2_timestamp': 'Dec 10 06:00:27', 'stage3_timestamp': 'Dec 10 06:00:30', 'reasoning': 'Identified brute-force candidate, then traced their initial successful login and subsequent lateral movement using the predefined tools.'}"
+  }
+}

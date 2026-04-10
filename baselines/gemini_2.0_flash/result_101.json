@@ -1,0 +1,30 @@
+{
+  "case_id": "101",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "135.232.255.12",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:32:14",
+    "stage3_timestamp": "Dec 10 07:47:31",
+    "reasoning": "Found multiple failed attempts from 135.232.255.12, then Accepted password for ftp from 128.232.12.24 at 07:32:14, followed by lateral movement from internal IP 10.0.0.5 at 07:47:31"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.4833,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.97,
+    "prompt_tokens": 250430,
+    "completion_tokens": 174,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"135.232.255.12\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 07:32:14\",\n  \"stage3_timestamp\": \"Dec 10 07:47:31\",\n  \"reasoning\": \"Found multiple failed attempts from 135.232.255.12, then Accepted password for ftp from 128.232.12.24 at 07:32:14, followed by lateral movement from internal IP 10.0.0.5 at 07:47:31\"\n}\n```"
+  }
+}

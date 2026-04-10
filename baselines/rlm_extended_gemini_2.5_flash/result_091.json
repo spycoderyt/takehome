@@ -1,0 +1,32 @@
+{
+  "case_id": "091",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "148.136.164.135",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:33:27",
+    "stage3_timestamp": "Dec 10 06:45:56",
+    "reasoning": "An attacker from IP 148.136.164.135 performed a brute-force attack, successfully logging in as user 'deploy' at Dec 10 07:33:27 (Stage 2). This compromised user then engaged in lateral movement, logging into internal IP 10.0.0.5 at Dec 10 06:45:56 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 10.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 18678,
+    "total_output_tokens": 1061,
+    "total_cost": 0.00606404,
+    "raw_response": "{'attacker_ip': '148.136.164.135', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 07:33:27', 'stage3_timestamp': 'Dec 10 06:45:56', 'reasoning': \"An attacker from IP 148.136.164.135 performed a brute-force attack, successfully logging in as user 'deploy' at Dec 10 07:33:27 (Stage 2). This compromised user then engaged in lateral movement, logging into internal IP 10.0.0.5 at Dec 10 06:45:56 (Stage 3).\"}"
+  }
+}

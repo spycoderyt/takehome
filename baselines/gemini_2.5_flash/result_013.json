@@ -1,0 +1,29 @@
+{
+  "case_id": "013",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "21.76.169.54",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 07:48:58",
+    "stage3_timestamp": "Dec 10 07:49:05",
+    "reasoning": "The IP 21.76.169.54 made multiple failed login attempts for user 'root' between 07:48:36 and 07:48:45. It then successfully authenticated as 'root' at 07:48:58. Subsequently, at 07:49:05, a new SSH session was accepted for 'root' from an internal IP 172.16.0.157, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 4.93,
+    "prompt_tokens": 248312,
+    "completion_tokens": 203,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"21.76.169.54\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 07:48:58\",\n  \"stage3_timestamp\": \"Dec 10 07:49:05\",\n  \"reasoning\": \"The IP 21.76.169.54 made multiple failed login attempts for user 'root' between 07:48:36 and 07:48:45. It then successfully authenticated as 'root' at 07:48:58. Subsequently, at 07:49:05, a new SSH session was accepted for 'root' from an internal IP 172.16.0.157, indicating lateral movement.\"\n}\n```"
+  }
+}

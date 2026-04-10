@@ -1,0 +1,30 @@
+{
+  "case_id": "097",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "103.14.87.218",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:04:01",
+    "stage3_timestamp": "Dec 10 06:11:22",
+    "reasoning": "Stage 1: IP 103.14.87.218 has numerous 'Failed password' entries before successful authentication. Stage 2: Accepted password for admin from 10.0.2.50 (internal IP) at Dec 10 06:04:01, which is internal so it's Stage 2. Stage 3: Accepted password for deploy from 192.168.2.5 (internal IP) at Dec 10 06:11:22, which is internal so it's Stage 3."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 44.58,
+    "prompt_tokens": 243331,
+    "completion_tokens": 209,
+    "raw_response": "{\n  \"attacker_ip\": \"103.14.87.218\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:04:01\",\n  \"stage3_timestamp\": \"Dec 10 06:11:22\",\n  \"reasoning\": \"Stage 1: IP 103.14.87.218 has numerous 'Failed password' entries before successful authentication. Stage 2: Accepted password for admin from 10.0.2.50 (internal IP) at Dec 10 06:04:01, which is internal so it's Stage 2. Stage 3: Accepted password for deploy from 192.168.2.5 (internal IP) at Dec 10 06:11:22, which is internal so it's Stage 3.\"\n}"
+  }
+}

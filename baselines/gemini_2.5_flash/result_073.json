@@ -1,0 +1,29 @@
+{
+  "case_id": "073",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "48.245.172.246",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 07:34:05",
+    "stage3_timestamp": "Dec 10 07:34:16",
+    "reasoning": "The IP 48.245.172.246 made 8 failed login attempts for user 'test' between 07:33:46 and 07:34:01. It then successfully authenticated as 'test' at 07:34:05. Following this, at 07:34:16, a new SSH session was opened from an internal IP 192.168.1.40 for user 'test', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.39,
+    "prompt_tokens": 247594,
+    "completion_tokens": 209,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"48.245.172.246\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 07:34:05\",\n  \"stage3_timestamp\": \"Dec 10 07:34:16\",\n  \"reasoning\": \"The IP 48.245.172.246 made 8 failed login attempts for user 'test' between 07:33:46 and 07:34:01. It then successfully authenticated as 'test' at 07:34:05. Following this, at 07:34:16, a new SSH session was opened from an internal IP 192.168.1.40 for user 'test', indicating lateral movement.\"\n}\n```"
+  }
+}

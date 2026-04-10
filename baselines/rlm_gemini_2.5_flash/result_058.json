@@ -1,0 +1,28 @@
+{
+  "case_id": "058",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "status": "No logs to process."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 166.36,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 367685,
+    "total_output_tokens": 32549,
+    "total_cost": 0.12356321,
+    "raw_response": "{'status': 'No logs to process.'}"
+  }
+}

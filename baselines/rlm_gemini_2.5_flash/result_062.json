@@ -1,0 +1,32 @@
+{
+  "case_id": "062",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "15.180.165.198",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Stage 1: Brute force attempts from external IP 15.180.165.198 for user postgres, followed by Stage 2: Successful login via password for user postgres from attacker IP 15.180.165.198 at Dec 10 06:00:22. Stage 3: Lateral movement with user postgres from internal IP 172.16.0.140 at Dec 10 06:00:26, after the initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 14.09,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13831,
+    "total_output_tokens": 2396,
+    "total_cost": 0.00959039,
+    "raw_response": "{'attacker_ip': '15.180.165.198', 'compromised_user': 'postgres', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': 'Stage 1: Brute force attempts from external IP 15.180.165.198 for user postgres, followed by Stage 2: Successful login via password for user postgres from attacker IP 15.180.165.198 at Dec 10 06:00:22. Stage 3: Lateral movement with user postgres from internal IP 172.16.0.140 at Dec 10 06:00:26, after the initial compromise.'}"
+  }
+}

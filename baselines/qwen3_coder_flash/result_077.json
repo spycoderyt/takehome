@@ -1,0 +1,29 @@
+{
+  "case_id": "077",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "215.22.170.152",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:03:54",
+    "stage3_timestamp": "Dec 10 06:10:20",
+    "reasoning": "Found 8 failed attempts from 215.22.170.152, then Accepted password for root from 192.168.2.15 port 44432 ssh2 at 06:03:54 (Stage 2). Then from internal IP 192.168.0.10, accepted password for root from 10.0.0.25 port 34417 ssh2 at 06:10:20 (Stage 3)"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 43.07,
+    "prompt_tokens": 241038,
+    "completion_tokens": 204,
+    "raw_response": "{\n  \"attacker_ip\": \"215.22.170.152\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:03:54\",\n  \"stage3_timestamp\": \"Dec 10 06:10:20\",\n  \"reasoning\": \"Found 8 failed attempts from 215.22.170.152, then Accepted password for root from 192.168.2.15 port 44432 ssh2 at 06:03:54 (Stage 2). Then from internal IP 192.168.0.10, accepted password for root from 10.0.0.25 port 34417 ssh2 at 06:10:20 (Stage 3)\"\n}"
+  }
+}

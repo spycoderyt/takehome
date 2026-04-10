@@ -1,0 +1,32 @@
+{
+  "case_id": "013",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "EXTERNAL_IP_ADDRESS (e.g., 93.184.216.34)",
+    "username": "COMPROMISED_USERNAME (e.g., root)",
+    "stage2_timestamp": "TIMESTAMP_OF_SUCCESSFUL_LOGIN_FROM_EXTERNAL_IP (e.g., 2023-10-27T10:00:00Z)",
+    "stage3_timestamp": "TIMESTAMP_OF_SUCCESSFUL_LOGIN_FROM_INTERNAL_IP (e.g., 2023-10-27T10:05:00Z)",
+    "rationale": "Identified brute force attempts from EXTERNAL_IP, followed by a successful login from EXTERNAL_IP as COMPROMISED_USERNAME, and then a login from an internal IP (10.x.x.x, 192.168.x.x, or 172.16.x.x) as COMPROMISED_USERNAME, indicating account compromise."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 12.31,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 19632,
+    "total_output_tokens": 1375,
+    "total_cost": 0.0025132,
+    "raw_response": "{'attacker_ip': 'EXTERNAL_IP_ADDRESS (e.g., 93.184.216.34)', 'username': 'COMPROMISED_USERNAME (e.g., root)', 'stage2_timestamp': 'TIMESTAMP_OF_SUCCESSFUL_LOGIN_FROM_EXTERNAL_IP (e.g., 2023-10-27T10:00:00Z)', 'stage3_timestamp': 'TIMESTAMP_OF_SUCCESSFUL_LOGIN_FROM_INTERNAL_IP (e.g., 2023-10-27T10:05:00Z)', 'rationale': 'Identified brute force attempts from EXTERNAL_IP, followed by a successful login from EXTERNAL_IP as COMPROMISED_USERNAME, and then a login from an internal IP (10.x.x.x, 192.168.x.x, or 172.16.x.x) as COMPROMISED_USERNAME, indicating account compromise.'}"
+  }
+}

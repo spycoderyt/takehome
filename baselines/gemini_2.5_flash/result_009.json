@@ -1,0 +1,29 @@
+{
+  "case_id": "009",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "214.255.90.27",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:22:32",
+    "stage3_timestamp": "Dec 10 07:16:14",
+    "reasoning": "The IP 214.255.90.27 made 8 failed login attempts for user 'git' between 06:21:59 and 06:22:20. It then successfully authenticated as 'git' at 06:22:32. Later, at 07:16:14, an internal IP 10.0.0.5 successfully authenticated as 'test', indicating lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 3.48,
+    "prompt_tokens": 247916,
+    "completion_tokens": 197,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"214.255.90.27\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 06:22:32\",\n  \"stage3_timestamp\": \"Dec 10 07:16:14\",\n  \"reasoning\": \"The IP 214.255.90.27 made 8 failed login attempts for user 'git' between 06:21:59 and 06:22:20. It then successfully authenticated as 'git' at 06:22:32. Later, at 07:16:14, an internal IP 10.0.0.5 successfully authenticated as 'test', indicating lateral movement from the compromised host.\"\n}\n```"
+  }
+}

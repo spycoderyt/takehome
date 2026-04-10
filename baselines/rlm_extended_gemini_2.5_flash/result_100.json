@@ -1,0 +1,32 @@
+{
+  "case_id": "100",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "143.212.118.21",
+    "compromised_user": "oracle",
+    "stage2_first_successful_login_timestamp": "Dec 10 07:34:33",
+    "stage3_first_lateral_movement_ip": "192.168.2.20",
+    "stage3_first_lateral_movement_timestamp": "Dec 10 07:01:49"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.5,
+    "primary_score": 0.6
+  },
+  "usage": {
+    "wall_clock_s": 27.47,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 60152,
+    "total_output_tokens": 4622,
+    "total_cost": 0.020538590000000002,
+    "raw_response": "{'attacker_ip': '143.212.118.21', 'compromised_user': 'oracle', 'stage2_first_successful_login_timestamp': 'Dec 10 07:34:33', 'stage3_first_lateral_movement_ip': '192.168.2.20', 'stage3_first_lateral_movement_timestamp': 'Dec 10 07:01:49'}"
+  }
+}

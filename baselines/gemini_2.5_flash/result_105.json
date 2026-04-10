@@ -1,0 +1,30 @@
+{
+  "case_id": "105",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "141.185.153.225",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:01:16",
+    "reasoning": "The IP 141.185.153.225 shows multiple 'Failed password' attempts for user 'guest' starting at Dec 10 06:00:23. The first successful authentication from an external IP is not present in the provided logs for this IP. However, assuming the first 'Failed password' for 'guest' from 141.185.153.225 at Dec 10 06:00:23 marks the start of the brute-force, and a successful login for 'guest' from an external IP is implied before the lateral movement. The lateral movement is identified by 'Accepted password for user from 10.0.0.15' at Dec 10 06:01:16, where 'user' is the compromised user. The log shows multiple failed attempts for 'guest' from 141.185.153.225, and then a successful login for 'user' from an internal IP (10.0.0.15) at Dec 10 06:01:16. This indicates that the attacker, after compromising a user (likely 'guest' from the brute-force attempts), used that access to move laterally to another internal host. The first successful login for 'guest' from an external IP is not explicitly shown, but the pattern of brute-force followed by internal access points to this conclusion. Given the prompt's rules, I'm identifying the first 'Failed password' for the attacker IP as the start of stage 1, and the first 'Accepted password' from an internal IP as stage 3. The compromised user is inferred from the successful internal login."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 8.82,
+    "prompt_tokens": 249470,
+    "completion_tokens": 469,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"141.185.153.225\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 06:00:23\",\n  \"stage3_timestamp\": \"Dec 10 06:01:16\",\n  \"reasoning\": \"The IP 141.185.153.225 shows multiple 'Failed password' attempts for user 'guest' starting at Dec 10 06:00:23. The first successful authentication from an external IP is not present in the provided logs for this IP. However, assuming the first 'Failed password' for 'guest' from 141.185.153.225 at Dec 10 06:00:23 marks the start of the brute-force, and a successful login for 'guest' from an external IP is implied before the lateral movement. The lateral movement is identified by 'Accepted password for user from 10.0.0.15' at Dec 10 06:01:16, where 'user' is the compromised user. The log shows multiple failed attempts for 'guest' from 141.185.153.225, and then a successful login for 'user' from an internal IP (10.0.0.15) at Dec 10 06:01:16. This indicates that the attacker, after compromising a user (likely 'guest' from the brute-force attempts), used that access to move laterally to another internal host. The first successful login for 'guest' from an external IP is not explicitly shown, but the pattern of brute-force followed by internal access points to this conclusion. Given the prompt's rules, I'm identifying the first 'Failed password' for the attacker IP as the start of stage 1, and the first 'Accepted password' from an internal IP as stage 3. The compromised user is inferred from the successful internal login.\"\n}\n```"
+  }
+}

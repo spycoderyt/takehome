@@ -1,0 +1,32 @@
+{
+  "case_id": "018",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "45.247.123.116",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 07:51:29",
+    "stage3_timestamp": "Dec 10 06:14:42",
+    "reasoning": "The kill chain was identified by first finding brute force candidates via IP 45.247.123.116. From this IP, the user 'ubuntu' was successfully compromised at Dec 10 07:51:29. This user then engaged in lateral movement within the network, observed at Dec 10 06:14:42 to internal IP 10.0.2.50."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 13.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 20606,
+    "total_output_tokens": 1300,
+    "total_cost": 0.00586726,
+    "raw_response": "{'attacker_ip': '45.247.123.116', 'compromised_user': 'ubuntu', 'stage2_timestamp': 'Dec 10 07:51:29', 'stage3_timestamp': 'Dec 10 06:14:42', 'reasoning': \"The kill chain was identified by first finding brute force candidates via IP 45.247.123.116. From this IP, the user 'ubuntu' was successfully compromised at Dec 10 07:51:29. This user then engaged in lateral movement within the network, observed at Dec 10 06:14:42 to internal IP 10.0.2.50.\"}"
+  }
+}

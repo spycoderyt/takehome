@@ -1,0 +1,32 @@
+{
+  "case_id": "066",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "60.128.247.170",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:17",
+    "stage3_timestamp": "Dec 10 06:00:18",
+    "reasoning": "Attacker IP 60.128.247.170 successfully logged in as user guest at Dec 10 06:00:17. Lateral movement detected: User guest logged in from internal IP 10.0.0.81 at Dec 10 06:00:18."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 15.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 22769,
+    "total_output_tokens": 2022,
+    "total_cost": 0.0030857,
+    "raw_response": "{'attacker_ip': '60.128.247.170', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 06:00:17', 'stage3_timestamp': 'Dec 10 06:00:18', 'reasoning': 'Attacker IP 60.128.247.170 successfully logged in as user guest at Dec 10 06:00:17. Lateral movement detected: User guest logged in from internal IP 10.0.0.81 at Dec 10 06:00:18.'}"
+  }
+}

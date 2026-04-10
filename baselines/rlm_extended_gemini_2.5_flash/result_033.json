@@ -1,0 +1,32 @@
+{
+  "case_id": "033",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "211.99.171.237",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "The attacker ('211.99.171.237') first gained access to the system through a brute-force attack, successfully logging in as user 'test' at 'Dec 10 06:00:22' (stage 2). Subsequently, the 'test' user was observed logging in from an internal IP address ('10.0.0.202') at 'Dec 10 06:00:25', indicating successful lateral movement within the network (stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 7.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 24140,
+    "total_output_tokens": 408,
+    "total_cost": 0.00362232,
+    "raw_response": "{'attacker_ip': '211.99.171.237', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': \"The attacker ('211.99.171.237') first gained access to the system through a brute-force attack, successfully logging in as user 'test' at 'Dec 10 06:00:22' (stage 2). Subsequently, the 'test' user was observed logging in from an internal IP address ('10.0.0.202') at 'Dec 10 06:00:25', indicating successful lateral movement within the network (stage 3).\"}"
+  }
+}

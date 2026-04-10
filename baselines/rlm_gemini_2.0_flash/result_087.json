@@ -1,0 +1,27 @@
+{
+  "case_id": "087",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 41.18,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 206504,
+    "total_output_tokens": 4626,
+    "total_cost": 0.0225008,
+    "raw_response": "\n```repl\nFINAL_VAR(answer)\n```"
+  }
+}

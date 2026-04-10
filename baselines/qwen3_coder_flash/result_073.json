@@ -1,0 +1,29 @@
+{
+  "case_id": "073",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "214.229.1.48",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:09:06",
+    "stage3_timestamp": "Dec 10 06:36:06",
+    "reasoning": "Found 8 failed attempts from 214.229.1.48 (Stage 1), then Accepted password for deploy from 192.168.2.5 port 46376 at Dec 10 06:09:06 (Stage 2). Later, Accepted password for deploy from 10.0.2.50 port 37590 at Dec 10 07:47:24 which is from internal IP 10.0.2.50, indicating lateral movement (Stage 3)"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 43.58,
+    "prompt_tokens": 241737,
+    "completion_tokens": 210,
+    "raw_response": "{\n  \"attacker_ip\": \"214.229.1.48\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 06:09:06\",\n  \"stage3_timestamp\": \"Dec 10 06:36:06\",\n  \"reasoning\": \"Found 8 failed attempts from 214.229.1.48 (Stage 1), then Accepted password for deploy from 192.168.2.5 port 46376 at Dec 10 06:09:06 (Stage 2). Later, Accepted password for deploy from 10.0.2.50 port 37590 at Dec 10 07:47:24 which is from internal IP 10.0.2.50, indicating lateral movement (Stage 3)\"\n}"
+  }
+}

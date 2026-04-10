@@ -1,0 +1,30 @@
+{
+  "case_id": "107",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "101.117.75.110",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:32:22",
+    "stage3_timestamp": "Dec 10 06:30:11",
+    "reasoning": "Found multiple failed attempts from 101.117.75.110, then Accepted password for oracle from 10.0.2.51 at 06:32:22, followed by lateral movement from internal IP 192.168.0.30 at 06:30:11"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.13,
+    "prompt_tokens": 248937,
+    "completion_tokens": 174,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"101.117.75.110\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:32:22\",\n  \"stage3_timestamp\": \"Dec 10 06:30:11\",\n  \"reasoning\": \"Found multiple failed attempts from 101.117.75.110, then Accepted password for oracle from 10.0.2.51 at 06:32:22, followed by lateral movement from internal IP 192.168.0.30 at 06:30:11\"\n}\n```"
+  }
+}

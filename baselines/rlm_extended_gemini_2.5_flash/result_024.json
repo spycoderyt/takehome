@@ -1,0 +1,32 @@
+{
+  "case_id": "024",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "81.150.244.92",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 08:55:01",
+    "stage3_timestamp": "Dec 10 06:11:30",
+    "reasoning": "The attack kill chain starts with a brute force attempt from the attacker_ip, leading to the compromise of the user. This is followed by a successful login by the attacker (stage 2), and then lateral movement using the compromised user's credentials (stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 8.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 26161,
+    "total_output_tokens": 859,
+    "total_cost": 0.0053501799999999995,
+    "raw_response": "{'attacker_ip': '81.150.244.92', 'compromised_user': 'oracle', 'stage2_timestamp': 'Dec 10 08:55:01', 'stage3_timestamp': 'Dec 10 06:11:30', 'reasoning': \"The attack kill chain starts with a brute force attempt from the attacker_ip, leading to the compromise of the user. This is followed by a successful login by the attacker (stage 2), and then lateral movement using the compromised user's credentials (stage 3).\"}"
+  }
+}

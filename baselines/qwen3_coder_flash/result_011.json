@@ -1,0 +1,29 @@
+{
+  "case_id": "011",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "209.8.41.161",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 07:24:27",
+    "stage3_timestamp": "Dec 10 08:51:08",
+    "reasoning": "Found 8 failed attempts from 209.8.41.161, then Accepted password for root from 192.168.0.40 at 07:24:27 (Stage 2). Later, accepted password for deploy from 192.168.2.10 at 08:51:08 (Stage 3) which is an internal IP, confirming lateral movement from the compromised system."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.18,
+    "prompt_tokens": 241843,
+    "completion_tokens": 183,
+    "raw_response": "{\n  \"attacker_ip\": \"209.8.41.161\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 07:24:27\",\n  \"stage3_timestamp\": \"Dec 10 08:51:08\",\n  \"reasoning\": \"Found 8 failed attempts from 209.8.41.161, then Accepted password for root from 192.168.0.40 at 07:24:27 (Stage 2). Later, accepted password for deploy from 192.168.2.10 at 08:51:08 (Stage 3) which is an internal IP, confirming lateral movement from the compromised system.\"\n}"
+  }
+}

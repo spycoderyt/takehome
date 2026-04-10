@@ -1,0 +1,29 @@
+{
+  "case_id": "073",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "74.31.121.18",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:44:39",
+    "stage3_timestamp": "Dec 10 06:44:52",
+    "reasoning": "Found 2 failed attempts from 74.31.121.18, then Accepted password for postgres from 192.168.0.40 at 06:42:57"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.79,
+    "prompt_tokens": 247594,
+    "completion_tokens": 143,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"74.31.121.18\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:44:39\",\n  \"stage3_timestamp\": \"Dec 10 06:44:52\",\n  \"reasoning\": \"Found 2 failed attempts from 74.31.121.18, then Accepted password for postgres from 192.168.0.40 at 06:42:57\"\n}\n```"
+  }
+}

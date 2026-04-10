@@ -1,0 +1,29 @@
+{
+  "case_id": "010",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "215.83.31.18",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 06:00:15",
+    "stage3_timestamp": "Dec 10 06:02:32",
+    "reasoning": "Found 8 failed attempts from 215.83.31.18, then Accepted password for ubuntu from 215.83.31.18 at 06:00:15, followed by lateral movement from internal IP 192.168.0.40 at 06:02:32"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 41.01,
+    "prompt_tokens": 240848,
+    "completion_tokens": 161,
+    "raw_response": "{\n  \"attacker_ip\": \"215.83.31.18\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 06:00:15\",\n  \"stage3_timestamp\": \"Dec 10 06:02:32\",\n  \"reasoning\": \"Found 8 failed attempts from 215.83.31.18, then Accepted password for ubuntu from 215.83.31.18 at 06:00:15, followed by lateral movement from internal IP 192.168.0.40 at 06:02:32\"\n}"
+  }
+}

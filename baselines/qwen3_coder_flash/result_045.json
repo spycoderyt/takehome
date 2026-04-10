@@ -1,0 +1,29 @@
+{
+  "case_id": "045",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "159.4.148.70",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:20",
+    "stage3_timestamp": "Dec 10 06:00:21",
+    "reasoning": "Found 8 failed attempts from 159.4.148.70, then Accepted password at 06:00:20, followed by lateral movement from internal IP 172.16.0.108 at 06:00:21"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 2.72,
+    "prompt_tokens": 8144,
+    "completion_tokens": 145,
+    "raw_response": "{\n  \"attacker_ip\": \"159.4.148.70\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 06:00:20\",\n  \"stage3_timestamp\": \"Dec 10 06:00:21\",\n  \"reasoning\": \"Found 8 failed attempts from 159.4.148.70, then Accepted password at 06:00:20, followed by lateral movement from internal IP 172.16.0.108 at 06:00:21\"\n}"
+  }
+}

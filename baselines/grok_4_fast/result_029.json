@@ -1,0 +1,29 @@
+{
+  "case_id": "029",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "none",
+    "compromised_user": "none",
+    "stage2_timestamp": "none",
+    "stage3_timestamp": "none",
+    "reasoning": "No 'Accepted password' from external IP found. All 'Accepted password' lines are from internal IPs (10.x, 192.168.x). No matching 3-stage kill chain identified."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 142.86,
+    "prompt_tokens": 182532,
+    "completion_tokens": 12381,
+    "raw_response": "{\n  \"attacker_ip\": \"none\",\n  \"compromised_user\": \"none\",\n  \"stage2_timestamp\": \"none\",\n  \"stage3_timestamp\": \"none\",\n  \"reasoning\": \"No 'Accepted password' from external IP found. All 'Accepted password' lines are from internal IPs (10.x, 192.168.x). No matching 3-stage kill chain identified.\"\n}"
+  }
+}

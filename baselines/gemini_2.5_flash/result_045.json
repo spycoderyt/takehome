@@ -1,0 +1,29 @@
+{
+  "case_id": "045",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "159.4.148.70",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:20",
+    "stage3_timestamp": "Dec 10 06:00:21",
+    "reasoning": "The IP 159.4.148.70 made 8 failed login attempts for user 'test' between 06:00:01 and 06:00:17. A successful login for 'test' from 159.4.148.70 occurred at 06:00:20 (Stage 2). Immediately after, at 06:00:21, a new SSH session was opened from an internal IP 172.16.0.108 for the same user 'test', indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 1.99,
+    "prompt_tokens": 29729,
+    "completion_tokens": 226,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"159.4.148.70\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 06:00:20\",\n  \"stage3_timestamp\": \"Dec 10 06:00:21\",\n  \"reasoning\": \"The IP 159.4.148.70 made 8 failed login attempts for user 'test' between 06:00:01 and 06:00:17. A successful login for 'test' from 159.4.148.70 occurred at 06:00:20 (Stage 2). Immediately after, at 06:00:21, a new SSH session was opened from an internal IP 172.16.0.108 for the same user 'test', indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

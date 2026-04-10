@@ -1,0 +1,30 @@
+{
+  "case_id": "080",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "57.168.45.254",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:06:56",
+    "stage3_timestamp": "Dec 10 06:19:12",
+    "reasoning": "The IP 57.168.45.254 shows 8 failed password attempts for user 'user' between 06:07:05 and 06:07:22. A successful login for 'user' from this IP is not explicitly shown, but a 'session opened for user user' is seen at 06:06:56. This is followed by a lateral movement at 06:19:12 where 'user' successfully authenticates from an internal IP 192.168.0.30."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 10.18,
+    "prompt_tokens": 248554,
+    "completion_tokens": 218,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"57.168.45.254\",\n  \"compromised_user\": \"user\",\n  \"stage2_timestamp\": \"Dec 10 06:06:56\",\n  \"stage3_timestamp\": \"Dec 10 06:19:12\",\n  \"reasoning\": \"The IP 57.168.45.254 shows 8 failed password attempts for user 'user' between 06:07:05 and 06:07:22. A successful login for 'user' from this IP is not explicitly shown, but a 'session opened for user user' is seen at 06:06:56. This is followed by a lateral movement at 06:19:12 where 'user' successfully authenticates from an internal IP 192.168.0.30.\"\n}\n```"
+  }
+}

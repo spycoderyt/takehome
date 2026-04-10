@@ -1,0 +1,17 @@
+.env
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
+data/cases/*.json
+data/truths/*.json

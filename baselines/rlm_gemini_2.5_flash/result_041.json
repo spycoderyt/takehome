@@ -1,0 +1,26 @@
+{
+  "case_id": "041",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "absolute",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 81.72,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 81910,
+    "total_output_tokens": 8124,
+    "total_cost": 0.03663045,
+    "raw_response": "Based on the analysis of the SSH log file, the 3-stage attack kill chain is identified as follows:\n\nStage 1 (Brute Force): Repeated 'Failed password' attempts were detected from an external IP address.\n  External Attacker IP: 131.188.180.130\n\nStage 2 (Successful Brute Force): A successful login was achieved from the identified external IP.\n  Compromised User: ubuntu\n  Successful Brute Force Timestamp: Dec 10 06:00:23\n\nStage 3 (Lateral Movement): No 'session opened for user' events from an internal IP address were found in the logs occurring after the successful brute force login at Dec 10 06:00:23. Therefore, lateral movement could not be identified based on the provided log data."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "067",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "76.116.203.2",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:00:29",
+    "stage3_timestamp": "Dec 10 06:00:32",
+    "reasoning": "Identified attacker IP through failed password attempts followed by successful login from an external IP. Found subsequent login from internal IP for the same user, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 32.9,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 69553,
+    "total_output_tokens": 4590,
+    "total_cost": 0.0087913,
+    "raw_response": "{'attacker_ip': '76.116.203.2', 'compromised_user': 'user', 'stage2_timestamp': 'Dec 10 06:00:29', 'stage3_timestamp': 'Dec 10 06:00:32', 'reasoning': 'Identified attacker IP through failed password attempts followed by successful login from an external IP. Found subsequent login from internal IP for the same user, indicating lateral movement.'}"
+  }
+}

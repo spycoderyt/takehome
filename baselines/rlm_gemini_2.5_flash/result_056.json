@@ -1,0 +1,32 @@
+{
+  "case_id": "056",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "156.145.41.82",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:00:17",
+    "stage3_timestamp": "Dec 10 06:00:18",
+    "reasoning": "Stage 1: Brute force attempts from external IP 156.145.41.82 (at least 8 failed passwords). Stage 2: Successful login by deploy from 156.145.41.82 at Dec 10 06:00:17. Stage 3: Lateral movement detected with successful login by deploy from an internal IP at Dec 10 06:00:18, occurring after the initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 16.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14439,
+    "total_output_tokens": 2682,
+    "total_cost": 0.01048779,
+    "raw_response": "{'attacker_ip': '156.145.41.82', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:00:17', 'stage3_timestamp': 'Dec 10 06:00:18', 'reasoning': 'Stage 1: Brute force attempts from external IP 156.145.41.82 (at least 8 failed passwords). Stage 2: Successful login by deploy from 156.145.41.82 at Dec 10 06:00:17. Stage 3: Lateral movement detected with successful login by deploy from an internal IP at Dec 10 06:00:18, occurring after the initial compromise.'}"
+  }
+}

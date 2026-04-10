@@ -1,0 +1,30 @@
+{
+  "case_id": "081",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "160.30.190.249",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 06:02:25",
+    "stage3_timestamp": "Dec 10 06:10:20",
+    "reasoning": "Found 8 failed attempts from 160.30.190.249, then Accepted password for oracle from 192.168.0.10 port 53443 at 06:02:25 (Stage 2). Later found a connection from 10.0.0.10 to 192.168.2.10 at 06:10:20 which indicates lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 60.38,
+    "prompt_tokens": 243208,
+    "completion_tokens": 194,
+    "raw_response": "{\n  \"attacker_ip\": \"160.30.190.249\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 06:02:25\",\n  \"stage3_timestamp\": \"Dec 10 06:10:20\",\n  \"reasoning\": \"Found 8 failed attempts from 160.30.190.249, then Accepted password for oracle from 192.168.0.10 port 53443 at 06:02:25 (Stage 2). Later found a connection from 10.0.0.10 to 192.168.2.10 at 06:10:20 which indicates lateral movement (Stage 3).\"\n}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "091",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "41.184.244.65",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:00:35",
+    "stage3_timestamp": "Dec 10 06:00:59",
+    "reasoning": "The IP 41.184.244.65 shows 8 'Failed password' attempts for user 'deploy' between 06:00:20 and 06:00:35. The successful authentication for 'deploy' from 41.184.244.65 is not explicitly logged as 'Accepted password' in the provided snippet, but the pattern of repeated failed attempts followed by no further attempts from this IP suggests a successful login. The first 'Accepted password' from an internal IP (10.0.0.5) is for user 'git' at 06:00:59, which indicates lateral movement after the initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 10.76,
+    "prompt_tokens": 248211,
+    "completion_tokens": 244,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"41.184.244.65\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 06:00:35\",\n  \"stage3_timestamp\": \"Dec 10 06:00:59\",\n  \"reasoning\": \"The IP 41.184.244.65 shows 8 'Failed password' attempts for user 'deploy' between 06:00:20 and 06:00:35. The successful authentication for 'deploy' from 41.184.244.65 is not explicitly logged as 'Accepted password' in the provided snippet, but the pattern of repeated failed attempts followed by no further attempts from this IP suggests a successful login. The first 'Accepted password' from an internal IP (10.0.0.5) is for user 'git' at 06:00:59, which indicates lateral movement after the initial compromise.\"\n}\n```"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "026",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "147.228.121.56",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 08:39:48",
+    "stage3_timestamp": "Dec 10 08:39:59",
+    "reasoning": "The IP 147.228.121.56 shows multiple 'Failed password' attempts for user 'pi' between 08:39:19 and 08:39:37. This is followed by a successful 'Accepted password' for 'pi' from 147.228.121.56 at 08:39:48, marking Stage 2. Subsequently, at 08:39:59, there is another 'Accepted password' for user 'pi' from an internal IP 10.0.0.93, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 9.88,
+    "prompt_tokens": 248522,
+    "completion_tokens": 234,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"147.228.121.56\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 08:39:48\",\n  \"stage3_timestamp\": \"Dec 10 08:39:59\",\n  \"reasoning\": \"The IP 147.228.121.56 shows multiple 'Failed password' attempts for user 'pi' between 08:39:19 and 08:39:37. This is followed by a successful 'Accepted password' for 'pi' from 147.228.121.56 at 08:39:48, marking Stage 2. Subsequently, at 08:39:59, there is another 'Accepted password' for user 'pi' from an internal IP 10.0.0.93, indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

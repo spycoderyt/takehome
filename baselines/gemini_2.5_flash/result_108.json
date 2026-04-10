@@ -1,0 +1,24 @@
+{
+  "case_id": "108",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 13.94,
+    "prompt_tokens": 248170,
+    "completion_tokens": 1019,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"34.70.67.23\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:39\",\n  \"stage3_timestamp\": \"Dec 10 06:08:24\",\n  \"reasoning\": \"The IP 34.70.67.23 shows 8 'Failed password' attempts for user 'admin' between 06:00:14 and 06:00:35, followed by a 'Received disconnect' at 06:00:39. This indicates a brute-force attempt. However, there is no 'Accepted password' for this IP. The first 'Accepted password' is for user 'ftp' from 10.0.1.102 at 06:02:00, which is an internal IP, so it's not Stage 2. The next 'Accepted password' is for user 'test' from 192.168.2.10 at 06:10:04, also an internal IP. The next 'Accepted password' is for user 'postgres' from 10.0.1.102 at 06:15:12, an internal IP. The next 'Accepted password' is for user 'ftp' from 10.0.0.10 at 06:15:44, an internal IP. The next 'Accepted password' is for user 'oracle' from 10.0.0.25 at 06:15:53, an internal IP. The next 'Accepted password' is for user 'git' from 10.0.0.5 at 06:26:16, an internal IP. The next 'Accepted password' is for user 'ubuntu' from 10.0.1.102 at 06:26:32, an internal IP. The next 'Accepted password' is for user 'guest' from 10.0.1.100 at 06:09:46, an internal IP. The next 'Accepted password' is for user 'test' from 192.168.2.10 at 06:10:04, an internal IP. The next 'Accepted password' is for user 'guest' from 10.0.1.100 at 06:14:05, an internal IP. The next 'Accepted password' is for user 'guest' from 10.0.0.10 at 06:29:49, an internal IP. The next 'Accepted password' is for user 'test' from 192.168.2.10 at 06:10:04, an internal IP. The next 'Accepted password' is for user 'root' from 10.0.1.100 at 06:44:01, an internal IP. The next 'Accepted password' is for user 'git' from 10.0.2.51 at 06:44:27, an internal IP. The next 'Accepted password' is for user 'ftp' from 10.0.0.15 at 07:55:48, an internal IP. The next 'Accepted password' is for user 'test' from 10.0.0.25 at 07:56:01, an internal IP. The next 'Accepted password' is for user 'git' from 10.0.0.15 at 08:06:17, an internal IP. The next 'Accepted password' is for user 'pi' from 192.168.2.5 at 08:07:13, an internal IP. The next 'Accepted password' is for user 'test' from 10.0.1.100 at 08:07:30, an internal IP. The next 'Accepted password' is for user 'test' from 10.0.0.15 at 08:12:48, an internal IP. The next 'Accepted password' is for user 'ubuntu' from 192.168.2.15 at 08:13:28, an internal IP. The next 'Accepted password' is for user 'test' from 10.0."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "097",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "109.94.45.173",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:13:01",
+    "stage3_timestamp": "Dec 10 06:38:53",
+    "reasoning": "Found 8 failed attempts from 109.94.45.173, then Accepted password for git from internal IP 10.0.1.101 at 06:13:01, followed by lateral movement from internal IP 192.168.0.20 at 06:38:53"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.1,
+    "prompt_tokens": 247813,
+    "completion_tokens": 176,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"109.94.45.173\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 06:13:01\",\n  \"stage3_timestamp\": \"Dec 10 06:38:53\",\n  \"reasoning\": \"Found 8 failed attempts from 109.94.45.173, then Accepted password for git from internal IP 10.0.1.101 at 06:13:01, followed by lateral movement from internal IP 192.168.0.20 at 06:38:53\"\n}\n```"
+  }
+}

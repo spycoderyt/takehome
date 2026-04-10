@@ -1,0 +1,29 @@
+{
+  "case_id": "079",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "24.199.36.73",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 09:07:15",
+    "stage3_timestamp": "Dec 10 09:07:48",
+    "reasoning": "Found multiple 'Failed password' lines from 24.199.36.73 before 'Accepted password for admin from 10.0.0.20 port 55843 ssh2' at 09:07:15 (Stage 2). Then 'Accepted password for admin from 192.168.0.30 port 39229 ssh2' at 09:07:48 (Stage 3), indicating lateral movement from internal host 192.168.0.30 to another internal host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25
+  },
+  "usage": {
+    "wall_clock_s": 43.2,
+    "prompt_tokens": 242164,
+    "completion_tokens": 212,
+    "raw_response": "{\n  \"attacker_ip\": \"24.199.36.73\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 09:07:15\",\n  \"stage3_timestamp\": \"Dec 10 09:07:48\",\n  \"reasoning\": \"Found multiple 'Failed password' lines from 24.199.36.73 before 'Accepted password for admin from 10.0.0.20 port 55843 ssh2' at 09:07:15 (Stage 2). Then 'Accepted password for admin from 192.168.0.30 port 39229 ssh2' at 09:07:48 (Stage 3), indicating lateral movement from internal host 192.168.0.30 to another internal host.\"\n}"
+  }
+}

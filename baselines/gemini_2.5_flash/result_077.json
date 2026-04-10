@@ -1,0 +1,29 @@
+{
+  "case_id": "077",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "174.95.32.69",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:33:37",
+    "stage3_timestamp": "Dec 10 07:33:47",
+    "reasoning": "The IP 174.95.32.69 made multiple failed login attempts for user 'ftp' (Dec 10 07:33:14 to Dec 10 07:33:35). It then successfully authenticated as 'ftp' at Dec 10 07:33:37. Subsequently, at Dec 10 07:33:47, an internal IP 10.0.1.241 successfully authenticated as 'ftp', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 5.91,
+    "prompt_tokens": 246756,
+    "completion_tokens": 211,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"174.95.32.69\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 07:33:37\",\n  \"stage3_timestamp\": \"Dec 10 07:33:47\",\n  \"reasoning\": \"The IP 174.95.32.69 made multiple failed login attempts for user 'ftp' (Dec 10 07:33:14 to Dec 10 07:33:35). It then successfully authenticated as 'ftp' at Dec 10 07:33:37. Subsequently, at Dec 10 07:33:47, an internal IP 10.0.1.241 successfully authenticated as 'ftp', indicating lateral movement.\"\n}\n```"
+  }
+}

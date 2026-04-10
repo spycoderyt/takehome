@@ -1,0 +1,33 @@
+{
+  "case_id": "098",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "221.234.38.158",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 07:31:57",
+    "stage3_timestamp": "Dec 10 07:32:08",
+    "reasoning": "Stage 1: Brute force attempts from external IP 221.234.38.158 were detected targeting user 'oracle' prior to successful compromise.\nStage 2: Successful login by user 'oracle' from attacker IP 221.234.38.158 at Dec 10 07:31:57.\nStage 3: Lateral movement detected. User 'oracle' successfully logged in from internal IP 10.0.1.234 at Dec 10 07:32:08."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 74.25,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 309933,
+    "total_output_tokens": 14483,
+    "total_cost": 0.0847562,
+    "raw_response": "{'attacker_ip': '221.234.38.158', 'compromised_user': 'oracle', 'stage2_timestamp': 'Dec 10 07:31:57', 'stage3_timestamp': 'Dec 10 07:32:08', 'reasoning': \"Stage 1: Brute force attempts from external IP 221.234.38.158 were detected targeting user 'oracle' prior to successful compromise.\\nStage 2: Successful login by user 'oracle' from attacker IP 221.234.38.158 at Dec 10 07:31:57.\\nStage 3: Lateral movement detected. User 'oracle' successfully logged in from internal IP 10.0.1.234 at Dec 10 07:32:08.\"}"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "014",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "115.95.191.191",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:23:27",
+    "stage3_timestamp": "Dec 10 07:23:39",
+    "reasoning": "The IP 115.95.191.191 shows 8 'Failed password' attempts for user 'ftp' between 07:22:59 and 07:23:14, followed by a successful 'Accepted password' for 'ftp' from the same IP at 07:23:27. This marks the initial access. Subsequently, at 07:23:39, there's another 'Accepted password' for 'ftp' from an internal IP 192.168.1.94, indicating lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 9.49,
+    "prompt_tokens": 245625,
+    "completion_tokens": 226,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"115.95.191.191\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 07:23:27\",\n  \"stage3_timestamp\": \"Dec 10 07:23:39\",\n  \"reasoning\": \"The IP 115.95.191.191 shows 8 'Failed password' attempts for user 'ftp' between 07:22:59 and 07:23:14, followed by a successful 'Accepted password' for 'ftp' from the same IP at 07:23:27. This marks the initial access. Subsequently, at 07:23:39, there's another 'Accepted password' for 'ftp' from an internal IP 192.168.1.94, indicating lateral movement from the compromised host.\"\n}\n```"
+  }
+}

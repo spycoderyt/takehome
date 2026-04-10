@@ -1,0 +1,32 @@
+{
+  "case_id": "067",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "76.116.203.2",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:00:29",
+    "stage3_timestamp": "Dec 10 06:00:32",
+    "reasoning": "Stage 1: Brute force attempts from external IP 76.116.203.2 for user user were observed. Stage 2: A successful login ('Accepted password') occurred from the same external IP 76.116.203.2 for user user at Dec 10 06:00:29. Stage 3: Lateral movement was detected with a successful login ('Accepted password') from an internal IP using the compromised user user at Dec 10 06:00:32."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 12.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13005,
+    "total_output_tokens": 1935,
+    "total_cost": 0.00709011,
+    "raw_response": "{'attacker_ip': '76.116.203.2', 'compromised_user': 'user', 'stage2_timestamp': 'Dec 10 06:00:29', 'stage3_timestamp': 'Dec 10 06:00:32', 'reasoning': \"Stage 1: Brute force attempts from external IP 76.116.203.2 for user user were observed. Stage 2: A successful login ('Accepted password') occurred from the same external IP 76.116.203.2 for user user at Dec 10 06:00:29. Stage 3: Lateral movement was detected with a successful login ('Accepted password') from an internal IP using the compromised user user at Dec 10 06:00:32.\"}"
+  }
+}

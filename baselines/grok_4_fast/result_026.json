@@ -1,0 +1,29 @@
+{
+  "case_id": "026",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "147.228.121.56",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 08:39:48",
+    "stage3_timestamp": "Dec 10 08:39:59",
+    "reasoning": "Found 8 failed attempts from 147.228.121.56, then Accepted password for pi at 08:39:48 from external IP, followed by lateral movement Accepted password for pi from internal IP 10.0.0.93 at 08:39:59"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 23.53,
+    "prompt_tokens": 181556,
+    "completion_tokens": 2309,
+    "raw_response": "{\n  \"attacker_ip\": \"147.228.121.56\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 08:39:48\",\n  \"stage3_timestamp\": \"Dec 10 08:39:59\",\n  \"reasoning\": \"Found 8 failed attempts from 147.228.121.56, then Accepted password for pi at 08:39:48 from external IP, followed by lateral movement Accepted password for pi from internal IP 10.0.0.93 at 08:39:59\"\n}"
+  }
+}

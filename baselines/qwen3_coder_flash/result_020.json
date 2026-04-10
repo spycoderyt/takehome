@@ -1,0 +1,29 @@
+{
+  "case_id": "020",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "47.146.107.78",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:00:56",
+    "stage3_timestamp": "Dec 10 06:11:28",
+    "reasoning": "Found 8 failed attempts from 47.146.107.78, then Accepted password for git from 192.168.0.20 port 47249 at 06:00:56, followed by lateral movement from internal IP 10.0.1.100 at 06:11:28"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 41.14,
+    "prompt_tokens": 242286,
+    "completion_tokens": 168,
+    "raw_response": "{\n  \"attacker_ip\": \"47.146.107.78\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 06:00:56\",\n  \"stage3_timestamp\": \"Dec 10 06:11:28\",\n  \"reasoning\": \"Found 8 failed attempts from 47.146.107.78, then Accepted password for git from 192.168.0.20 port 47249 at 06:00:56, followed by lateral movement from internal IP 10.0.1.100 at 06:11:28\"\n}"
+  }
+}

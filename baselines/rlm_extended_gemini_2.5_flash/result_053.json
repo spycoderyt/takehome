@@ -1,0 +1,32 @@
+{
+  "case_id": "053",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "197.124.121.40",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:00:21",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Identified the attacker through brute force candidates, then tracked their successful login and subsequent lateral movement using the compromised user's credentials."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 5.54,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 10258,
+    "total_output_tokens": 582,
+    "total_cost": 0.0028851299999999996,
+    "raw_response": "{'attacker_ip': '197.124.121.40', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:00:21', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': \"Identified the attacker through brute force candidates, then tracked their successful login and subsequent lateral movement using the compromised user's credentials.\"}"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "087",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "99.0.145.238",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:48",
+    "stage3_timestamp": "Dec 10 07:33:59",
+    "reasoning": "Stage 1: Brute force attempts from external IP 99.0.145.238 detected. Stage 2: Initial compromise via 'Accepted password' for user 'guest' from 99.0.145.238 at Dec 10 07:33:48. Stage 3: Lateral movement via 'Accepted password' for user 'guest' from internal IP 172.16.0.55 at Dec 10 07:33:59."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 36.22,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 45904,
+    "total_output_tokens": 6646,
+    "total_cost": 0.025161159999999995,
+    "raw_response": "{'attacker_ip': '99.0.145.238', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 07:33:48', 'stage3_timestamp': 'Dec 10 07:33:59', 'reasoning': \"Stage 1: Brute force attempts from external IP 99.0.145.238 detected. Stage 2: Initial compromise via 'Accepted password' for user 'guest' from 99.0.145.238 at Dec 10 07:33:48. Stage 3: Lateral movement via 'Accepted password' for user 'guest' from internal IP 172.16.0.55 at Dec 10 07:33:59.\"}"
+  }
+}

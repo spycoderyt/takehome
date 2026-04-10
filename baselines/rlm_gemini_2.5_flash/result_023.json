@@ -1,0 +1,26 @@
+{
+  "case_id": "023",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 30.9,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 27591,
+    "total_output_tokens": 4431,
+    "total_cost": 0.01605972,
+    "raw_response": "Stage 1: Brute force - repeated \"Failed password\" from an EXTERNAL IP (not 10.x/192.168.x/172.16.x)\nStage 2: \"Accepted password\" from that SAME external attacker IP (the brute force succeeded)\nStage 3: \"Accepted password\" from an INTERNAL IP (10.x/192.168.x/172.16.x) for the same user = lateral movement"
+  }
+}

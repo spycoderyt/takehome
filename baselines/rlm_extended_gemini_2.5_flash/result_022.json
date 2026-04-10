@@ -1,0 +1,26 @@
+{
+  "case_id": "022",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 13.56,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 21736,
+    "total_output_tokens": 1670,
+    "total_cost": 0.00877421,
+    "raw_response": "A potential security incident has been identified involving a brute-force attack followed by lateral movement.\n\n**Brute Force Attack Details:**\n*   An external IP address, `43.119.20.160`, attempted to brute-force accounts.\n*   There were 8 failed login attempts and 1 successful login attempt from this IP.\n*   The brute-force attack successfully compromised the user account `ubuntu`.\n\n**Lateral Movement Details:**\n*   Following the compromise of the `ubuntu` account, lateral movement was detected.\n*   The `ubuntu` user accessed multiple internal systems from different IP addresses, indicating an attempt to spread within the network.\n*   The internal IP addresses accessed by the compromised `ubuntu` account include:\n    *   10.0.0.20, 10.0.0.85, 10.0.1.101, 10.0.1.102, 10.0.2.50, 192.168.0.20, 192.168.2.10, 192.168.2.20, 192.168.2.5\n*   These activities occurred between Dec 10 06:14:42 and Dec 10 08:56:40."
+  }
+}

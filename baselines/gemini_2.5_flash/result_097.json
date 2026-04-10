@@ -1,0 +1,30 @@
+{
+  "case_id": "097",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "55.49.32.231",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 07:33:55",
+    "stage3_timestamp": "Dec 10 07:34:06",
+    "reasoning": "The IP 55.49.32.231 shows 8 failed password attempts for user 'git' between 07:33:53 and 07:34:30. This is followed by a successful login for 'git' from the same IP at 07:33:55, indicating initial access. Then, at 07:34:06, there's a successful login for 'git' from an internal IP 10.0.1.250, which suggests lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.6167,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 3.41,
+    "prompt_tokens": 247815,
+    "completion_tokens": 211,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"55.49.32.231\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 07:33:55\",\n  \"stage3_timestamp\": \"Dec 10 07:34:06\",\n  \"reasoning\": \"The IP 55.49.32.231 shows 8 failed password attempts for user 'git' between 07:33:53 and 07:34:30. This is followed by a successful login for 'git' from the same IP at 07:33:55, indicating initial access. Then, at 07:34:06, there's a successful login for 'git' from an internal IP 10.0.1.250, which suggests lateral movement.\"\n}\n```"
+  }
+}

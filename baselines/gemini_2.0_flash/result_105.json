@@ -1,0 +1,30 @@
+{
+  "case_id": "105",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "13.46.138.104",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:01:15",
+    "stage3_timestamp": "Dec 10 06:09:08",
+    "reasoning": "Found 8 failed attempts from 13.46.138.104, then Accepted password for user from 10.0.0.15 at 06:01:15, followed by lateral movement from internal IP 10.0.1.101 at 06:09:08"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.14,
+    "prompt_tokens": 249470,
+    "completion_tokens": 171,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"13.46.138.104\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 06:01:15\",\n  \"stage3_timestamp\": \"Dec 10 06:09:08\",\n  \"reasoning\": \"Found 8 failed attempts from 13.46.138.104, then Accepted password for user from 10.0.0.15 at 06:01:15, followed by lateral movement from internal IP 10.0.1.101 at 06:09:08\"\n}\n```"
+  }
+}

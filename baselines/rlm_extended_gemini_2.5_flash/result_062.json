@@ -1,0 +1,32 @@
+{
+  "case_id": "062",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "15.180.165.198",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "The kill chain was identified by first finding brute force candidates, selecting the initial attacker, then identifying the successful login to determine the compromised user and the second stage timestamp. Finally, lateral movement by the compromised user was used to determine the third stage timestamp."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 7.54,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 18323,
+    "total_output_tokens": 887,
+    "total_cost": 0.0044274200000000005,
+    "raw_response": "{'attacker_ip': '15.180.165.198', 'compromised_user': 'postgres', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': 'The kill chain was identified by first finding brute force candidates, selecting the initial attacker, then identifying the successful login to determine the compromised user and the second stage timestamp. Finally, lateral movement by the compromised user was used to determine the third stage timestamp.'}"
+  }
+}

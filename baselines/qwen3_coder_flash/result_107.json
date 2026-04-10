@@ -1,0 +1,30 @@
+{
+  "case_id": "107",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "219.114.94.161",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 09:07:14",
+    "stage3_timestamp": "Dec 10 09:07:14",
+    "reasoning": "Found 10 failed password attempts from 219.114.94.161 (Stage 1), then 'Accepted password for oracle from 219.114.94.161' at 09:07:14 (Stage 2). Immediately after, 'Accepted password for oracle from 192.168.0.20' at 09:07:14 (Stage 3) indicating lateral movement from internal IP 192.168.0.20 to oracle user on the same host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 43.42,
+    "prompt_tokens": 245243,
+    "completion_tokens": 213,
+    "raw_response": "{\n  \"attacker_ip\": \"219.114.94.161\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 09:07:14\",\n  \"stage3_timestamp\": \"Dec 10 09:07:14\",\n  \"reasoning\": \"Found 10 failed password attempts from 219.114.94.161 (Stage 1), then 'Accepted password for oracle from 219.114.94.161' at 09:07:14 (Stage 2). Immediately after, 'Accepted password for oracle from 192.168.0.20' at 09:07:14 (Stage 3) indicating lateral movement from internal IP 192.168.0.20 to oracle user on the same host.\"\n}"
+  }
+}

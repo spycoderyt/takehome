@@ -1,0 +1,29 @@
+{
+  "case_id": "050",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "73.225.59.3",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:00:30",
+    "stage3_timestamp": "Dec 10 06:00:31",
+    "reasoning": "Found 8 failed password attempts for user postgres from 73.225.59.3 between 06:00:03 and 06:00:27. A successful login for postgres from 73.225.59.3 occurred at Dec 10 06:00:30 (Stage 2). Subsequently, a login for postgres from internal IP 172.16.0.237 occurred at Dec 10 06:00:31 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 4.2,
+    "prompt_tokens": 116120,
+    "completion_tokens": 211,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"73.225.59.3\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:00:30\",\n  \"stage3_timestamp\": \"Dec 10 06:00:31\",\n  \"reasoning\": \"Found 8 failed password attempts for user postgres from 73.225.59.3 between 06:00:03 and 06:00:27. A successful login for postgres from 73.225.59.3 occurred at Dec 10 06:00:30 (Stage 2). Subsequently, a login for postgres from internal IP 172.16.0.237 occurred at Dec 10 06:00:31 (Stage 3).\"\n}\n```"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "014",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "115.95.191.191",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:23:27",
+    "stage3_timestamp": "Dec 10 07:23:39",
+    "reasoning": "Stage 1: Brute force attempts from external IP 115.95.191.191. Stage 2: Successful login by ftp from 115.95.191.191 at Dec 10 07:23:27. Stage 3: Lateral movement by ftp from internal IP 192.168.1.94 at Dec 10 07:23:39."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 38.0,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 50763,
+    "total_output_tokens": 7022,
+    "total_cost": 0.02645591,
+    "raw_response": "{'attacker_ip': '115.95.191.191', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 07:23:27', 'stage3_timestamp': 'Dec 10 07:23:39', 'reasoning': 'Stage 1: Brute force attempts from external IP 115.95.191.191. Stage 2: Successful login by ftp from 115.95.191.191 at Dec 10 07:23:27. Stage 3: Lateral movement by ftp from internal IP 192.168.1.94 at Dec 10 07:23:39.'}"
+  }
+}

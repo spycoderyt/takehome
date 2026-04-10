@@ -1,0 +1,23 @@
+{
+  "case_id": "018",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 8.45,
+    "prompt_tokens": 182015,
+    "completion_tokens": 300,
+    "raw_response": "{\n  \"attacker_ip\": \"45.247.123.116\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 07:51:29\",\n  \"stage3_timestamp\": \"Dec 10 07:51:40\",\n  \"reasoning\": \"Found 8 failed attempts for invalid user ubuntu from 45.247.123"
+  }
+}

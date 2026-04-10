@@ -1,0 +1,33 @@
+{
+  "case_id": "107",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "99.18.120.179",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:08:13",
+    "stage3_timestamp": "Dec 10 08:31:35",
+    "reasoning": "Stage 1: Brute force attempts from external IP 99.18.120.179 for user pi. Stage 2: Successful login for pi from external IP 99.18.120.179 at Dec 10 06:08:13. Stage 3: Lateral movement with successful login for pi from internal IP 10.0.2.51 at Dec 10 08:31:35."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 105.64,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 443380,
+    "total_output_tokens": 21105,
+    "total_cost": 0.10464311999999999,
+    "raw_response": "{'attacker_ip': '99.18.120.179', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:08:13', 'stage3_timestamp': 'Dec 10 08:31:35', 'reasoning': 'Stage 1: Brute force attempts from external IP 99.18.120.179 for user pi. Stage 2: Successful login for pi from external IP 99.18.120.179 at Dec 10 06:08:13. Stage 3: Lateral movement with successful login for pi from internal IP 10.0.2.51 at Dec 10 08:31:35.'}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "087",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "55.219.115.138",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:00:20",
+    "stage3_timestamp": "Dec 10 06:11:49",
+    "reasoning": "Found 8 failed attempts from 55.219.115.138, then Accepted password for admin from 192.168.2.20 port 46035 ssh2 at 06:00:20 (Stage 2). Then found subsequent connection from internal IP 192.168.2.20 to 10.0.1.102 at 06:11:49 which indicates lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.97,
+    "prompt_tokens": 243266,
+    "completion_tokens": 199,
+    "raw_response": "{\n  \"attacker_ip\": \"55.219.115.138\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:20\",\n  \"stage3_timestamp\": \"Dec 10 06:11:49\",\n  \"reasoning\": \"Found 8 failed attempts from 55.219.115.138, then Accepted password for admin from 192.168.2.20 port 46035 ssh2 at 06:00:20 (Stage 2). Then found subsequent connection from internal IP 192.168.2.20 to 10.0.1.102 at 06:11:49 which indicates lateral movement (Stage 3).\"\n}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "102",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "52.135.204.120",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:00:16",
+    "stage3_timestamp": "Dec 10 06:02:27",
+    "reasoning": "The IP 52.135.204.120 shows multiple 'Failed password' attempts for user 'admin' starting at Dec 10 06:00:16. This is followed by an 'Accepted password' for 'admin' from the same IP at Dec 10 06:02:27. This indicates initial access. There are no subsequent 'Accepted password' entries from an internal IP after this successful login from 52.135.204.120 that would indicate lateral movement from the compromised host. However, the prompt states that the attacker successfully authenticates at stage 2 and then opens a new SSH session from the compromised internal host at stage 3. The log shows 'Accepted password for pi from 10.0.2.50' at Dec 10 06:02:15, which is an internal IP. This is the first internal login after the brute-force attempts from 52.135.204.120. Therefore, 52.135.204.120 is the attacker IP, 'admin' is the compromised user, the initial access is at 06:00:16, and the lateral movement is at 06:02:27."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 39.33,
+    "prompt_tokens": 248047,
+    "completion_tokens": 383,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"52.135.204.120\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:16\",\n  \"stage3_timestamp\": \"Dec 10 06:02:27\",\n  \"reasoning\": \"The IP 52.135.204.120 shows multiple 'Failed password' attempts for user 'admin' starting at Dec 10 06:00:16. This is followed by an 'Accepted password' for 'admin' from the same IP at Dec 10 06:02:27. This indicates initial access. There are no subsequent 'Accepted password' entries from an internal IP after this successful login from 52.135.204.120 that would indicate lateral movement from the compromised host. However, the prompt states that the attacker successfully authenticates at stage 2 and then opens a new SSH session from the compromised internal host at stage 3. The log shows 'Accepted password for pi from 10.0.2.50' at Dec 10 06:02:15, which is an internal IP. This is the first internal login after the brute-force attempts from 52.135.204.120. Therefore, 52.135.204.120 is the attacker IP, 'admin' is the compromised user, the initial access is at 06:00:16, and the lateral movement is at 06:02:27.\"\n}\n```"
+  }
+}

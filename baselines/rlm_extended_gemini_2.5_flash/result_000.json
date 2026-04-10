@@ -1,0 +1,32 @@
+{
+  "case_id": "000",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "164.57.12.190",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:15:26",
+    "stage3_timestamp": "Dec 10 06:01:30",
+    "reasoning": "The attack chain was identified by first finding an IP with both failed and successful login attempts (brute force candidate). Then, the successful login was identified as stage 2. Finally, lateral movement from the compromised user was identified as stage 3."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 8.44,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 24201,
+    "total_output_tokens": 826,
+    "total_cost": 0.0057650800000000006,
+    "raw_response": "{'attacker_ip': '164.57.12.190', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:15:26', 'stage3_timestamp': 'Dec 10 06:01:30', 'reasoning': 'The attack chain was identified by first finding an IP with both failed and successful login attempts (brute force candidate). Then, the successful login was identified as stage 2. Finally, lateral movement from the compromised user was identified as stage 3.'}"
+  }
+}

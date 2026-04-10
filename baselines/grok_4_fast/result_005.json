@@ -1,0 +1,29 @@
+{
+  "case_id": "005",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "64.155.145.167",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:17:33",
+    "stage3_timestamp": "Dec 10 06:17:52",
+    "reasoning": "Found 8 failed attempts for invalid user git from 64.155.145.167, then Accepted password for git at 06:17:33 from external IP, followed by lateral movement Accepted password for git from internal IP 172.16.0.128 at 06:17:52"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 15.9,
+    "prompt_tokens": 181746,
+    "completion_tokens": 1462,
+    "raw_response": "{\n  \"attacker_ip\": \"64.155.145.167\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 06:17:33\",\n  \"stage3_timestamp\": \"Dec 10 06:17:52\",\n  \"reasoning\": \"Found 8 failed attempts for invalid user git from 64.155.145.167, then Accepted password for git at 06:17:33 from external IP, followed by lateral movement Accepted password for git from internal IP 172.16.0.128 at 06:17:52\"\n}"
+  }
+}

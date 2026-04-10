@@ -1,0 +1,30 @@
+{
+  "case_id": "103",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "169.177.185.222",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:05:00",
+    "stage3_timestamp": "Dec 10 06:05:00",
+    "reasoning": "Found 8 failed attempts from 169.177.185.222, then Accepted password for postgres from 10.0.0.5 port 41511 ssh2 at 06:05:00 (Stage 2). Then later at 06:05:00, we see 'Accepted password for postgres from 10.0.0.5 port 41511 ssh2' which is the same IP, so the initial compromise happened when the external IP 169.177.185.222 successfully authenticated with the 'postgres' user via SSH. The stage 3 shows the lateral movement from internal IP 10.0.0.5 to another internal system."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 49.27,
+    "prompt_tokens": 247456,
+    "completion_tokens": 252,
+    "raw_response": "{\n  \"attacker_ip\": \"169.177.185.222\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:05:00\",\n  \"stage3_timestamp\": \"Dec 10 06:05:00\",\n  \"reasoning\": \"Found 8 failed attempts from 169.177.185.222, then Accepted password for postgres from 10.0.0.5 port 41511 ssh2 at 06:05:00 (Stage 2). Then later at 06:05:00, we see 'Accepted password for postgres from 10.0.0.5 port 41511 ssh2' which is the same IP, so the initial compromise happened when the external IP 169.177.185.222 successfully authenticated with the 'postgres' user via SSH. The stage 3 shows the lateral movement from internal IP 10.0.0.5 to another internal system.\"\n}"
+  }
+}

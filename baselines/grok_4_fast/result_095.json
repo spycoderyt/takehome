@@ -1,0 +1,30 @@
+{
+  "case_id": "095",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "188.156.127.102",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:34:02",
+    "stage3_timestamp": "Dec 10 07:34:14",
+    "reasoning": "Found 8 failed attempts for invalid user deploy from 188.156.127.102, then Accepted password for deploy at 07:34:02 from external IP, followed by lateral movement Accepted password for deploy from internal IP 172.16.0.153 at 07:34:14"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 29.76,
+    "prompt_tokens": 180785,
+    "completion_tokens": 2730,
+    "raw_response": "{\n  \"attacker_ip\": \"188.156.127.102\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 07:34:02\",\n  \"stage3_timestamp\": \"Dec 10 07:34:14\",\n  \"reasoning\": \"Found 8 failed attempts for invalid user deploy from 188.156.127.102, then Accepted password for deploy at 07:34:02 from external IP, followed by lateral movement Accepted password for deploy from internal IP 172.16.0.153 at 07:34:14\"\n}"
+  }
+}

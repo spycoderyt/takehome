@@ -1,0 +1,33 @@
+{
+  "case_id": "108",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "213.254.167.182",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:33:10",
+    "stage3_timestamp": "Dec 10 07:33:21",
+    "reasoning": "External IP 213.254.167.182 initiated brute force attempts, successfully logged in as 'admin' at Dec 10 07:33:10. Subsequently, user 'admin' logged in from internal IP 10.0.0.50 at Dec 10 07:33:21, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 50.17,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 101280,
+    "total_output_tokens": 9647,
+    "total_cost": 0.03659915,
+    "raw_response": "{'attacker_ip': '213.254.167.182', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 07:33:10', 'stage3_timestamp': 'Dec 10 07:33:21', 'reasoning': \"External IP 213.254.167.182 initiated brute force attempts, successfully logged in as 'admin' at Dec 10 07:33:10. Subsequently, user 'admin' logged in from internal IP 10.0.0.50 at Dec 10 07:33:21, indicating lateral movement.\"}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "074",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "173.24.243.167",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 07:33:19",
+    "stage3_timestamp": "Dec 10 07:33:32",
+    "reasoning": "Identified attacker IP by finding brute-force candidates. Then, found the successful login by that IP to determine the compromised user and the time of compromise. Finally, searched for the first lateral movement using that compromised user *after* their initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.04,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 22967,
+    "total_output_tokens": 809,
+    "total_cost": 0.0072669499999999995,
+    "raw_response": "{'attacker_ip': '173.24.243.167', 'compromised_user': 'oracle', 'stage2_timestamp': 'Dec 10 07:33:19', 'stage3_timestamp': 'Dec 10 07:33:32', 'reasoning': 'Identified attacker IP by finding brute-force candidates. Then, found the successful login by that IP to determine the compromised user and the time of compromise. Finally, searched for the first lateral movement using that compromised user *after* their initial compromise.'}"
+  }
+}

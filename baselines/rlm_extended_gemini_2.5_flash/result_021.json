@@ -1,0 +1,32 @@
+{
+  "case_id": "021",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "67.156.100.71",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 08:51:18",
+    "stage3_timestamp": "Dec 10 08:51:29",
+    "reasoning": "Identified attacker IP from brute force attempts, found the initial successful login (Stage 2), and then located the first lateral movement login by the compromised user after Stage 2 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 15.13,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 26564,
+    "total_output_tokens": 1935,
+    "total_cost": 0.01088916,
+    "raw_response": "{'attacker_ip': '67.156.100.71', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 08:51:18', 'stage3_timestamp': 'Dec 10 08:51:29', 'reasoning': 'Identified attacker IP from brute force attempts, found the initial successful login (Stage 2), and then located the first lateral movement login by the compromised user after Stage 2 (Stage 3).'}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "054",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "112.225.196.159",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Followed the given approach to identify brute force candidates, then leveraged successful logins from the attacker to find the compromised user, and finally tracked lateral movement by that user to complete the kill chain."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 5.04,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 10488,
+    "total_output_tokens": 684,
+    "total_cost": 0.0029345400000000002,
+    "raw_response": "{'attacker_ip': '112.225.196.159', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': 'Followed the given approach to identify brute force candidates, then leveraged successful logins from the attacker to find the compromised user, and finally tracked lateral movement by that user to complete the kill chain.'}"
+  }
+}

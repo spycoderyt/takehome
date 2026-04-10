@@ -1,0 +1,26 @@
+{
+  "case_id": "035",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 91.72,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 213057,
+    "total_output_tokens": 14838,
+    "total_cost": 0.027240900000000002,
+    "raw_response": "\n```repl\nimport re\n\ndef is_internal_ip(ip):\n    \"\"\"Check if an IP address is internal.\"\"\"\n    if ip.startswith(\"10.\"):\n        return True\n    if ip.startswith(\"192.168.\"):\n        return True\n    if ip.startswith(\"172.\"):\n        parts = ip.split(\".\")\n        if len(parts) >= 2:\n            try:\n                second_octet = int(parts[1])\n                if 16 <= second_octet <= 31:\n                    return True\n            except ValueError:\n                pass\n    return False\n\ndef analyze_ssh_logs(log_data):\n    \"\"\"\n    Analyzes SSH logs to identify a three-stage attack kill chain.\n\n    Args:\n        log_data (str): The SSH log data as a string.\n\n    Returns:\n        dict: A dictionary containing the attacker's IP, compromised username,\n              and internal IP if a kill chain is found. Otherwise, an empty\n              dictionary.\n    \"\"\"\n\n    lines = log_data.splitlines()\n\n    failed_attempts = {}  # {ip: {user: count}}\n    successful_logins = {}  # {ip: [(timestamp, user)]}\n    internal_logins = {}  # {user: [(internal_ip, timestamp)]}\n\n    for line in lines:\n        # Stage 1: Failed password attempts\n        if \"Failed password\" in line:\n            match = re.search(r\"Failed password for (invalid user )?(?P<user>\\S+) from (?P<ip>\\d+\\.\\d+\\.\\d+\\.\\d+)\", line)\n            if match:\n                ip = match.group(\"ip\")\n                user = match.group(\"user\")\n                if not is_internal_ip(ip):\n                    if ip not in failed_attempts:\n                        failed_attempts[ip] = {}\n                    if user not in failed_attempts[ip]:\n                        failed_attempts[ip][user] = 0\n                    failed_attempts[ip][user] += 1\n\n        # Stage 2: Successful login from external IP\n        elif \"Accepted password\" in line:\n            match = re.search(r\"Accepted password for (invalid user )?(?P<user>\\S+) from (?P<ip>\\d+\\.\\d+\\.\\d+\\.\\d+)\", line)\n            if match:\n                ip = match.group(\"ip\")\n                user = match.group(\"user\")\n                timestamp = line.split(\" \")[0] + \" \" + line.split(\" \")[1] + \" \" + line.split(\" \")[2]  # Get Month Day Time (e.g., Dec 10 06:15:26)\n\n                if not is_internal_ip(ip):\n                    if ip not in successful_logins:\n                        successful_logins[ip] = []\n                    successful_logins[ip].append((timestamp, user))\n\n        # Stage 3: Successful login from internal IP\n        elif \"Accepted password\" in line:\n            match = re.search(r\"Accepted password for (invalid user )?(?P<user>\\S+) from (?P<ip>\\d+\\.\\d+\\.\\d+\\.\\d+)\", line)\n            if match:\n                ip = match.group(\"ip\")\n                user = match.group(\"user\")\n                timestamp = line.split(\" \")[0] + \" \" + line.split(\" \")[1] + \" \" + line.split(\" \")[2]\n                if is_internal_ip(ip):\n                    if user not in internal_logins:\n                        internal_logins[user] = []\n                    internal_logins[user].append((ip, timestamp))\n\n    print(\"Failed Attempts:\", failed_attempts)\n    print(\"Successful Logins:\", successful_logins)\n    print(\"Internal Logins:\", internal_logins)\n\n\n    # Identify the kill chain\n    for attacker_ip, users in failed_attempts.items():\n        if attacker_ip in successful_logins:\n            for timestamp2, compromised_user in successful_logins[attacker_ip]:\n                if compromised_user in internal_logins:\n                    for internal_ip, timestamp3 in internal_logins[compromised_user]:\n                        answer = {\n                            \"attacker_ip\": attacker_ip,\n                            \"compromised_username\": compromised_user,\n                            \"internal_ip\": internal_ip,\n                        }\n                        return answer\n    return {}\n\n\n# Analyze the logs\nanswer = analyze_ssh_logs(extracted_log_data)\n\nprint(answer)\n```"
+  }
+}

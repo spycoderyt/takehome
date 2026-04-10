@@ -1,0 +1,28 @@
+{
+  "case_id": "057",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "message": "Could not identify the 3-stage attack kill chain. No 'Failed password' attempts were found in the log file, which is a prerequisite for Stage 1 (brute force) and subsequent stages."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 19.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 33302,
+    "total_output_tokens": 3318,
+    "total_cost": 0.014160540000000001,
+    "raw_response": "{'message': \"Could not identify the 3-stage attack kill chain. No 'Failed password' attempts were found in the log file, which is a prerequisite for Stage 1 (brute force) and subsequent stages.\"}"
+  }
+}

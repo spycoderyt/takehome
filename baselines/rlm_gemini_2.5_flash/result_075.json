@@ -1,0 +1,32 @@
+{
+  "case_id": "075",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "24.255.90.8",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 07:34:48",
+    "stage3_timestamp": "Dec 10 07:35:00",
+    "reasoning": "Stage 1: Brute force from external IP 24.255.90.8 with 8 failed attempts.\nStage 2: Successful login by 'postgres' from external IP 24.255.90.8 at Dec 10 07:34:48.\nStage 3: Lateral movement - successful login by 'postgres' from internal IP 192.168.1.19 at Dec 10 07:35:00."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 15.09,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 19232,
+    "total_output_tokens": 2435,
+    "total_cost": 0.00883472,
+    "raw_response": "{'attacker_ip': '24.255.90.8', 'compromised_user': 'postgres', 'stage2_timestamp': 'Dec 10 07:34:48', 'stage3_timestamp': 'Dec 10 07:35:00', 'reasoning': \"Stage 1: Brute force from external IP 24.255.90.8 with 8 failed attempts.\\nStage 2: Successful login by 'postgres' from external IP 24.255.90.8 at Dec 10 07:34:48.\\nStage 3: Lateral movement - successful login by 'postgres' from internal IP 192.168.1.19 at Dec 10 07:35:00.\"}"
+  }
+}

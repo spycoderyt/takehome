@@ -1,0 +1,29 @@
+{
+  "case_id": "042",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "191.125.254.78",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:00:24",
+    "stage3_timestamp": "Dec 10 06:00:27",
+    "reasoning": "Found 8 failed password attempts for user root from external IP 191.125.254.78 between 06:00:03 and 06:00:20. A successful login for root from 191.125.254.78 occurred at 06:00:24 (Stage 2). Subsequently, a new SSH session was opened by root from internal IP 10.0.0.90 at 06:00:27 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 1.87,
+    "prompt_tokens": 29744,
+    "completion_tokens": 215,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"191.125.254.78\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:00:24\",\n  \"stage3_timestamp\": \"Dec 10 06:00:27\",\n  \"reasoning\": \"Found 8 failed password attempts for user root from external IP 191.125.254.78 between 06:00:03 and 06:00:20. A successful login for root from 191.125.254.78 occurred at 06:00:24 (Stage 2). Subsequently, a new SSH session was opened by root from internal IP 10.0.0.90 at 06:00:27 (Stage 3).\"\n}\n```"
+  }
+}

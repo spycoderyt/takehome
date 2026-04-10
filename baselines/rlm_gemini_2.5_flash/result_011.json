@@ -1,0 +1,32 @@
+{
+  "case_id": "011",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "60.61.253.184",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:44:07",
+    "stage3_timestamp": "Dec 10 07:44:23",
+    "reasoning": "Stage 1: Brute force attempts detected from external IP 60.61.253.184. (Not explicitly logged here, but inferred by successful login after failed attempts)\nStage 2: Successful login for user deploy from attacker IP 60.61.253.184 at Dec 10 07:44:07. Log line: Dec 10 07:44:07 LabSZ sshd[12637]: Accepted password for deploy from 60.61.253.184 port 57851 ssh2\nStage 3: Lateral movement detected. User deploy logged in from internal IP 192.168.1.93 at Dec 10 07:44:23. Log line: Dec 10 07:44:23 LabSZ sshd[11251]: Accepted password for deploy from 192.168.1.93 port 50911 ssh2"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 12.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13534,
+    "total_output_tokens": 2019,
+    "total_cost": 0.0077334000000000005,
+    "raw_response": "{'attacker_ip': '60.61.253.184', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 07:44:07', 'stage3_timestamp': 'Dec 10 07:44:23', 'reasoning': 'Stage 1: Brute force attempts detected from external IP 60.61.253.184. (Not explicitly logged here, but inferred by successful login after failed attempts)\\nStage 2: Successful login for user deploy from attacker IP 60.61.253.184 at Dec 10 07:44:07. Log line: Dec 10 07:44:07 LabSZ sshd[12637]: Accepted password for deploy from 60.61.253.184 port 57851 ssh2\\nStage 3: Lateral movement detected. User deploy logged in from internal IP 192.168.1.93 at Dec 10 07:44:23. Log line: Dec 10 07:44:23 LabSZ sshd[11251]: Accepted password for deploy from 192.168.1.93 port 50911 ssh2'}"
+  }
+}

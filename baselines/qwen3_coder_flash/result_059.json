@@ -1,0 +1,29 @@
+{
+  "case_id": "059",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "19.70.61.118",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 06:00:21",
+    "stage3_timestamp": "Dec 10 06:00:23",
+    "reasoning": "Found multiple 'Failed password' attempts from 19.70.61.118, then 'Accepted password' at 06:00:21 for user oracle from the same external IP (Stage 2). Immediately afterwards at 06:00:23, 'Accepted password' for user oracle from internal IP 10.0.0.80 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 6.91,
+    "prompt_tokens": 29741,
+    "completion_tokens": 169,
+    "raw_response": "{\n  \"attacker_ip\": \"19.70.61.118\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 06:00:21\",\n  \"stage3_timestamp\": \"Dec 10 06:00:23\",\n  \"reasoning\": \"Found multiple 'Failed password' attempts from 19.70.61.118, then 'Accepted password' at 06:00:21 for user oracle from the same external IP (Stage 2). Immediately afterwards at 06:00:23, 'Accepted password' for user oracle from internal IP 10.0.0.80 (Stage 3).\"\n}"
+  }
+}

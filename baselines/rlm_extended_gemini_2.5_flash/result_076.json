@@ -1,0 +1,32 @@
+{
+  "case_id": "076",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "85.82.194.9",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:33:39",
+    "stage3_timestamp": "Dec 10 07:00:23",
+    "reasoning": "The kill chain started with a brute-force attempt from 85.82.194.9. This led to a successful login by user 'admin' at Dec 10 07:33:39. Subsequently, lateral movement was detected by user 'admin' at Dec 10 07:00:23."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 7.54,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11863,
+    "total_output_tokens": 1144,
+    "total_cost": 0.00449542,
+    "raw_response": "{'attacker_ip': '85.82.194.9', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 07:33:39', 'stage3_timestamp': 'Dec 10 07:00:23', 'reasoning': \"The kill chain started with a brute-force attempt from 85.82.194.9. This led to a successful login by user 'admin' at Dec 10 07:33:39. Subsequently, lateral movement was detected by user 'admin' at Dec 10 07:00:23.\"}"
+  }
+}

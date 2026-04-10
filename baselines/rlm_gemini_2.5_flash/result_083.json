@@ -1,0 +1,33 @@
+{
+  "case_id": "083",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "129.143.251.194",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:34:14",
+    "stage3_timestamp": "Dec 10 07:34:25",
+    "reasoning": "Stage 2: Successful login for user 'admin' from external IP '129.143.251.194' at 'Dec 10 07:34:14'. This IP/user was targeted by brute force.\nStage 3: Lateral movement detected for compromised user 'admin' from internal IP '192.168.1.244' at 'Dec 10 07:34:25', occurring after Stage 2."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 36.5,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 52064,
+    "total_output_tokens": 6458,
+    "total_cost": 0.02405921,
+    "raw_response": "{'attacker_ip': '129.143.251.194', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 07:34:14', 'stage3_timestamp': 'Dec 10 07:34:25', 'reasoning': \"Stage 2: Successful login for user 'admin' from external IP '129.143.251.194' at 'Dec 10 07:34:14'. This IP/user was targeted by brute force.\\nStage 3: Lateral movement detected for compromised user 'admin' from internal IP '192.168.1.244' at 'Dec 10 07:34:25', occurring after Stage 2.\"}"
+  }
+}

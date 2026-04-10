@@ -1,0 +1,27 @@
+{
+  "case_id": "085",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 22.3,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14055,
+    "total_output_tokens": 3598,
+    "total_cost": 0.01128721,
+    "raw_response": "The provided context is a Python script designed to analyze SSH log files for a '3-stage kill chain' attack pattern, which involves brute-force attempts from an external IP, a subsequent successful login from that same external IP, and finally, lateral movement indicated by the compromised user logging in from an internal IP. The script defines functions to identify internal IP addresses and parses log lines to categorize failed and accepted password attempts. It then correlates these events to identify potential security compromises.\n\nHowever, the query 'How many jobs did he have?' refers to a biographical question, likely related to a fictional character from 'The Great Gatsby' as seen in the example prompt. The provided context (the Python script) does not contain any information about individuals or their jobs, and therefore, I cannot answer that specific question based on the given context."
+  }
+}

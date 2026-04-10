@@ -1,0 +1,29 @@
+{
+  "case_id": "011",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "60.61.253.184",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:44:07",
+    "stage3_timestamp": "Dec 10 07:44:23",
+    "reasoning": "The IP 60.61.253.184 shows multiple 'Failed password' attempts for user 'deploy' between 07:43:40 and 07:43:59. This is followed by a successful 'Accepted password' for 'deploy' from 60.61.253.184 at 07:44:07 (Stage 2). Subsequently, at 07:44:23, there is an 'Accepted password' for 'deploy' from an internal IP 192.168.1.93, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 4.48,
+    "prompt_tokens": 247606,
+    "completion_tokens": 234,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"60.61.253.184\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 07:44:07\",\n  \"stage3_timestamp\": \"Dec 10 07:44:23\",\n  \"reasoning\": \"The IP 60.61.253.184 shows multiple 'Failed password' attempts for user 'deploy' between 07:43:40 and 07:43:59. This is followed by a successful 'Accepted password' for 'deploy' from 60.61.253.184 at 07:44:07 (Stage 2). Subsequently, at 07:44:23, there is an 'Accepted password' for 'deploy' from an internal IP 192.168.1.93, indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

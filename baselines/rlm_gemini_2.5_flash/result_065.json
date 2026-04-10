@@ -1,0 +1,32 @@
+{
+  "case_id": "065",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "52.1.63.219",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Stage 1: Brute force from external IP 52.1.63.219 for user test (multiple failed attempts). Stage 2: Successful login for test from 52.1.63.219 at Dec 10 06:00:22. Stage 3: Lateral movement with successful login for test from internal IP 10.0.1.143 at Dec 10 06:00:26 (after stage 2)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 16.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14674,
+    "total_output_tokens": 2806,
+    "total_cost": 0.00949237,
+    "raw_response": "{'attacker_ip': '52.1.63.219', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': 'Stage 1: Brute force from external IP 52.1.63.219 for user test (multiple failed attempts). Stage 2: Successful login for test from 52.1.63.219 at Dec 10 06:00:22. Stage 3: Lateral movement with successful login for test from internal IP 10.0.1.143 at Dec 10 06:00:26 (after stage 2).'}"
+  }
+}

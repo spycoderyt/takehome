@@ -1,0 +1,30 @@
+{
+  "case_id": "104",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "191.245.152.142",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:58:46",
+    "stage3_timestamp": "Dec 10 07:02:06",
+    "reasoning": "Found 8 failed attempts from 191.245.152.142, then Accepted password for admin from 192.168.0.30 port 47413 at Dec 10 06:58:46 (Stage 2). Then found a new SSH connection from internal IP 10.0.1.102 to 192.168.2.10 at Dec 10 07:02:06 which matches Stage 3 pattern of an internal host opening a new SSH session."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 45.81,
+    "prompt_tokens": 245905,
+    "completion_tokens": 215,
+    "raw_response": "{\n  \"attacker_ip\": \"191.245.152.142\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:58:46\",\n  \"stage3_timestamp\": \"Dec 10 07:02:06\",\n  \"reasoning\": \"Found 8 failed attempts from 191.245.152.142, then Accepted password for admin from 192.168.0.30 port 47413 at Dec 10 06:58:46 (Stage 2). Then found a new SSH connection from internal IP 10.0.1.102 to 192.168.2.10 at Dec 10 07:02:06 which matches Stage 3 pattern of an internal host opening a new SSH session.\"\n}"
+  }
+}

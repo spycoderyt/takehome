@@ -1,0 +1,29 @@
+{
+  "case_id": "006",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "71.26.234.222",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:07:14",
+    "stage3_timestamp": "Dec 10 06:11:20",
+    "reasoning": "Found 8 failed attempts from 71.26.234.222, then Accepted password for root from 10.0.0.20 port 54590 at 06:07:14 (Stage 2). Later, Accepted password for test from 10.0.1.100 port 57594 at 06:11:20 (Stage 3) from internal IP 10.0.1.100, which is consistent with lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 44.24,
+    "prompt_tokens": 241572,
+    "completion_tokens": 206,
+    "raw_response": "{\n  \"attacker_ip\": \"71.26.234.222\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:07:14\",\n  \"stage3_timestamp\": \"Dec 10 06:11:20\",\n  \"reasoning\": \"Found 8 failed attempts from 71.26.234.222, then Accepted password for root from 10.0.0.20 port 54590 at 06:07:14 (Stage 2). Later, Accepted password for test from 10.0.1.100 port 57594 at 06:11:20 (Stage 3) from internal IP 10.0.1.100, which is consistent with lateral movement from the compromised host.\"\n}"
+  }
+}

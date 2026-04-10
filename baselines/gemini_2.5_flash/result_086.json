@@ -1,0 +1,30 @@
+{
+  "case_id": "086",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "140.179.235.252",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:00:52",
+    "stage3_timestamp": "Dec 10 06:08:07",
+    "reasoning": "Found 8 failed attempts from 140.179.235.252, then Accepted password for pi from 140.179.235.252 at 06:00:52, followed by lateral movement from internal IP 192.168.0.30 at 06:08:07"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 3.81,
+    "prompt_tokens": 249098,
+    "completion_tokens": 183,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"140.179.235.252\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 06:00:52\",\n  \"stage3_timestamp\": \"Dec 10 06:08:07\",\n  \"reasoning\": \"Found 8 failed attempts from 140.179.235.252, then Accepted password for pi from 140.179.235.252 at 06:00:52, followed by lateral movement from internal IP 192.168.0.30 at 06:08:07\"\n}\n```"
+  }
+}

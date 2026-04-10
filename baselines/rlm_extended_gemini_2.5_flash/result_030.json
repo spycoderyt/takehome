@@ -1,0 +1,32 @@
+{
+  "case_id": "030",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "69.182.248.189",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:30",
+    "stage3_timestamp": "Dec 10 06:00:34",
+    "reasoning": "The kill chain was identified by first finding an IP that had both failed and successful login attempts (brute force candidate). This IP was identified as the attacker. The successful login from this attacker IP was considered Stage 2 (compromised machine). The subsequent login by the compromised user from an internal machine was considered Stage 3 (lateral movement)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 4.54,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 9323,
+    "total_output_tokens": 456,
+    "total_cost": 0.00229071,
+    "raw_response": "{'attacker_ip': '69.182.248.189', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 06:00:30', 'stage3_timestamp': 'Dec 10 06:00:34', 'reasoning': 'The kill chain was identified by first finding an IP that had both failed and successful login attempts (brute force candidate). This IP was identified as the attacker. The successful login from this attacker IP was considered Stage 2 (compromised machine). The subsequent login by the compromised user from an internal machine was considered Stage 3 (lateral movement).'}"
+  }
+}

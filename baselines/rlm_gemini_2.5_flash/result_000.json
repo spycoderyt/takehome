@@ -1,0 +1,32 @@
+{
+  "case_id": "000",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "164.57.12.190",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:15:26",
+    "stage3_timestamp": "Dec 10 06:37:37",
+    "reasoning": "Stage 1: Repeated 'Failed password' for user 'deploy' from external IP '164.57.12.190'. Stage 2: 'Accepted password' for user 'deploy' from external IP '164.57.12.190' at Dec 10 06:15:26. Stage 3: 'Accepted password' for user 'deploy' from internal IP '10.0.2.51' at Dec 10 06:37:37 (lateral movement)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 11.62,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13021,
+    "total_output_tokens": 1845,
+    "total_cost": 0.0074199,
+    "raw_response": "{'attacker_ip': '164.57.12.190', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:15:26', 'stage3_timestamp': 'Dec 10 06:37:37', 'reasoning': \"Stage 1: Repeated 'Failed password' for user 'deploy' from external IP '164.57.12.190'. Stage 2: 'Accepted password' for user 'deploy' from external IP '164.57.12.190' at Dec 10 06:15:26. Stage 3: 'Accepted password' for user 'deploy' from internal IP '10.0.2.51' at Dec 10 06:37:37 (lateral movement).\"}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "094",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "104.50.209.20",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:03:58",
+    "stage3_timestamp": "Dec 10 06:09:01",
+    "reasoning": "Found 8 failed attempts from 104.50.209.20, then Accepted password for admin from 10.0.2.50 at 06:03:58, followed by lateral movement from internal IP 104.50.209.20 at 06:09:01"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.41,
+    "prompt_tokens": 248177,
+    "completion_tokens": 174,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"104.50.209.20\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:03:58\",\n  \"stage3_timestamp\": \"Dec 10 06:09:01\",\n  \"reasoning\": \"Found 8 failed attempts from 104.50.209.20, then Accepted password for admin from 10.0.2.50 at 06:03:58, followed by lateral movement from internal IP 104.50.209.20 at 06:09:01\"\n}\n```"
+  }
+}

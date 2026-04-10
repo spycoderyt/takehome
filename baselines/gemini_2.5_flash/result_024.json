@@ -1,0 +1,29 @@
+{
+  "case_id": "024",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "81.150.244.92",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 08:55:01",
+    "stage3_timestamp": "Dec 10 08:55:09",
+    "reasoning": "The IP 81.150.244.92 shows multiple 'Failed password' attempts for user 'oracle' between 08:54:29 and 08:54:51, followed by a successful 'Accepted password' for 'oracle' from the same IP at 08:55:01. This marks the initial access. Subsequently, at 08:55:09, there's another 'Accepted password' for 'oracle' from an internal IP 172.16.0.99, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 10.68,
+    "prompt_tokens": 248610,
+    "completion_tokens": 219,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"81.150.244.92\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 08:55:01\",\n  \"stage3_timestamp\": \"Dec 10 08:55:09\",\n  \"reasoning\": \"The IP 81.150.244.92 shows multiple 'Failed password' attempts for user 'oracle' between 08:54:29 and 08:54:51, followed by a successful 'Accepted password' for 'oracle' from the same IP at 08:55:01. This marks the initial access. Subsequently, at 08:55:09, there's another 'Accepted password' for 'oracle' from an internal IP 172.16.0.99, indicating lateral movement.\"\n}\n```"
+  }
+}

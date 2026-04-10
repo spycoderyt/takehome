@@ -1,0 +1,32 @@
+{
+  "case_id": "046",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "213.45.161.212",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 06:00:21",
+    "stage3_timestamp": "Dec 10 06:00:22",
+    "reasoning": "The kill chain was identified by first finding the IP '213.45.161.212' which engaged in brute-force attacks. This attacker then successfully logged in as user 'ubuntu' at 'Dec 10 06:00:21'. Immediately after, lateral movement was detected from this compromised user at 'Dec 10 06:00:22'."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 27.43,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 26245,
+    "total_output_tokens": 1851,
+    "total_cost": 0.00894321,
+    "raw_response": "{'attacker_ip': '213.45.161.212', 'compromised_user': 'ubuntu', 'stage2_timestamp': 'Dec 10 06:00:21', 'stage3_timestamp': 'Dec 10 06:00:22', 'reasoning': \"The kill chain was identified by first finding the IP '213.45.161.212' which engaged in brute-force attacks. This attacker then successfully logged in as user 'ubuntu' at 'Dec 10 06:00:21'. Immediately after, lateral movement was detected from this compromised user at 'Dec 10 06:00:22'.\"}"
+  }
+}

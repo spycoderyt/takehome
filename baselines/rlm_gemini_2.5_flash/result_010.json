@@ -1,0 +1,32 @@
+{
+  "case_id": "010",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "1.2.3.4",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:15:27",
+    "stage3_timestamp": "Dec 10 06:20:00",
+    "reasoning": "External IP 1.2.3.4 conducted a brute force attack (Stage 1), then successfully logged in as user 'admin' (Stage 2) at Dec 10 06:15:27. Subsequently, user 'admin' logged in from an internal IP (10.0.0.1) (Stage 3) at Dec 10 06:20:00, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 11.08,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 18642,
+    "total_output_tokens": 1839,
+    "total_cost": 0.00826797,
+    "raw_response": "{'attacker_ip': '1.2.3.4', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 06:15:27', 'stage3_timestamp': 'Dec 10 06:20:00', 'reasoning': \"External IP 1.2.3.4 conducted a brute force attack (Stage 1), then successfully logged in as user 'admin' (Stage 2) at Dec 10 06:15:27. Subsequently, user 'admin' logged in from an internal IP (10.0.0.1) (Stage 3) at Dec 10 06:20:00, indicating lateral movement.\"}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "090",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "103.103.244.169",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:25:49",
+    "stage3_timestamp": "Dec 10 06:32:00",
+    "reasoning": "Found 15 failed attempts from 103.103.244.169, then Accepted password for admin from 10.0.0.25 port 43678 at 06:25:49 (Stage 2). Later, accepted password for deploy from 10.0.0.15 port 34025 at 06:32:00 (Stage 3), which is an internal IP from 10.x range."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 43.53,
+    "prompt_tokens": 244042,
+    "completion_tokens": 196,
+    "raw_response": "{\n  \"attacker_ip\": \"103.103.244.169\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:25:49\",\n  \"stage3_timestamp\": \"Dec 10 06:32:00\",\n  \"reasoning\": \"Found 15 failed attempts from 103.103.244.169, then Accepted password for admin from 10.0.0.25 port 43678 at 06:25:49 (Stage 2). Later, accepted password for deploy from 10.0.0.15 port 34025 at 06:32:00 (Stage 3), which is an internal IP from 10.x range.\"\n}"
+  }
+}

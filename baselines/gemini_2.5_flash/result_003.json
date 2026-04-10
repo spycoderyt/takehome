@@ -1,0 +1,29 @@
+{
+  "case_id": "003",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "217.223.109.67",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:26:07",
+    "stage3_timestamp": "Dec 10 06:26:20",
+    "reasoning": "The IP 217.223.109.67 made multiple failed password attempts for user 'pi' between 06:25:37 and 06:25:56. It then successfully authenticated as 'pi' at 06:26:07. Subsequently, at 06:26:20, an internal IP 172.16.0.119 successfully authenticated as 'pi', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 10.22,
+    "prompt_tokens": 246839,
+    "completion_tokens": 198,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"217.223.109.67\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 06:26:07\",\n  \"stage3_timestamp\": \"Dec 10 06:26:20\",\n  \"reasoning\": \"The IP 217.223.109.67 made multiple failed password attempts for user 'pi' between 06:25:37 and 06:25:56. It then successfully authenticated as 'pi' at 06:26:07. Subsequently, at 06:26:20, an internal IP 172.16.0.119 successfully authenticated as 'pi', indicating lateral movement.\"\n}\n```"
+  }
+}

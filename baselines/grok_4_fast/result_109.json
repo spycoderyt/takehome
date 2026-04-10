@@ -1,0 +1,30 @@
+{
+  "case_id": "109",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "37.61.9.213",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:32:42",
+    "stage3_timestamp": "Dec 10 07:32:57",
+    "reasoning": "Found 8 failed attempts from 37.61.9.213, then Accepted password at 07:32:42, followed by lateral movement from internal IP 172.16.0.119 at 07:32:57"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 57.33,
+    "prompt_tokens": 180308,
+    "completion_tokens": 6331,
+    "raw_response": "{\n  \"attacker_ip\": \"37.61.9.213\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 07:32:42\",\n  \"stage3_timestamp\": \"Dec 10 07:32:57\",\n  \"reasoning\": \"Found 8 failed attempts from 37.61.9.213, then Accepted password at 07:32:42, followed by lateral movement from internal IP 172.16.0.119 at 07:32:57\"\n}"
+  }
+}

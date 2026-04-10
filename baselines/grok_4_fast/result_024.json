@@ -1,0 +1,29 @@
+{
+  "case_id": "024",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "81.150.244.92",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 08:55:01",
+    "stage3_timestamp": "Dec 10 08:55:09",
+    "reasoning": "Found 8 failed password attempts for invalid user oracle from external IP 81.150.244.92, then Accepted password for oracle from 81.150.244.92 at 08:55:01, followed by lateral movement with Accepted password for oracle from internal IP 172.16.0.99 at 08:55:09"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 21.62,
+    "prompt_tokens": 182183,
+    "completion_tokens": 1200,
+    "raw_response": "{\n  \"attacker_ip\": \"81.150.244.92\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 08:55:01\",\n  \"stage3_timestamp\": \"Dec 10 08:55:09\",\n  \"reasoning\": \"Found 8 failed password attempts for invalid user oracle from external IP 81.150.244.92, then Accepted password for oracle from 81.150.244.92 at 08:55:01, followed by lateral movement with Accepted password for oracle from internal IP 172.16.0.99 at 08:55:09\"\n}"
+  }
+}

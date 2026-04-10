@@ -1,0 +1,32 @@
+{
+  "case_id": "107",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "52.99.151.232",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 07:34:10",
+    "stage3_timestamp": "Dec 10 07:34:22",
+    "reasoning": "Brute force detected from 52.99.151.232, user root compromised at Dec 10 07:34:10. Lateral movement by root detected at Dec 10 07:34:22."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 30.72,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 44521,
+    "total_output_tokens": 5552,
+    "total_cost": 0.02586281,
+    "raw_response": "{'attacker_ip': '52.99.151.232', 'compromised_user': 'root', 'stage2_timestamp': 'Dec 10 07:34:10', 'stage3_timestamp': 'Dec 10 07:34:22', 'reasoning': 'Brute force detected from 52.99.151.232, user root compromised at Dec 10 07:34:10. Lateral movement by root detected at Dec 10 07:34:22.'}"
+  }
+}

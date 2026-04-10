@@ -1,0 +1,36 @@
+{
+  "case_id": "097",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "76.157.144.106",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 07:33:55",
+    "stage3_timestamp": "Dec 10 07:34:06",
+    "reasons": [
+      "Brute force attempts from 76.157.144.106.",
+      "Successful login of user 'git' from attacker IP 76.157.144.106 at Dec 10 07:33:55.",
+      "Lateral movement by compromised user 'git' to IP '10.0.1.250' at Dec 10 07:34:06."
+    ]
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 23.59,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 35370,
+    "total_output_tokens": 4281,
+    "total_cost": 0.016636289999999998,
+    "raw_response": "{'attacker_ip': '76.157.144.106', 'compromised_user': 'git', 'stage2_timestamp': 'Dec 10 07:33:55', 'stage3_timestamp': 'Dec 10 07:34:06', 'reasons': ['Brute force attempts from 76.157.144.106.', \"Successful login of user 'git' from attacker IP 76.157.144.106 at Dec 10 07:33:55.\", \"Lateral movement by compromised user 'git' to IP '10.0.1.250' at Dec 10 07:34:06.\"]}"
+  }
+}

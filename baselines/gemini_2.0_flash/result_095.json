@@ -1,0 +1,30 @@
+{
+  "case_id": "095",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "16.75.174.57",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:06:08",
+    "stage3_timestamp": "Dec 10 06:14:12",
+    "reasoning": "Found 8 failed attempts from 16.75.174.57, then pam_unix(sshd:session): session opened for user deploy by (uid=0) at 06:06:08, followed by Accepted password for deploy from internal IP 192.168.2.15 at 06:14:12"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.16,
+    "prompt_tokens": 248449,
+    "completion_tokens": 178,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"16.75.174.57\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 06:06:08\",\n  \"stage3_timestamp\": \"Dec 10 06:14:12\",\n  \"reasoning\": \"Found 8 failed attempts from 16.75.174.57, then pam_unix(sshd:session): session opened for user deploy by (uid=0) at 06:06:08, followed by Accepted password for deploy from internal IP 192.168.2.15 at 06:14:12\"\n}\n```"
+  }
+}

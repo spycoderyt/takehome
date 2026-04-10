@@ -1,0 +1,29 @@
+{
+  "case_id": "072",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "135.219.126.59",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 06:02:47",
+    "stage3_timestamp": "Dec 10 06:10:29",
+    "reasoning": "Found 8 failed attempts from 135.219.126.59, then Accepted password for oracle from 192.168.2.20 port 57259 ssh2 at 06:02:47 (Stage 2). Then later, Accepted password for guest from 10.0.1.100 port 32869 ssh2 at 06:10:29 (Stage 3) which is from an internal IP address."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 43.05,
+    "prompt_tokens": 242727,
+    "completion_tokens": 198,
+    "raw_response": "{\n  \"attacker_ip\": \"135.219.126.59\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 06:02:47\",\n  \"stage3_timestamp\": \"Dec 10 06:10:29\",\n  \"reasoning\": \"Found 8 failed attempts from 135.219.126.59, then Accepted password for oracle from 192.168.2.20 port 57259 ssh2 at 06:02:47 (Stage 2). Then later, Accepted password for guest from 10.0.1.100 port 32869 ssh2 at 06:10:29 (Stage 3) which is from an internal IP address.\"\n}"
+  }
+}

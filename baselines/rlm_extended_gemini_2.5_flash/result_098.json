@@ -1,0 +1,26 @@
+{
+  "case_id": "098",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 49.46,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 158192,
+    "total_output_tokens": 7010,
+    "total_cost": 0.03500936,
+    "raw_response": "A multi-stage SSH attack kill chain has been identified:\n\n1.  **Initial Compromise (Brute Force Attack):**\n    *   **Attacker IP:** 221.234.38.158\n    *   **Targeted User:** oracle\n    *   **Failure Count:** 8\n    *   **Successful Login Count:** 1\n\n2.  **Successful Login Event:**\n    *   **Compromised User:** oracle\n    *   **Timestamp:** Dec 10 07:31:57\n    *   **Log Line Number:** 2253\n\n3.  **Lateral Movement Detected:**\n    The compromised user 'oracle' made subsequent logins from the initial compromise time.\n    *   **Login Events (Timestamp, IP, Log Line Number):**\n        - Dec 10 06:06:25 from IP: 10.0.2.51 (Line: 163)\n        - Dec 10 06:12:49 from IP: 10.0.1.102 (Line: 311)\n        - Dec 10 06:17:29 from IP: 10.0.0.20 (Line: 433)\n        - Dec 10 06:35:38 from IP: 10.0.0.20 (Line: 881)\n        - Dec 10 07:03:25 from IP: 192.168.2.15 (Line: 1546)\n        - Dec 10 07:08:34 from IP: 192.168.2.5 (Line: 1678)\n        - Dec 10 07:13:26 from IP: 192.168.0.10 (Line: 1799)\n        - Dec 10 07:15:28 from IP: 10.0.2.50 (Line: 1845)\n        - Dec 10 07:24:48 from IP: 192.168.0.30 (Line: 2085)\n        - Dec 10 07:32:08 from IP: 10.0.1.234 (Line: 2258)\n        - Dec 10 07:34:47 from IP: 192.168.2.15 (Line: 2323)\n        - Dec 10 07:46:57 from IP: 10.0.1.100 (Line: 2611)\n        - Dec 10 07:59:19 from IP: 10.0.2.50 (Line: 2911)\n        - Dec 10 08:10:59 from IP: 10.0.2.51 (Line: 3197)\n        - Dec 10 08:24:43 from IP: 192.168.0.10 (Line: 3531)\n        - Dec 10 08:37:20 from IP: 10.0.0.15 (Line: 3836)\n        - Dec 10 08:40:29 from IP: 10.0.2.50 (Line: 3911)\n        - Dec 10 08:50:37 from IP: 10.0.0.10 (Line: 4139)\n        - Dec 10 09:03:14 from IP: 10.0.0.10 (Line: 4435)"
+  }
+}

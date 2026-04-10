@@ -1,0 +1,30 @@
+{
+  "case_id": "084",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "197.228.117.23",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:12:17",
+    "stage3_timestamp": "Dec 10 06:12:54",
+    "reasoning": "Found 8 failed attempts from 197.228.117.23 for user admin between 06:11:52 and 06:12:04, then an Accepted password for admin from internal IP 192.168.0.20 at 06:12:17 (Stage 2). This was followed by another Accepted password for admin from internal IP 10.0.0.25 at 06:12:54 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.69,
+    "prompt_tokens": 248878,
+    "completion_tokens": 214,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"197.228.117.23\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:12:17\",\n  \"stage3_timestamp\": \"Dec 10 06:12:54\",\n  \"reasoning\": \"Found 8 failed attempts from 197.228.117.23 for user admin between 06:11:52 and 06:12:04, then an Accepted password for admin from internal IP 192.168.0.20 at 06:12:17 (Stage 2). This was followed by another Accepted password for admin from internal IP 10.0.0.25 at 06:12:54 (Stage 3).\"\n}\n```"
+  }
+}

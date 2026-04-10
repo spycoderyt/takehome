@@ -1,0 +1,32 @@
+{
+  "case_id": "064",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "27.68.102.247",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Stage 1 & 2: External IP '27.68.102.247' initiated brute-force attempts and successfully logged in as user 'user' at 'Dec 10 06:00:23'.\nStage 3: A subsequent login as 'user' occurred from internal IP '10.0.0.136' at 'Dec 10 06:00:25', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 44.65,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 68256,
+    "total_output_tokens": 8364,
+    "total_cost": 0.03064917,
+    "raw_response": "{'attacker_ip': '27.68.102.247', 'compromised_user': 'user', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': \"Stage 1 & 2: External IP '27.68.102.247' initiated brute-force attempts and successfully logged in as user 'user' at 'Dec 10 06:00:23'.\\nStage 3: A subsequent login as 'user' occurred from internal IP '10.0.0.136' at 'Dec 10 06:00:25', indicating lateral movement.\"}"
+  }
+}

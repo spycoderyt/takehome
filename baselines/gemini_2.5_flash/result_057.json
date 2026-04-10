@@ -1,0 +1,29 @@
+{
+  "case_id": "057",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "112.223.114.168",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:00:18",
+    "stage3_timestamp": "Dec 10 06:00:21",
+    "reasoning": "The IP 112.223.114.168 made 8 failed login attempts for user 'admin' between 06:00:02 and 06:00:17. This is followed by a successful login for 'admin' from the same IP at 06:00:18, marking initial access. Subsequently, at 06:00:21, a new SSH session is opened from the internal IP 10.0.0.127 for the 'admin' user, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.92,
+    "prompt_tokens": 116154,
+    "completion_tokens": 218,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"112.223.114.168\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:18\",\n  \"stage3_timestamp\": \"Dec 10 06:00:21\",\n  \"reasoning\": \"The IP 112.223.114.168 made 8 failed login attempts for user 'admin' between 06:00:02 and 06:00:17. This is followed by a successful login for 'admin' from the same IP at 06:00:18, marking initial access. Subsequently, at 06:00:21, a new SSH session is opened from the internal IP 10.0.0.127 for the 'admin' user, indicating lateral movement.\"\n}\n```"
+  }
+}

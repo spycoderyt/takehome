@@ -1,0 +1,29 @@
+{
+  "case_id": "069",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "212.108.161.127",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:00:20",
+    "stage3_timestamp": "Dec 10 06:00:24",
+    "reasoning": "The IP address 212.108.161.127 shows 8 'Failed password' attempts for user 'user' between 06:00:04 and 06:00:19, indicating a brute-force attack (Stage 1). At 06:00:20, there is an 'Accepted password' for 'user' from 212.108.161.127, marking the initial access (Stage 2). Subsequently, at 06:00:24, an 'Accepted password' for 'user' from an internal IP address 10.0.1.103 indicates lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.48,
+    "prompt_tokens": 116172,
+    "completion_tokens": 255,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"212.108.161.127\",\n  \"compromised_user\": \"user\",\n  \"stage2_timestamp\": \"Dec 10 06:00:20\",\n  \"stage3_timestamp\": \"Dec 10 06:00:24\",\n  \"reasoning\": \"The IP address 212.108.161.127 shows 8 'Failed password' attempts for user 'user' between 06:00:04 and 06:00:19, indicating a brute-force attack (Stage 1). At 06:00:20, there is an 'Accepted password' for 'user' from 212.108.161.127, marking the initial access (Stage 2). Subsequently, at 06:00:24, an 'Accepted password' for 'user' from an internal IP address 10.0.1.103 indicates lateral movement (Stage 3).\"\n}\n```"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "020",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "47.146.107.78",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 08:28:43",
+    "stage3_timestamp": "Dec 10 09:00:17",
+    "reasoning": "Found multiple failed attempts from 47.146.107.78, then Accepted password for deploy at 08:28:43, followed by lateral movement from internal IP 10.0.1.102 at 09:00:17"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 8.7,
+    "prompt_tokens": 247988,
+    "completion_tokens": 159,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"47.146.107.78\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 08:28:43\",\n  \"stage3_timestamp\": \"Dec 10 09:00:17\",\n  \"reasoning\": \"Found multiple failed attempts from 47.146.107.78, then Accepted password for deploy at 08:28:43, followed by lateral movement from internal IP 10.0.1.102 at 09:00:17\"\n}\n```"
+  }
+}

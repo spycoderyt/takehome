@@ -1,0 +1,30 @@
+{
+  "case_id": "093",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "44.77.138.23",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 07:33:43",
+    "stage3_timestamp": "Dec 10 07:34:01",
+    "reasoning": "The IP 44.77.138.23 shows numerous 'Failed password' attempts for user 'ubuntu' starting from Dec 10 06:00:25. A successful login for 'ubuntu' from this IP occurs at Dec 10 07:33:43. Subsequently, at Dec 10 07:34:01, there's an 'Accepted password' for 'ubuntu' from an internal IP 10.0.0.214, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.6167,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.76,
+    "prompt_tokens": 248769,
+    "completion_tokens": 211,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"44.77.138.23\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 07:33:43\",\n  \"stage3_timestamp\": \"Dec 10 07:34:01\",\n  \"reasoning\": \"The IP 44.77.138.23 shows numerous 'Failed password' attempts for user 'ubuntu' starting from Dec 10 06:00:25. A successful login for 'ubuntu' from this IP occurs at Dec 10 07:33:43. Subsequently, at Dec 10 07:34:01, there's an 'Accepted password' for 'ubuntu' from an internal IP 10.0.0.214, indicating lateral movement.\"\n}\n```"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "028",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "80.137.27.39",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 08:45:53",
+    "stage3_timestamp": "Dec 10 08:46:10",
+    "reasoning": "Stage 1 & 2 identified: Attacker IP 80.137.27.39 brute-forced user ubuntu and successfully logged in at Dec 10 08:45:53.\nStage 3 identified: Lateral movement by compromised user ubuntu from internal IP 172.16.0.11 at Dec 10 08:46:10."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 13.56,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 21828,
+    "total_output_tokens": 2285,
+    "total_cost": 0.008961769999999999,
+    "raw_response": "{'attacker_ip': '80.137.27.39', 'compromised_user': 'ubuntu', 'stage2_timestamp': 'Dec 10 08:45:53', 'stage3_timestamp': 'Dec 10 08:46:10', 'reasoning': 'Stage 1 & 2 identified: Attacker IP 80.137.27.39 brute-forced user ubuntu and successfully logged in at Dec 10 08:45:53.\\nStage 3 identified: Lateral movement by compromised user ubuntu from internal IP 172.16.0.11 at Dec 10 08:46:10.'}"
+  }
+}

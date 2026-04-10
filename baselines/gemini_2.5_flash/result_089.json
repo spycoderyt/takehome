@@ -1,0 +1,30 @@
+{
+  "case_id": "089",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "161.16.59.213",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:44",
+    "stage3_timestamp": "Dec 10 07:33:54",
+    "reasoning": "The IP 161.16.59.213 made numerous failed login attempts for user 'guest' starting from Dec 10 06:04:00. A successful login for 'guest' from 161.16.59.213 occurred at Dec 10 07:33:44. Subsequently, at Dec 10 07:33:54, a new SSH session was opened for user 'guest' from an internal IP 10.0.1.45, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.6167,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.2,
+    "prompt_tokens": 247673,
+    "completion_tokens": 221,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"161.16.59.213\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 07:33:44\",\n  \"stage3_timestamp\": \"Dec 10 07:33:54\",\n  \"reasoning\": \"The IP 161.16.59.213 made numerous failed login attempts for user 'guest' starting from Dec 10 06:04:00. A successful login for 'guest' from 161.16.59.213 occurred at Dec 10 07:33:44. Subsequently, at Dec 10 07:33:54, a new SSH session was opened for user 'guest' from an internal IP 10.0.1.45, indicating lateral movement.\"\n}\n```"
+  }
+}

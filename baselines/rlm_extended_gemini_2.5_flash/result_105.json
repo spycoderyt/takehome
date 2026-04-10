@@ -1,0 +1,32 @@
+{
+  "case_id": "105",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "165.119.91.31",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:23",
+    "stage3_timestamp": "Dec 10 06:09:08",
+    "reasoning": "Identified the attacker using brute-force candidates, then traced successful logins from the attacker IP to find the compromised user, and finally looked for lateral movement by that user."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 5.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11169,
+    "total_output_tokens": 681,
+    "total_cost": 0.0031305300000000003,
+    "raw_response": "{'attacker_ip': '165.119.91.31', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 07:33:23', 'stage3_timestamp': 'Dec 10 06:09:08', 'reasoning': 'Identified the attacker using brute-force candidates, then traced successful logins from the attacker IP to find the compromised user, and finally looked for lateral movement by that user.'}"
+  }
+}

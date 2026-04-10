@@ -1,0 +1,32 @@
+{
+  "case_id": "003",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "217.223.109.67",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:26:07",
+    "stage3_timestamp": "Dec 10 06:26:20",
+    "reasoning": "Stage 2: Successful login by 'pi' from external attacker IP '217.223.109.67' at 'Dec 10 06:26:07'. This IP previously showed failed attempts (Stage 1).\nStage 3: Lateral movement detected for user 'pi' from internal IP '172.16.0.119' at 'Dec 10 06:26:20'."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 11.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 12924,
+    "total_output_tokens": 1841,
+    "total_cost": 0.00765458,
+    "raw_response": "{'attacker_ip': '217.223.109.67', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:26:07', 'stage3_timestamp': 'Dec 10 06:26:20', 'reasoning': \"Stage 2: Successful login by 'pi' from external attacker IP '217.223.109.67' at 'Dec 10 06:26:07'. This IP previously showed failed attempts (Stage 1).\\nStage 3: Lateral movement detected for user 'pi' from internal IP '172.16.0.119' at 'Dec 10 06:26:20'.\"}"
+  }
+}

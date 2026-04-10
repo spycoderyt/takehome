@@ -1,0 +1,32 @@
+{
+  "case_id": "087",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "99.0.145.238",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:48",
+    "stage3_timestamp": "Dec 10 06:03:07",
+    "reasoning": "An attacker from 99.0.145.238 performed a brute-force attack, successfully logging in as user 'guest'. Following this, the attacker (using the compromised 'guest' account) performed lateral movement to an internal host."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 5.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13440,
+    "total_output_tokens": 537,
+    "total_cost": 0.004275599999999999,
+    "raw_response": "{'attacker_ip': '99.0.145.238', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 07:33:48', 'stage3_timestamp': 'Dec 10 06:03:07', 'reasoning': \"An attacker from 99.0.145.238 performed a brute-force attack, successfully logging in as user 'guest'. Following this, the attacker (using the compromised 'guest' account) performed lateral movement to an internal host.\"}"
+  }
+}

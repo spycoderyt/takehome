@@ -1,0 +1,33 @@
+{
+  "case_id": "095",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "188.156.127.102",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 07:34:02",
+    "stage3_timestamp": "Dec 10 08:13:06",
+    "reasoning": "Stage 1: Brute force attempts from external IP 188.156.127.102 against user deploy (e.g., 'Dec 10 07:33:28 LabSZ sshd[15176]: Failed password for invalid user deploy from 188.156.127.102 port 34127 ssh2'). Stage 2: Successful login by 'deploy' from external IP 188.156.127.102 at Dec 10 07:34:02 ('Dec 10 07:34:02 LabSZ sshd[15028]: Accepted password for deploy from 188.156.127.102 port 50643 ssh2'). Stage 3: Lateral movement by compromised user 'deploy' from internal IP 192.168.2.15 at Dec 10 08:13:06 ('Dec 10 08:13:06 LabSZ sshd[20908]: Accepted password for deploy from 192.168.2.15 port 57215 ssh2')."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 12.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13440,
+    "total_output_tokens": 2013,
+    "total_cost": 0.00851559,
+    "raw_response": "{'attacker_ip': '188.156.127.102', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 07:34:02', 'stage3_timestamp': 'Dec 10 08:13:06', 'reasoning': \"Stage 1: Brute force attempts from external IP 188.156.127.102 against user deploy (e.g., 'Dec 10 07:33:28 LabSZ sshd[15176]: Failed password for invalid user deploy from 188.156.127.102 port 34127 ssh2'). Stage 2: Successful login by 'deploy' from external IP 188.156.127.102 at Dec 10 07:34:02 ('Dec 10 07:34:02 LabSZ sshd[15028]: Accepted password for deploy from 188.156.127.102 port 50643 ssh2'). Stage 3: Lateral movement by compromised user 'deploy' from internal IP 192.168.2.15 at Dec 10 08:13:06 ('Dec 10 08:13:06 LabSZ sshd[20908]: Accepted password for deploy from 192.168.2.15 port 57215 ssh2').\"}"
+  }
+}

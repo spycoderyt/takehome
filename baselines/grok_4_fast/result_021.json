@@ -1,0 +1,23 @@
+{
+  "case_id": "021",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 16.02,
+    "prompt_tokens": 181056,
+    "completion_tokens": 1135,
+    "raw_response": "{\n  \"attacker_ip\": \"67.156.100.71\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 08:51:18\",\n  \"stage3_timestamp\": \""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "008",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "219.83.83.190",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:22:22",
+    "stage3_timestamp": "Dec 10 06:07:47",
+    "reasoning": "Identified brute force candidates, then traced the initial successful login (stage 2) and subsequent lateral movement (stage 3) by the compromised user."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 12.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 25499,
+    "total_output_tokens": 883,
+    "total_cost": 0.00576373,
+    "raw_response": "{'attacker_ip': '219.83.83.190', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 06:22:22', 'stage3_timestamp': 'Dec 10 06:07:47', 'reasoning': 'Identified brute force candidates, then traced the initial successful login (stage 2) and subsequent lateral movement (stage 3) by the compromised user.'}"
+  }
+}

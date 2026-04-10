@@ -1,0 +1,30 @@
+{
+  "case_id": "101",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "219.54.201.95",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:20:05",
+    "stage3_timestamp": "Dec 10 06:20:13",
+    "reasoning": "The IP 219.54.201.95 shows numerous 'Failed password' attempts for user 'ftp' starting from 06:00:18. A successful authentication for 'ftp' from this IP occurs at 06:20:05, marking Stage 2. Subsequently, at 06:20:13, another 'session opened for user ftp' is logged, indicating lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 9.14,
+    "prompt_tokens": 250432,
+    "completion_tokens": 189,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"219.54.201.95\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 06:20:05\",\n  \"stage3_timestamp\": \"Dec 10 06:20:13\",\n  \"reasoning\": \"The IP 219.54.201.95 shows numerous 'Failed password' attempts for user 'ftp' starting from 06:00:18. A successful authentication for 'ftp' from this IP occurs at 06:20:05, marking Stage 2. Subsequently, at 06:20:13, another 'session opened for user ftp' is logged, indicating lateral movement from the compromised host.\"\n}\n```"
+  }
+}

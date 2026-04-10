@@ -1,0 +1,29 @@
+{
+  "case_id": "060",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "39.183.43.30",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Found multiple 'Failed password' attempts from 39.183.43.30, then 'Accepted password' for user ftp from the same external IP at 06:00:22 (Stage 2). Then 'Accepted password' for user ftp from internal IP 192.168.1.122 at 06:00:26 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 16.43,
+    "prompt_tokens": 58545,
+    "completion_tokens": 171,
+    "raw_response": "{\n  \"attacker_ip\": \"39.183.43.30\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 06:00:22\",\n  \"stage3_timestamp\": \"Dec 10 06:00:26\",\n  \"reasoning\": \"Found multiple 'Failed password' attempts from 39.183.43.30, then 'Accepted password' for user ftp from the same external IP at 06:00:22 (Stage 2). Then 'Accepted password' for user ftp from internal IP 192.168.1.122 at 06:00:26 (Stage 3).\"\n}"
+  }
+}

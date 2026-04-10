@@ -1,0 +1,33 @@
+{
+  "case_id": "100",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "143.212.118.21",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 07:34:33",
+    "stage3_timestamp": "Dec 10 07:34:43",
+    "reasoning": "The attacker 143.212.118.21 successfully logged in as oracle, and then later logged in from internal IP 10.0.1.85 as the same user."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 11.09,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 15665,
+    "total_output_tokens": 1303,
+    "total_cost": 0.0020877,
+    "raw_response": "{'attacker_ip': '143.212.118.21', 'compromised_user': 'oracle', 'stage2_timestamp': 'Dec 10 07:34:33', 'stage3_timestamp': 'Dec 10 07:34:43', 'reasoning': 'The attacker 143.212.118.21 successfully logged in as oracle, and then later logged in from internal IP 10.0.1.85 as the same user.'}"
+  }
+}

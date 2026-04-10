@@ -1,0 +1,32 @@
+{
+  "case_id": "060",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "39.183.43.30",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Stage 1: Brute force attempts from external IP 39.183.43.30. Stage 2: Successful login for user 'ftp' from external IP 39.183.43.30 at Dec 10 06:00:22. Stage 3: Lateral movement detected with successful login for user 'ftp' from internal IP at Dec 10 06:00:26, after the initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 13.09,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13178,
+    "total_output_tokens": 1931,
+    "total_cost": 0.00823199,
+    "raw_response": "{'attacker_ip': '39.183.43.30', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': \"Stage 1: Brute force attempts from external IP 39.183.43.30. Stage 2: Successful login for user 'ftp' from external IP 39.183.43.30 at Dec 10 06:00:22. Stage 3: Lateral movement detected with successful login for user 'ftp' from internal IP at Dec 10 06:00:26, after the initial compromise.\"}"
+  }
+}

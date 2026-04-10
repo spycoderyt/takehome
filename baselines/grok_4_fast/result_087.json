@@ -1,0 +1,30 @@
+{
+  "case_id": "087",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "99.0.145.238",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:48",
+    "stage3_timestamp": "Dec 10 07:33:59",
+    "reasoning": "Found 8 failed attempts from 99.0.145.238 for invalid user guest, then Accepted password for guest at 07:33:48 from external IP, followed by lateral movement Accepted password for guest from internal IP 172.16.0.55 at 07:33:59"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 44.75,
+    "prompt_tokens": 181510,
+    "completion_tokens": 3969,
+    "raw_response": "{\n  \"attacker_ip\": \"99.0.145.238\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 07:33:48\",\n  \"stage3_timestamp\": \"Dec 10 07:33:59\",\n  \"reasoning\": \"Found 8 failed attempts from 99.0.145.238 for invalid user guest, then Accepted password for guest at 07:33:48 from external IP, followed by lateral movement Accepted password for guest from internal IP 172.16.0.55 at 07:33:59\"\n}"
+  }
+}

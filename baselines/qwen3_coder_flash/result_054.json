@@ -1,0 +1,29 @@
+{
+  "case_id": "054",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "112.225.196.159",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Found multiple 'Failed password' attempts from 112.225.196.159, then 'Accepted password' for user pi at 06:00:23 from the same external IP (Stage 2). Immediately afterwards, 'Accepted password' for user pi from internal IP 172.16.0.90 at 06:00:25 (Stage 3)"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 7.02,
+    "prompt_tokens": 29770,
+    "completion_tokens": 176,
+    "raw_response": "{\n  \"attacker_ip\": \"112.225.196.159\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 06:00:23\",\n  \"stage3_timestamp\": \"Dec 10 06:00:25\",\n  \"reasoning\": \"Found multiple 'Failed password' attempts from 112.225.196.159, then 'Accepted password' for user pi at 06:00:23 from the same external IP (Stage 2). Immediately afterwards, 'Accepted password' for user pi from internal IP 172.16.0.90 at 06:00:25 (Stage 3)\"\n}"
+  }
+}

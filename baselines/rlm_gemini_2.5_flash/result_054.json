@@ -1,0 +1,32 @@
+{
+  "case_id": "054",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "112.225.196.159",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Stage 1 & 2: External IP 112.225.196.159 brute-forced user 'pi' (evidenced by failed attempts) and then successfully logged in at Dec 10 06:00:23.\nStage 3: Lateral movement detected. User 'pi' logged in from internal IP 172.16.0.90 at Dec 10 06:00:25, after the initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 12.19,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 12979,
+    "total_output_tokens": 2019,
+    "total_cost": 0.0078423,
+    "raw_response": "{'attacker_ip': '112.225.196.159', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': \"Stage 1 & 2: External IP 112.225.196.159 brute-forced user 'pi' (evidenced by failed attempts) and then successfully logged in at Dec 10 06:00:23.\\nStage 3: Lateral movement detected. User 'pi' logged in from internal IP 172.16.0.90 at Dec 10 06:00:25, after the initial compromise.\"}"
+  }
+}

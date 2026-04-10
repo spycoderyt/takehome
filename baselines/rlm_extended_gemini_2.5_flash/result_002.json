@@ -1,0 +1,32 @@
+{
+  "case_id": "002",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "2.249.44.142",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:18:18",
+    "stage3_timestamp": "Dec 10 06:14:34",
+    "reasoning": "The attack began with a brute-force attempt from IP 2.249.44.142 targeting user 'pi'. After successful login at Dec 10 06:18:18, the attacker used the compromised 'pi' account to perform lateral movement to internal IP 10.0.0.15 at Dec 10 06:14:34."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 8.08,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 21717,
+    "total_output_tokens": 791,
+    "total_cost": 0.00466724,
+    "raw_response": "{'attacker_ip': '2.249.44.142', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:18:18', 'stage3_timestamp': 'Dec 10 06:14:34', 'reasoning': \"The attack began with a brute-force attempt from IP 2.249.44.142 targeting user 'pi'. After successful login at Dec 10 06:18:18, the attacker used the compromised 'pi' account to perform lateral movement to internal IP 10.0.0.15 at Dec 10 06:14:34.\"}"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "080",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "32.150.222.236",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 07:33:46",
+    "stage3_timestamp": "Dec 10 07:34:01",
+    "reasoning": "Stage 1 & 2: External IP 32.150.222.236 had failed attempts for user user and then successfully logged in at Dec 10 07:33:46.\nStage 3: Internal IP 172.16.0.131 successfully logged in as user at Dec 10 07:34:01, representing lateral movement after initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 28.09,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 32301,
+    "total_output_tokens": 4885,
+    "total_cost": 0.01887988,
+    "raw_response": "{'attacker_ip': '32.150.222.236', 'compromised_user': 'user', 'stage2_timestamp': 'Dec 10 07:33:46', 'stage3_timestamp': 'Dec 10 07:34:01', 'reasoning': 'Stage 1 & 2: External IP 32.150.222.236 had failed attempts for user user and then successfully logged in at Dec 10 07:33:46.\\nStage 3: Internal IP 172.16.0.131 successfully logged in as user at Dec 10 07:34:01, representing lateral movement after initial compromise.'}"
+  }
+}

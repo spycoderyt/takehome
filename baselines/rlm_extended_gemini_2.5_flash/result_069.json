@@ -1,0 +1,32 @@
+{
+  "case_id": "069",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "131.221.239.56",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "The kill chain was identified by first finding brute force candidates, then identifying the successful login of the attacker, and finally tracking the lateral movement of the compromised user."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 9.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 25324,
+    "total_output_tokens": 865,
+    "total_cost": 0.005121100000000001,
+    "raw_response": "{'attacker_ip': '131.221.239.56', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:26', 'reasoning': 'The kill chain was identified by first finding brute force candidates, then identifying the successful login of the attacker, and finally tracking the lateral movement of the compromised user.'}"
+  }
+}

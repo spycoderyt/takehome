@@ -1,0 +1,30 @@
+{
+  "case_id": "100",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "143.212.118.21",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 07:34:33",
+    "stage3_timestamp": "Dec 10 07:34:43",
+    "reasoning": "Found 8 failed attempts from 143.212.118.21, then Accepted password for oracle at 07:34:33, followed by lateral movement from internal IP 10.0.1.85 at 07:34:43"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 70.7,
+    "prompt_tokens": 179840,
+    "completion_tokens": 6218,
+    "raw_response": "{\n  \"attacker_ip\": \"143.212.118.21\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 07:34:33\",\n  \"stage3_timestamp\": \"Dec 10 07:34:43\",\n  \"reasoning\": \"Found 8 failed attempts from 143.212.118.21, then Accepted password for oracle at 07:34:33, followed by lateral movement from internal IP 10.0.1.85 at 07:34:43\"\n}"
+  }
+}

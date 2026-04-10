@@ -1,0 +1,29 @@
+{
+  "case_id": "066",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "34.43.197.187",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:00:21",
+    "stage3_timestamp": "Dec 10 06:00:22",
+    "reasoning": "The IP address 34.43.197.187 made 8 failed login attempts for user 'root' between 06:00:03 and 06:00:17. A successful login for 'root' from 34.43.197.187 occurred at 06:00:21 (Stage 2). Subsequently, a successful login for 'root' from an internal IP address 192.168.1.98 occurred at 06:00:22, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.58,
+    "prompt_tokens": 116156,
+    "completion_tokens": 228,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"34.43.197.187\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:00:21\",\n  \"stage3_timestamp\": \"Dec 10 06:00:22\",\n  \"reasoning\": \"The IP address 34.43.197.187 made 8 failed login attempts for user 'root' between 06:00:03 and 06:00:17. A successful login for 'root' from 34.43.197.187 occurred at 06:00:21 (Stage 2). Subsequently, a successful login for 'root' from an internal IP address 192.168.1.98 occurred at 06:00:22, indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

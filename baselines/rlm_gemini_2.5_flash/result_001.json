@@ -1,0 +1,35 @@
+{
+  "case_id": "001",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "error": "Could not identify all 3 stages of the kill chain based on the logs and rules.",
+    "details": {
+      "attacker_ip": null,
+      "compromised_user": null,
+      "stage2_timestamp": null,
+      "stage3_timestamp": "Not found.",
+      "reasoning": "No (external IP, user) pair was found where a successful login ('Accepted password') occurred after a failed login ('Failed password'). The logs do not show a brute-force attack successfully leading to a compromise."
+    }
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 110.37,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 225693,
+    "total_output_tokens": 23428,
+    "total_cost": 0.09345805,
+    "raw_response": "{'error': 'Could not identify all 3 stages of the kill chain based on the logs and rules.', 'details': {'attacker_ip': None, 'compromised_user': None, 'stage2_timestamp': None, 'stage3_timestamp': 'Not found.', 'reasoning': \"No (external IP, user) pair was found where a successful login ('Accepted password') occurred after a failed login ('Failed password'). The logs do not show a brute-force attack successfully leading to a compromise.\"}}"
+  }
+}

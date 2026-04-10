@@ -1,0 +1,29 @@
+{
+  "case_id": "015",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "133.209.147.146",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:01:53",
+    "stage3_timestamp": "Dec 10 06:04:31",
+    "reasoning": "Found 8 failed attempts from 133.209.147.146, then Accepted password for admin from 10.0.2.50 port 38112 at 06:01:53 (Stage 2). Later, accepted password for deploy from 192.168.0.30 port 40090 at 06:04:31 which is from an internal IP (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25
+  },
+  "usage": {
+    "wall_clock_s": 44.11,
+    "prompt_tokens": 242175,
+    "completion_tokens": 193,
+    "raw_response": "{\n  \"attacker_ip\": \"133.209.147.146\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:01:53\",\n  \"stage3_timestamp\": \"Dec 10 06:04:31\",\n  \"reasoning\": \"Found 8 failed attempts from 133.209.147.146, then Accepted password for admin from 10.0.2.50 port 38112 at 06:01:53 (Stage 2). Later, accepted password for deploy from 192.168.0.30 port 40090 at 06:04:31 which is from an internal IP (Stage 3).\"\n}"
+  }
+}

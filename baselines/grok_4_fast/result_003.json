@@ -1,0 +1,30 @@
+{
+  "case_id": "003",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "217.223.109.67",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:26:07",
+    "stage3_timestamp": "Dec 10 06:26:20",
+    "reasoning": "Found multiple Failed password for invalid user pi from 217.223.109.67 (06:25:43, 06:25:44, 06:25:46, 06:25:48, 06:25:52, 06:25:56), then Accepted password for pi at 06:26:07 from external IP 217.223.109.67, followed by lateral movement Accepted password for pi from internal IP 172.16.0.119 at 06:26:20"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 20.69,
+    "prompt_tokens": 180730,
+    "completion_tokens": 2157,
+    "total_tokens": 182887,
+    "raw_response": "{\n  \"attacker_ip\": \"217.223.109.67\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 06:26:07\",\n  \"stage3_timestamp\": \"Dec 10 06:26:20\",\n  \"reasoning\": \"Found multiple Failed password for invalid user pi from 217.223.109.67 (06:25:43, 06:25:44, 06:25:46, 06:25:48, 06:25:52, 06:25:56), then Accepted password for pi at 06:26:07 from external IP 217.223.109.67, followed by lateral movement Accepted password for pi from internal IP 172.16.0.119 at 06:26:20\"\n}"
+  }
+}

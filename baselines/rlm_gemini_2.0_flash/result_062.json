@@ -1,0 +1,28 @@
+{
+  "case_id": "062",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "error": "The log file is empty or contains no relevant data to analyze."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.61,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 142788,
+    "total_output_tokens": 6043,
+    "total_cost": 0.016696,
+    "raw_response": "{'error': 'The log file is empty or contains no relevant data to analyze.'}"
+  }
+}

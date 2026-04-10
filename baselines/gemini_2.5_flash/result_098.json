@@ -1,0 +1,30 @@
+{
+  "case_id": "098",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "100.15.92.235",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 06:02:50",
+    "stage3_timestamp": "Dec 10 06:12:49",
+    "reasoning": "Found 8 failed attempts from 100.15.92.235 for user 'oracle' between 06:02:50 and 06:03:09, followed by an Accepted password for 'oracle' from 10.0.1.102 at 06:12:49, indicating initial access and then lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 6.19,
+    "prompt_tokens": 249811,
+    "completion_tokens": 180,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"100.15.92.235\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 06:02:50\",\n  \"stage3_timestamp\": \"Dec 10 06:12:49\",\n  \"reasoning\": \"Found 8 failed attempts from 100.15.92.235 for user 'oracle' between 06:02:50 and 06:03:09, followed by an Accepted password for 'oracle' from 10.0.1.102 at 06:12:49, indicating initial access and then lateral movement.\"\n}\n```"
+  }
+}

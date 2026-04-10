@@ -1,0 +1,32 @@
+{
+  "case_id": "089",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "165.205.117.211",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 07:33:44",
+    "stage3_timestamp": "Dec 10 06:07:09",
+    "reasoning": "Identified a brute force candidate at 165.205.117.211, which then had a successful login for user 'guest' at Dec 10 07:33:44. This compromised user then performed lateral movement via a login to internal IP 192.168.0.10 at Dec 10 06:07:09."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 7.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14627,
+    "total_output_tokens": 966,
+    "total_cost": 0.00406071,
+    "raw_response": "{'attacker_ip': '165.205.117.211', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 07:33:44', 'stage3_timestamp': 'Dec 10 06:07:09', 'reasoning': \"Identified a brute force candidate at 165.205.117.211, which then had a successful login for user 'guest' at Dec 10 07:33:44. This compromised user then performed lateral movement via a login to internal IP 192.168.0.10 at Dec 10 06:07:09.\"}"
+  }
+}

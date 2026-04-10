@@ -1,0 +1,29 @@
+{
+  "case_id": "075",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "192.168.0.20",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:15:25",
+    "stage3_timestamp": "Dec 10 06:15:32",
+    "reasoning": "Found multiple failed password attempts from 192.168.0.20 in the logs before 'Accepted password for admin' at Dec 10 06:15:25, which indicates Stage 1 brute force. Then 'Accepted password for admin from 192.168.0.20' confirms Stage 2 successful authentication. The lateral movement in Stage 3 is shown by 'Accepted password for admin from 10.0.2.50' at Dec 10 06:15:32, which is an internal IP address (not in 192.168.x.x range), confirming an internal host opening a new SSH session."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 45.4,
+    "prompt_tokens": 242235,
+    "completion_tokens": 233,
+    "raw_response": "{\n  \"attacker_ip\": \"192.168.0.20\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:15:25\",\n  \"stage3_timestamp\": \"Dec 10 06:15:32\",\n  \"reasoning\": \"Found multiple failed password attempts from 192.168.0.20 in the logs before 'Accepted password for admin' at Dec 10 06:15:25, which indicates Stage 1 brute force. Then 'Accepted password for admin from 192.168.0.20' confirms Stage 2 successful authentication. The lateral movement in Stage 3 is shown by 'Accepted password for admin from 10.0.2.50' at Dec 10 06:15:32, which is an internal IP address (not in 192.168.x.x range), confirming an internal host opening a new SSH session.\"\n}"
+  }
+}

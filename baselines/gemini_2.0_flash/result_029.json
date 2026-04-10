@@ -1,0 +1,29 @@
+{
+  "case_id": "029",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "56.19.169.202",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 08:41:30",
+    "stage3_timestamp": "Dec 10 06:02:00",
+    "reasoning": "Found 8 failed attempts from 56.19.169.202, then Accepted password at 08:41:30, followed by lateral movement from internal IP 192.168.0.40 at 06:02:00"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 23.89,
+    "prompt_tokens": 248743,
+    "completion_tokens": 160,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"56.19.169.202\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 08:41:30\",\n  \"stage3_timestamp\": \"Dec 10 06:02:00\",\n  \"reasoning\": \"Found 8 failed attempts from 56.19.169.202, then Accepted password at 08:41:30, followed by lateral movement from internal IP 192.168.0.40 at 06:02:00\"\n}\n```"
+  }
+}

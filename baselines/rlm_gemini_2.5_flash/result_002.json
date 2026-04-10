@@ -1,0 +1,32 @@
+{
+  "case_id": "002",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "2.249.44.142",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:18:18",
+    "stage3_timestamp": "Dec 10 06:18:31",
+    "reasoning": "Stage 1: Multiple 'Failed password' attempts from external IP 2.249.44.142. Stage 2: 'Accepted password' for user 'pi' from the external attacker IP 2.249.44.142 at Dec 10 06:18:18, indicating successful brute force. Stage 3: 'Accepted password' for the same user 'pi' from an internal IP at Dec 10 06:18:31, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 13.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13294,
+    "total_output_tokens": 2106,
+    "total_cost": 0.00870429,
+    "raw_response": "{'attacker_ip': '2.249.44.142', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:18:18', 'stage3_timestamp': 'Dec 10 06:18:31', 'reasoning': \"Stage 1: Multiple 'Failed password' attempts from external IP 2.249.44.142. Stage 2: 'Accepted password' for user 'pi' from the external attacker IP 2.249.44.142 at Dec 10 06:18:18, indicating successful brute force. Stage 3: 'Accepted password' for the same user 'pi' from an internal IP at Dec 10 06:18:31, indicating lateral movement.\"}"
+  }
+}

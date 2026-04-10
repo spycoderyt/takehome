@@ -1,0 +1,32 @@
+{
+  "case_id": "035",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "70.197.172.198",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Identified brute-force candidates: [{'ip': '70.197.172.198', 'failure_count': 8, 'success_count': 1, 'users_compromised': ['test']}]\nSelected attacker IP: 70.197.172.198\nFound successful logins for 70.197.172.198: [{'timestamp': 'Dec 10 06:00:22', 'user': 'test', 'line_num': 903}]\nCompromised user: test, Stage 2 Timestamp: Dec 10 06:00:22\nFound lateral movements for test: [{'timestamp': 'Dec 10 06:00:25', 'ip': '192.168.1.149', 'line_num': 908}]\nStage 3 Timestamp (Lateral Movement): Dec 10 06:00:25"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 16.78,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 19147,
+    "total_output_tokens": 2508,
+    "total_cost": 0.01064088,
+    "raw_response": "{'attacker_ip': '70.197.172.198', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 06:00:22', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': \"Identified brute-force candidates: [{'ip': '70.197.172.198', 'failure_count': 8, 'success_count': 1, 'users_compromised': ['test']}]\\nSelected attacker IP: 70.197.172.198\\nFound successful logins for 70.197.172.198: [{'timestamp': 'Dec 10 06:00:22', 'user': 'test', 'line_num': 903}]\\nCompromised user: test, Stage 2 Timestamp: Dec 10 06:00:22\\nFound lateral movements for test: [{'timestamp': 'Dec 10 06:00:25', 'ip': '192.168.1.149', 'line_num': 908}]\\nStage 3 Timestamp (Lateral Movement): Dec 10 06:00:25\"}"
+  }
+}

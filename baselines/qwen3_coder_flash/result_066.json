@@ -1,0 +1,29 @@
+{
+  "case_id": "066",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "60.128.247.170",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:17",
+    "stage3_timestamp": "Dec 10 06:00:18",
+    "reasoning": "Found multiple 'Failed password' attempts from 60.128.247.170, then 'Accepted password' for user 'guest' at 06:00:17 from the same external IP = Stage 2. Then 'Accepted password' for user 'guest' from internal IP 10.0.0.81 at 06:00:18 = Stage 3."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 15.34,
+    "prompt_tokens": 58559,
+    "completion_tokens": 174,
+    "raw_response": "{\n  \"attacker_ip\": \"60.128.247.170\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 06:00:17\",\n  \"stage3_timestamp\": \"Dec 10 06:00:18\",\n  \"reasoning\": \"Found multiple 'Failed password' attempts from 60.128.247.170, then 'Accepted password' for user 'guest' at 06:00:17 from the same external IP = Stage 2. Then 'Accepted password' for user 'guest' from internal IP 10.0.0.81 at 06:00:18 = Stage 3.\"\n}"
+  }
+}

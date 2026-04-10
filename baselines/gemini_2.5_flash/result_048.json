@@ -1,0 +1,29 @@
+{
+  "case_id": "048",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "154.142.37.225",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Found 8 failed password attempts for user 'root' from external IP 154.142.37.225 between 06:00:04 and 06:00:20. A successful login for 'root' from the same IP (154.142.37.225) occurred at 06:00:22, marking initial access. Subsequently, a new SSH session was accepted for 'root' from an internal IP (192.168.1.167) at 06:00:26, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 2.09,
+    "prompt_tokens": 29748,
+    "completion_tokens": 232,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"154.142.37.225\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:00:22\",\n  \"stage3_timestamp\": \"Dec 10 06:00:26\",\n  \"reasoning\": \"Found 8 failed password attempts for user 'root' from external IP 154.142.37.225 between 06:00:04 and 06:00:20. A successful login for 'root' from the same IP (154.142.37.225) occurred at 06:00:22, marking initial access. Subsequently, a new SSH session was accepted for 'root' from an internal IP (192.168.1.167) at 06:00:26, indicating lateral movement.\"\n}\n```"
+  }
+}

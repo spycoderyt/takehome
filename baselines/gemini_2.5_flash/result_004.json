@@ -1,0 +1,29 @@
+{
+  "case_id": "004",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "33.59.131.125",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:21:03",
+    "stage3_timestamp": "Dec 10 07:21:11",
+    "reasoning": "The IP 33.59.131.125 shows multiple 'Failed password' attempts for user 'ftp' between 06:20:29 and 06:20:54. This is followed by a successful 'Accepted password' for 'ftp' from the same IP at 06:21:03 (Stage 2). Later, at 07:21:11, there's an 'Accepted password' for 'ftp' from an internal IP 172.16.0.124, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 3.48,
+    "prompt_tokens": 246616,
+    "completion_tokens": 224,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"33.59.131.125\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 06:21:03\",\n  \"stage3_timestamp\": \"Dec 10 07:21:11\",\n  \"reasoning\": \"The IP 33.59.131.125 shows multiple 'Failed password' attempts for user 'ftp' between 06:20:29 and 06:20:54. This is followed by a successful 'Accepted password' for 'ftp' from the same IP at 06:21:03 (Stage 2). Later, at 07:21:11, there's an 'Accepted password' for 'ftp' from an internal IP 172.16.0.124, indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

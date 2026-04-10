@@ -1,0 +1,29 @@
+{
+  "case_id": "015",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "6.192.91.247",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:34:08",
+    "stage3_timestamp": "Dec 10 07:34:21",
+    "reasoning": "The IP 6.192.91.247 made multiple failed login attempts for user 'admin' between 07:33:41 and 07:33:57. It then successfully authenticated as 'admin' at 07:34:08. Following this, at 07:34:21, an internal IP 192.168.1.177 successfully authenticated as 'admin', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 9.25,
+    "prompt_tokens": 247950,
+    "completion_tokens": 194,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"6.192.91.247\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 07:34:08\",\n  \"stage3_timestamp\": \"Dec 10 07:34:21\",\n  \"reasoning\": \"The IP 6.192.91.247 made multiple failed login attempts for user 'admin' between 07:33:41 and 07:33:57. It then successfully authenticated as 'admin' at 07:34:08. Following this, at 07:34:21, an internal IP 192.168.1.177 successfully authenticated as 'admin', indicating lateral movement.\"\n}\n```"
+  }
+}

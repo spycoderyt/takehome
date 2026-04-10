@@ -1,0 +1,32 @@
+{
+  "case_id": "084",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "77.253.163.125",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:33:57",
+    "stage3_timestamp": "Dec 10 06:12:17",
+    "reasoning": "The SSH attack kill chain was identified by first finding an IP with both failed and successful login attempts (brute force candidate). Then, the successful login from this IP was used to determine the compromised user and the initial compromise timestamp (Stage 2). Finally, internal logins by this compromised user were identified to determine lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 9.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14120,
+    "total_output_tokens": 754,
+    "total_cost": 0.00529966,
+    "raw_response": "{'attacker_ip': '77.253.163.125', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 07:33:57', 'stage3_timestamp': 'Dec 10 06:12:17', 'reasoning': 'The SSH attack kill chain was identified by first finding an IP with both failed and successful login attempts (brute force candidate). Then, the successful login from this IP was used to determine the compromised user and the initial compromise timestamp (Stage 2). Finally, internal logins by this compromised user were identified to determine lateral movement (Stage 3).'}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "091",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "overall_description": "This SSH attack kill chain describes a three-stage scenario: starting with brute-force attempts from an external IP, followed by a successful login from that same external IP, and concluding with internal network lateral movement using the compromised credentials.",
+    "stage1": "Multiple 'Failed password' attempts originating from an external IP address targeting a specific user are observed, indicating a brute-force attack.",
+    "stage2": "A 'Accepted password' entry is found from the same external attacker IP and for the same user that was targeted in Stage 1, signifying a successful brute-force and initial compromise.",
+    "stage3": "A subsequent 'Accepted password' entry is observed from an internal IP address, for the same compromised user, and occurring after the successful external login (Stage 2), which suggests lateral movement within the internal network post-breach."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 34.8,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 22752,
+    "total_output_tokens": 5758,
+    "total_cost": 0.018474970000000004,
+    "raw_response": "{'overall_description': 'This SSH attack kill chain describes a three-stage scenario: starting with brute-force attempts from an external IP, followed by a successful login from that same external IP, and concluding with internal network lateral movement using the compromised credentials.', 'stage1': \"Multiple 'Failed password' attempts originating from an external IP address targeting a specific user are observed, indicating a brute-force attack.\", 'stage2': \"A 'Accepted password' entry is found from the same external attacker IP and for the same user that was targeted in Stage 1, signifying a successful brute-force and initial compromise.\", 'stage3': \"A subsequent 'Accepted password' entry is observed from an internal IP address, for the same compromised user, and occurring after the successful external login (Stage 2), which suggests lateral movement within the internal network post-breach.\"}"
+  }
+}

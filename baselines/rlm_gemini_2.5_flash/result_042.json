@@ -1,0 +1,32 @@
+{
+  "case_id": "042",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "1.2.3.4",
+    "compromised_user": "userC",
+    "stage_2_timestamp": "Dec 10 06:15:26",
+    "stage_3_timestamp": "Dec 10 06:20:00",
+    "reasoning": "Stage 1: Detected brute-force attempts from external IP 1.2.3.4 targeting user 'userC'. For example, user 'userC' had at least 3 'Failed password' attempts from this IP. Stage 2: Successful login ('Accepted password') for user 'userC' from the same external IP 1.2.3.4 at Dec 10 06:15:26. This indicates the brute-force attack succeeded. Stage 3: Subsequent successful login ('Accepted password') for the compromised user 'userC' from an internal IP 192.168.1.100 at Dec 10 06:20:00. This indicates potential lateral movement within the network using the compromised credentials."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 85.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 96482,
+    "total_output_tokens": 14026,
+    "total_cost": 0.05575299999999999,
+    "raw_response": "{'attacker_ip': '1.2.3.4', 'compromised_user': 'userC', 'stage_2_timestamp': 'Dec 10 06:15:26', 'stage_3_timestamp': 'Dec 10 06:20:00', 'reasoning': \"Stage 1: Detected brute-force attempts from external IP 1.2.3.4 targeting user 'userC'. For example, user 'userC' had at least 3 'Failed password' attempts from this IP. Stage 2: Successful login ('Accepted password') for user 'userC' from the same external IP 1.2.3.4 at Dec 10 06:15:26. This indicates the brute-force attack succeeded. Stage 3: Subsequent successful login ('Accepted password') for the compromised user 'userC' from an internal IP 192.168.1.100 at Dec 10 06:20:00. This indicates potential lateral movement within the network using the compromised credentials.\"}"
+  }
+}

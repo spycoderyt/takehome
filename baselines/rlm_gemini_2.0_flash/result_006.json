@@ -1,0 +1,32 @@
+{
+  "case_id": "006",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "97.87.235.3",
+    "compromised_user": "user",
+    "stage2_timestamp": "Dec 10 06:27:17",
+    "stage3_timestamp": "Dec 10 09:07:17",
+    "reasoning": "Attacker 97.87.235.3 successfully logged in as user at Dec 10 06:27:17 and then user logged in from internal IP 10.0.1.100 at Dec 10 09:07:17."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 14.56,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 78336,
+    "total_output_tokens": 1886,
+    "total_cost": 0.008588,
+    "raw_response": "{'attacker_ip': '97.87.235.3', 'compromised_user': 'user', 'stage2_timestamp': 'Dec 10 06:27:17', 'stage3_timestamp': 'Dec 10 09:07:17', 'reasoning': 'Attacker 97.87.235.3 successfully logged in as user at Dec 10 06:27:17 and then user logged in from internal IP 10.0.1.100 at Dec 10 09:07:17.'}"
+  }
+}

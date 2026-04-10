@@ -1,0 +1,32 @@
+{
+  "case_id": "026",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "147.228.121.56",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 08:39:48",
+    "stage3_timestamp": "Dec 10 06:11:10",
+    "reasoning": "The attacker with IP 147.228.121.56 brute-forced the password for user pi (Stage 1 & 2), and then user pi logged in from an internal IP address 192.168.2.5 (Stage 3), indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 12.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 23862,
+    "total_output_tokens": 1587,
+    "total_cost": 0.003021,
+    "raw_response": "{'attacker_ip': '147.228.121.56', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 08:39:48', 'stage3_timestamp': 'Dec 10 06:11:10', 'reasoning': 'The attacker with IP 147.228.121.56 brute-forced the password for user pi (Stage 1 & 2), and then user pi logged in from an internal IP address 192.168.2.5 (Stage 3), indicating lateral movement.'}"
+  }
+}

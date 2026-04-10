@@ -1,0 +1,32 @@
+{
+  "case_id": "016",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "59.43.89.231",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 07:32:22",
+    "stage3_timestamp": "Dec 10 07:45:54",
+    "reasoning": "Stage 1: Multiple 'Failed password' attempts for oracle from external IP 59.43.89.231. Stage 2: 'Accepted password' for oracle from external IP 59.43.89.231 at Dec 10 07:32:22. Stage 3: Lateral movement with 'Accepted password' for oracle from internal IP (not 59.43.89.231) at Dec 10 07:45:54."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 11.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13198,
+    "total_output_tokens": 1930,
+    "total_cost": 0.00603472,
+    "raw_response": "{'attacker_ip': '59.43.89.231', 'compromised_user': 'oracle', 'stage2_timestamp': 'Dec 10 07:32:22', 'stage3_timestamp': 'Dec 10 07:45:54', 'reasoning': \"Stage 1: Multiple 'Failed password' attempts for oracle from external IP 59.43.89.231. Stage 2: 'Accepted password' for oracle from external IP 59.43.89.231 at Dec 10 07:32:22. Stage 3: Lateral movement with 'Accepted password' for oracle from internal IP (not 59.43.89.231) at Dec 10 07:45:54.\"}"
+  }
+}

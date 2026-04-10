@@ -1,0 +1,29 @@
+{
+  "case_id": "019",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "50.254.234.229",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:35:29",
+    "stage3_timestamp": "Dec 10 07:35:43",
+    "reasoning": "The IP 50.254.234.229 made 8 failed password attempts for user 'ftp' between 07:35:00 and 07:35:22. It then successfully authenticated as 'ftp' at 07:35:29. Following this, at 07:35:43, an internal IP 10.0.1.114 successfully authenticated as 'ftp', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.08,
+    "prompt_tokens": 248597,
+    "completion_tokens": 199,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"50.254.234.229\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 07:35:29\",\n  \"stage3_timestamp\": \"Dec 10 07:35:43\",\n  \"reasoning\": \"The IP 50.254.234.229 made 8 failed password attempts for user 'ftp' between 07:35:00 and 07:35:22. It then successfully authenticated as 'ftp' at 07:35:29. Following this, at 07:35:43, an internal IP 10.0.1.114 successfully authenticated as 'ftp', indicating lateral movement.\"\n}\n```"
+  }
+}

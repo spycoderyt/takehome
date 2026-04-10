@@ -1,0 +1,32 @@
+{
+  "case_id": "005",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "64.155.145.167",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:17:33",
+    "stage3_timestamp": "Dec 10 06:17:52",
+    "reasoning": "Found Stage 1 and 2: Attacker IP 64.155.145.167 performed brute force (at least 8 failed attempts) and then successfully logged in as user git at Dec 10 06:17:33).\nFound Stage 3: User git logged in from internal IP 172.16.0.128 at Dec 10 06:17:52, after initial compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 39.87,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 41378,
+    "total_output_tokens": 7079,
+    "total_cost": 0.02790797,
+    "raw_response": "{'attacker_ip': '64.155.145.167', 'compromised_user': 'git', 'stage2_timestamp': 'Dec 10 06:17:33', 'stage3_timestamp': 'Dec 10 06:17:52', 'reasoning': 'Found Stage 1 and 2: Attacker IP 64.155.145.167 performed brute force (at least 8 failed attempts) and then successfully logged in as user git at Dec 10 06:17:33).\\nFound Stage 3: User git logged in from internal IP 172.16.0.128 at Dec 10 06:17:52, after initial compromise.'}"
+  }
+}

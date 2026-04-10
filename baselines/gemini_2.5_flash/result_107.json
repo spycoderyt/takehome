@@ -1,0 +1,30 @@
+{
+  "case_id": "107",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "152.60.81.244",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 07:34:10",
+    "stage3_timestamp": "Dec 10 07:34:22",
+    "reasoning": "Found 8 failed attempts from 152.60.81.244, then Accepted password for root from 52.99.151.232 at 07:34:10, followed by lateral movement from internal IP 192.168.1.168 at 07:34:22"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.6167,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.08,
+    "prompt_tokens": 248937,
+    "completion_tokens": 178,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"152.60.81.244\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 07:34:10\",\n  \"stage3_timestamp\": \"Dec 10 07:34:22\",\n  \"reasoning\": \"Found 8 failed attempts from 152.60.81.244, then Accepted password for root from 52.99.151.232 at 07:34:10, followed by lateral movement from internal IP 192.168.1.168 at 07:34:22\"\n}\n```"
+  }
+}

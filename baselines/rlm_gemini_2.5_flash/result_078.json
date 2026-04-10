@@ -1,0 +1,28 @@
+{
+  "case_id": "078",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "error": "3-stage attack kill chain not found."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 56.79,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 154185,
+    "total_output_tokens": 10131,
+    "total_cost": 0.039333389999999996,
+    "raw_response": "{'error': '3-stage attack kill chain not found.'}"
+  }
+}

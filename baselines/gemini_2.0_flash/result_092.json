@@ -1,0 +1,30 @@
+{
+  "case_id": "092",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "33.30.185.214",
+    "compromised_user": "invalid user",
+    "stage2_timestamp": "Dec 10 06:03:21",
+    "stage3_timestamp": "Dec 10 06:11:35",
+    "reasoning": "Found 8 failed attempts from 33.30.185.214, then Accepted password at 06:03:21, followed by lateral movement from internal IP 10.0.0.25 at 06:11:35"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.89,
+    "prompt_tokens": 248796,
+    "completion_tokens": 158,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"33.30.185.214\",\n  \"compromised_user\": \"invalid user\",\n  \"stage2_timestamp\": \"Dec 10 06:03:21\",\n  \"stage3_timestamp\": \"Dec 10 06:11:35\",\n  \"reasoning\": \"Found 8 failed attempts from 33.30.185.214, then Accepted password at 06:03:21, followed by lateral movement from internal IP 10.0.0.25 at 06:11:35\"\n}\n```"
+  }
+}

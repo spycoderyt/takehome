@@ -1,0 +1,32 @@
+{
+  "case_id": "014",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "115.95.191.191",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:23:27",
+    "stage3_timestamp": "Dec 10 06:01:56",
+    "reasoning": "The attacker IP 115.95.191.191 was identified as a brute force candidate due to both failed and successful login attempts. The user 'ftp' was compromised at Dec 10 07:23:27 during Stage 2 (successful login). Subsequently, lateral movement was detected at Dec 10 06:01:56 using the compromised user's credentials."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 6.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 24760,
+    "total_output_tokens": 572,
+    "total_cost": 0.00476075,
+    "raw_response": "{'attacker_ip': '115.95.191.191', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 07:23:27', 'stage3_timestamp': 'Dec 10 06:01:56', 'reasoning': \"The attacker IP 115.95.191.191 was identified as a brute force candidate due to both failed and successful login attempts. The user 'ftp' was compromised at Dec 10 07:23:27 during Stage 2 (successful login). Subsequently, lateral movement was detected at Dec 10 06:01:56 using the compromised user's credentials.\"}"
+  }
+}

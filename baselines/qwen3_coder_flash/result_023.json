@@ -1,0 +1,29 @@
+{
+  "case_id": "023",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "157.128.167.155",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:09:04",
+    "stage3_timestamp": "Dec 10 06:38:40",
+    "reasoning": "Found 8 failed attempts from 157.128.167.155, then Accepted password for root from 157.128.167.155 at 06:09:04 (Stage 2). The next successful authentication from an internal IP 10.0.0.10 at 06:38:40 (Stage 3) indicates lateral movement to internal host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 46.95,
+    "prompt_tokens": 243092,
+    "completion_tokens": 183,
+    "raw_response": "{\n  \"attacker_ip\": \"157.128.167.155\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:09:04\",\n  \"stage3_timestamp\": \"Dec 10 06:38:40\",\n  \"reasoning\": \"Found 8 failed attempts from 157.128.167.155, then Accepted password for root from 157.128.167.155 at 06:09:04 (Stage 2). The next successful authentication from an internal IP 10.0.0.10 at 06:38:40 (Stage 3) indicates lateral movement to internal host.\"\n}"
+  }
+}

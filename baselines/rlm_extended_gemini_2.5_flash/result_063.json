@@ -1,0 +1,32 @@
+{
+  "case_id": "063",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "110.239.52.222",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:27",
+    "reasoning": "The attack started with a brute-force attempt from 110.239.52.222, which successfully compromised the user 'guest' at Dec 10 06:00:23. Following this compromise, lateral movement was detected from the same user at Dec 10 06:00:27."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 9.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 25615,
+    "total_output_tokens": 897,
+    "total_cost": 0.005558669999999999,
+    "raw_response": "{'attacker_ip': '110.239.52.222', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:27', 'reasoning': \"The attack started with a brute-force attempt from 110.239.52.222, which successfully compromised the user 'guest' at Dec 10 06:00:23. Following this compromise, lateral movement was detected from the same user at Dec 10 06:00:27.\"}"
+  }
+}

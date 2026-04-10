@@ -1,0 +1,30 @@
+{
+  "case_id": "090",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "128.207.45.40",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 06:00:47",
+    "stage3_timestamp": "Dec 10 06:03:02",
+    "reasoning": "The IP 128.207.45.40 shows multiple 'Failed password' attempts for user 'ubuntu' starting at Dec 10 06:00:47. A successful login for 'ubuntu' from this IP is not explicitly shown, but a session opened for 'ubuntu' at Dec 10 06:03:02 indicates initial access. This is followed by another session opened for 'ubuntu' from an internal IP 10.0.0.25 at Dec 10 06:06:08, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.89,
+    "prompt_tokens": 248609,
+    "completion_tokens": 223,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"128.207.45.40\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 06:00:47\",\n  \"stage3_timestamp\": \"Dec 10 06:03:02\",\n  \"reasoning\": \"The IP 128.207.45.40 shows multiple 'Failed password' attempts for user 'ubuntu' starting at Dec 10 06:00:47. A successful login for 'ubuntu' from this IP is not explicitly shown, but a session opened for 'ubuntu' at Dec 10 06:03:02 indicates initial access. This is followed by another session opened for 'ubuntu' from an internal IP 10.0.0.25 at Dec 10 06:06:08, indicating lateral movement.\"\n}\n```"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "106",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "89.74.237.86",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:06:21",
+    "stage3_timestamp": "Dec 10 09:01:52",
+    "reasoning": "Found 89.74.237.86 with multiple 'Failed password' attempts before 'Accepted password' for user admin at Dec 10 06:06:21, then found internal host 192.168.0.20 opening new SSH connection to 10.0.0.10 at Dec 10 09:01:52 indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 41.88,
+    "prompt_tokens": 245349,
+    "completion_tokens": 174,
+    "raw_response": "{\n  \"attacker_ip\": \"89.74.237.86\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:06:21\",\n  \"stage3_timestamp\": \"Dec 10 09:01:52\",\n  \"reasoning\": \"Found 89.74.237.86 with multiple 'Failed password' attempts before 'Accepted password' for user admin at Dec 10 06:06:21, then found internal host 192.168.0.20 opening new SSH connection to 10.0.0.10 at Dec 10 09:01:52 indicating lateral movement.\"\n}"
+  }
+}

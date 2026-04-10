@@ -1,0 +1,23 @@
+{
+  "case_id": "015",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 15.12,
+    "prompt_tokens": 181840,
+    "completion_tokens": 1040,
+    "raw_response": "{\n  \"attacker_ip\": \"6.192.91.247\",\n  \"compromised"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "070",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "192.168.1.100",
+    "compromised_user": "john.doe",
+    "stage2_timestamp": "2023-11-20T10:05:30Z",
+    "stage3_timestamp": "2023-11-20T10:15:45Z",
+    "reasoning": "An attacker at 192.168.1.100 performed a brute-force attack, successfully compromising the 'john.doe' account at 2023-11-20T10:05:30Z. Subsequently, the compromised 'john.doe' account was used to achieve lateral movement to internal IP 192.168.1.101 at 2023-11-20T10:15:45Z."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 11.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 12454,
+    "total_output_tokens": 1876,
+    "total_cost": 0.00622786,
+    "raw_response": "{'attacker_ip': '192.168.1.100', 'compromised_user': 'john.doe', 'stage2_timestamp': '2023-11-20T10:05:30Z', 'stage3_timestamp': '2023-11-20T10:15:45Z', 'reasoning': \"An attacker at 192.168.1.100 performed a brute-force attack, successfully compromising the 'john.doe' account at 2023-11-20T10:05:30Z. Subsequently, the compromised 'john.doe' account was used to achieve lateral movement to internal IP 192.168.1.101 at 2023-11-20T10:15:45Z.\"}"
+  }
+}

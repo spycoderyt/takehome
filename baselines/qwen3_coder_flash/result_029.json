@@ -1,0 +1,29 @@
+{
+  "case_id": "029",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "103.185.233.222",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:02:48",
+    "stage3_timestamp": "Dec 10 06:02:52",
+    "reasoning": "Found 8 failed attempts from 103.185.233.222, then Accepted password for root from 10.0.0.10 port 35759 at 06:02:48 (Stage 2), followed by lateral movement from internal IP 10.0.0.15 at 06:02:52 (Stage 3)"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.51,
+    "prompt_tokens": 242886,
+    "completion_tokens": 176,
+    "raw_response": "{\n  \"attacker_ip\": \"103.185.233.222\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:02:48\",\n  \"stage3_timestamp\": \"Dec 10 06:02:52\",\n  \"reasoning\": \"Found 8 failed attempts from 103.185.233.222, then Accepted password for root from 10.0.0.10 port 35759 at 06:02:48 (Stage 2), followed by lateral movement from internal IP 10.0.0.15 at 06:02:52 (Stage 3)\"\n}"
+  }
+}

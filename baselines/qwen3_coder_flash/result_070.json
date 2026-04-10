@@ -1,0 +1,29 @@
+{
+  "case_id": "070",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "107.2.143.53",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:00:40",
+    "stage3_timestamp": "Dec 10 06:01:00",
+    "reasoning": "Found 3 failed attempts from 107.2.143.53, then Accepted password for admin from 10.0.2.51 port 46903 ssh2 at 06:00:40 (Stage 2), followed by lateral movement from internal IP 10.0.0.15 port 45831 ssh2 at 06:01:00 (Stage 3)"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.98,
+    "prompt_tokens": 241637,
+    "completion_tokens": 181,
+    "raw_response": "{\n  \"attacker_ip\": \"107.2.143.53\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:40\",\n  \"stage3_timestamp\": \"Dec 10 06:01:00\",\n  \"reasoning\": \"Found 3 failed attempts from 107.2.143.53, then Accepted password for admin from 10.0.2.51 port 46903 ssh2 at 06:00:40 (Stage 2), followed by lateral movement from internal IP 10.0.0.15 port 45831 ssh2 at 06:01:00 (Stage 3)\"\n}"
+  }
+}

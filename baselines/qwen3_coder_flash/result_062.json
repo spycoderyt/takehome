@@ -1,0 +1,29 @@
+{
+  "case_id": "062",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "15.180.165.198",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:26",
+    "reasoning": "Found 8 failed attempts from 15.180.165.198, then Accepted password for postgres at Dec 10 06:00:22 from external IP (not 10.x, 192.168.x, 172.16-31.x), followed by Accepted password for postgres from internal IP 172.16.0.140 at Dec 10 06:00:26"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 16.26,
+    "prompt_tokens": 58562,
+    "completion_tokens": 192,
+    "raw_response": "{\n  \"attacker_ip\": \"15.180.165.198\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:00:22\",\n  \"stage3_timestamp\": \"Dec 10 06:00:26\",\n  \"reasoning\": \"Found 8 failed attempts from 15.180.165.198, then Accepted password for postgres at Dec 10 06:00:22 from external IP (not 10.x, 192.168.x, 172.16-31.x), followed by Accepted password for postgres from internal IP 172.16.0.140 at Dec 10 06:00:26\"\n}"
+  }
+}

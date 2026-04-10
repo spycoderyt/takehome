@@ -1,0 +1,30 @@
+{
+  "case_id": "084",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "77.253.163.125",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:33:57",
+    "stage3_timestamp": "Dec 10 07:34:06",
+    "reasoning": "Found 8 failed attempts from 77.253.163.125, then Accepted password at 07:33:57, followed by lateral movement from internal IP 192.168.1.223 at 07:34:06"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 5.21,
+    "prompt_tokens": 248878,
+    "completion_tokens": 163,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"77.253.163.125\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 07:33:57\",\n  \"stage3_timestamp\": \"Dec 10 07:34:06\",\n  \"reasoning\": \"Found 8 failed attempts from 77.253.163.125, then Accepted password at 07:33:57, followed by lateral movement from internal IP 192.168.1.223 at 07:34:06\"\n}\n```"
+  }
+}

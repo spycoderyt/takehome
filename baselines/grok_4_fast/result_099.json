@@ -1,0 +1,30 @@
+{
+  "case_id": "099",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "209.193.82.112",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 09:01:38",
+    "stage3_timestamp": "Dec 10 09:01:49",
+    "reasoning": "Found multiple failed attempts for invalid user deploy from 209.193.82.112 (8 failed passwords), then Accepted password for deploy from external IP 209.193.82.112 at 09:01:38, followed by lateral movement Accepted password for deploy from internal IP 192.168.1.18 at 09:01:49"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.6333,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 16.66,
+    "prompt_tokens": 180327,
+    "completion_tokens": 1100,
+    "raw_response": "{\n  \"attacker_ip\": \"209.193.82.112\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 09:01:38\",\n  \"stage3_timestamp\": \"Dec 10 09:01:49\",\n  \"reasoning\": \"Found multiple failed attempts for invalid user deploy from 209.193.82.112 (8 failed passwords), then Accepted password for deploy from external IP 209.193.82.112 at 09:01:38, followed by lateral movement Accepted password for deploy from internal IP 192.168.1.18 at 09:01:49\"\n}"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "025",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "error": "Could not identify a complete 3-stage attack kill chain based on the provided rules. Here's a summary of all potential Stage 2 events and why a full chain wasn't completed:\n{'s2_user': 'pi', 's2_ip': '183.75.124.43', 's2_timestamp': 'Dec 10 08:53:48', 'stage1_found': False, 'stage3_found': True, 's3_timestamp': 'Dec 10 08:54:03'}"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 110.24,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 247758,
+    "total_output_tokens": 22454,
+    "total_cost": 0.09075916999999999,
+    "raw_response": "{'error': \"Could not identify a complete 3-stage attack kill chain based on the provided rules. Here's a summary of all potential Stage 2 events and why a full chain wasn't completed:\\n{'s2_user': 'pi', 's2_ip': '183.75.124.43', 's2_timestamp': 'Dec 10 08:53:48', 'stage1_found': False, 'stage3_found': True, 's3_timestamp': 'Dec 10 08:54:03'}\"}"
+  }
+}

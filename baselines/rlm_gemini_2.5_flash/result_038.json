@@ -1,0 +1,32 @@
+{
+  "case_id": "038",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "170.126.155.253",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Stage 1 (Brute force attempts) from external IP 170.126.155.253 for user ubuntu from Dec 10 06:00:01\nStage 2 (Accepted password) from external IP 170.126.155.253 for user ubuntu at Dec 10 06:00:23\nStage 3 (Accepted password) from internal IP 10.0.1.65 for user ubuntu at Dec 10 06:00:25"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 42.61,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 62588,
+    "total_output_tokens": 6694,
+    "total_cost": 0.025882660000000002,
+    "raw_response": "{'attacker_ip': '170.126.155.253', 'compromised_user': 'ubuntu', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': 'Stage 1 (Brute force attempts) from external IP 170.126.155.253 for user ubuntu from Dec 10 06:00:01\\nStage 2 (Accepted password) from external IP 170.126.155.253 for user ubuntu at Dec 10 06:00:23\\nStage 3 (Accepted password) from internal IP 10.0.1.65 for user ubuntu at Dec 10 06:00:25'}"
+  }
+}

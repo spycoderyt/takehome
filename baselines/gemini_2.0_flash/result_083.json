@@ -1,0 +1,30 @@
+{
+  "case_id": "083",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "208.178.134.213",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:34:14",
+    "stage3_timestamp": "Dec 10 07:37:32",
+    "reasoning": "Found multiple failed attempts from 208.178.134.213, then Accepted password at 07:34:14, followed by lateral movement from internal IP 192.168.1.244 at 07:37:32"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.4833,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 5.31,
+    "prompt_tokens": 249073,
+    "completion_tokens": 164,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"208.178.134.213\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 07:34:14\",\n  \"stage3_timestamp\": \"Dec 10 07:37:32\",\n  \"reasoning\": \"Found multiple failed attempts from 208.178.134.213, then Accepted password at 07:34:14, followed by lateral movement from internal IP 192.168.1.244 at 07:37:32\"\n}\n```"
+  }
+}

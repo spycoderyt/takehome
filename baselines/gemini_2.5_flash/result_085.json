@@ -1,0 +1,30 @@
+{
+  "case_id": "085",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "85.163.149.41",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:06:48",
+    "stage3_timestamp": "Dec 10 06:23:33",
+    "reasoning": "Found 8 failed attempts from 85.163.149.41, then Accepted password for postgres from 85.163.149.41 at 06:06:48, followed by lateral movement from internal IP 36.239.6.233 at 07:33:43"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.79,
+    "prompt_tokens": 248206,
+    "completion_tokens": 177,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"85.163.149.41\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:06:48\",\n  \"stage3_timestamp\": \"Dec 10 06:23:33\",\n  \"reasoning\": \"Found 8 failed attempts from 85.163.149.41, then Accepted password for postgres from 85.163.149.41 at 06:06:48, followed by lateral movement from internal IP 36.239.6.233 at 07:33:43\"\n}\n```"
+  }
+}

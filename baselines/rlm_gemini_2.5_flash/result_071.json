@@ -1,0 +1,32 @@
+{
+  "case_id": "071",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "116.231.178.110",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 07:35:53",
+    "stage3_timestamp": "Dec 10 07:36:05",
+    "reasoning": "Stage 1 & 2: Attacker IP 116.231.178.110 brute-forced user test and succeeded at Dec 10 07:35:53. Stage 3: Lateral movement detected. User test logged in from internal IP 172.16.0.96 at Dec 10 07:36:05."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 37.62,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 75639,
+    "total_output_tokens": 7174,
+    "total_cost": 0.0342925,
+    "raw_response": "{'attacker_ip': '116.231.178.110', 'compromised_user': 'test', 'stage2_timestamp': 'Dec 10 07:35:53', 'stage3_timestamp': 'Dec 10 07:36:05', 'reasoning': 'Stage 1 & 2: Attacker IP 116.231.178.110 brute-forced user test and succeeded at Dec 10 07:35:53. Stage 3: Lateral movement detected. User test logged in from internal IP 172.16.0.96 at Dec 10 07:36:05.'}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "019",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "50.254.234.229",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:35:29",
+    "stage3_timestamp": "Dec 10 07:35:43",
+    "reasoning": "The attacker with IP 50.254.234.229 brute-forced the ftp user account, successfully logged in on Dec 10 07:35:29. Then, the ftp user logged in from the internal IP 10.0.1.114 on Dec 10 07:35:43, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.56,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 14768,
+    "total_output_tokens": 1435,
+    "total_cost": 0.0020508,
+    "raw_response": "{'attacker_ip': '50.254.234.229', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 07:35:29', 'stage3_timestamp': 'Dec 10 07:35:43', 'reasoning': 'The attacker with IP 50.254.234.229 brute-forced the ftp user account, successfully logged in on Dec 10 07:35:29. Then, the ftp user logged in from the internal IP 10.0.1.114 on Dec 10 07:35:43, indicating lateral movement.'}"
+  }
+}

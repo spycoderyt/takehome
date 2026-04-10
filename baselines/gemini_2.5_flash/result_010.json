@@ -1,0 +1,29 @@
+{
+  "case_id": "010",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "58.150.229.27",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 07:23:19",
+    "stage3_timestamp": null,
+    "reasoning": "The IP 58.150.229.27 shows 7 failed password attempts for user 'test' before a successful 'Accepted password' for 'test' at 07:23:19. There are no subsequent successful logins from internal IPs after this initial access."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 4.66,
+    "prompt_tokens": 246490,
+    "completion_tokens": 144,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"58.150.229.27\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 07:23:19\",\n  \"stage3_timestamp\": null,\n  \"reasoning\": \"The IP 58.150.229.27 shows 7 failed password attempts for user 'test' before a successful 'Accepted password' for 'test' at 07:23:19. There are no subsequent successful logins from internal IPs after this initial access.\"\n}\n```"
+  }
+}

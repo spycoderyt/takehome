@@ -1,0 +1,32 @@
+{
+  "case_id": "012",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "83.68.70.14",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 07:18:22",
+    "stage3_timestamp": "Dec 10 06:13:01",
+    "reasoning": "Attacker 83.68.70.14 brute-forced user git and gained access. Then git logged in from internal IP 10.0.0.20"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 7.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11315,
+    "total_output_tokens": 1090,
+    "total_cost": 0.0015674999999999999,
+    "raw_response": "{'attacker_ip': '83.68.70.14', 'compromised_user': 'git', 'stage2_timestamp': 'Dec 10 07:18:22', 'stage3_timestamp': 'Dec 10 06:13:01', 'reasoning': 'Attacker 83.68.70.14 brute-forced user git and gained access. Then git logged in from internal IP 10.0.0.20'}"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "062",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "6.101.116.101",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:24",
+    "stage3_timestamp": "Dec 10 06:00:28",
+    "reasoning": "The IP address 6.101.116.101 shows multiple 'Failed password' attempts for user 'guest' starting at 06:00:03. A successful login ('Accepted password') for 'guest' from 6.101.116.101 occurs at 06:00:24. Subsequently, at 06:00:28, there is another 'Accepted password' for 'guest' but this time from an internal IP address 192.168.1.3, indicating lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.48,
+    "prompt_tokens": 116155,
+    "completion_tokens": 226,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"6.101.116.101\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 06:00:24\",\n  \"stage3_timestamp\": \"Dec 10 06:00:28\",\n  \"reasoning\": \"The IP address 6.101.116.101 shows multiple 'Failed password' attempts for user 'guest' starting at 06:00:03. A successful login ('Accepted password') for 'guest' from 6.101.116.101 occurs at 06:00:24. Subsequently, at 06:00:28, there is another 'Accepted password' for 'guest' but this time from an internal IP address 192.168.1.3, indicating lateral movement from the compromised host.\"\n}\n```"
+  }
+}

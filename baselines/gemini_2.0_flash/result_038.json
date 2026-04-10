@@ -1,0 +1,29 @@
+{
+  "case_id": "038",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "170.126.155.253",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Found 8 failed attempts from 170.126.155.253, then Accepted password at 06:00:23, followed by lateral movement from internal IP 10.0.1.65 at 06:00:25"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 1.57,
+    "prompt_tokens": 8151,
+    "completion_tokens": 161,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"170.126.155.253\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 06:00:23\",\n  \"stage3_timestamp\": \"Dec 10 06:00:25\",\n  \"reasoning\": \"Found 8 failed attempts from 170.126.155.253, then Accepted password at 06:00:23, followed by lateral movement from internal IP 10.0.1.65 at 06:00:25\"\n}\n```"
+  }
+}

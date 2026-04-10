@@ -1,0 +1,29 @@
+{
+  "case_id": "009",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "115.151.117.55",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:04:30",
+    "stage3_timestamp": "Dec 10 06:11:30",
+    "reasoning": "Found 8 failed attempts from 115.151.117.55, then Accepted password for git from 10.0.0.20 port 59131 ssh2 at Dec 10 06:04:30 (Stage 2). Then later at Dec 10 06:11:30, internal host 10.0.2.50 opens a new SSH session, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.25
+  },
+  "usage": {
+    "wall_clock_s": 43.26,
+    "prompt_tokens": 242075,
+    "completion_tokens": 192,
+    "raw_response": "{\n  \"attacker_ip\": \"115.151.117.55\",\n  \"compromised_user\": \"git\",\n  \"stage2_timestamp\": \"Dec 10 06:04:30\",\n  \"stage3_timestamp\": \"Dec 10 06:11:30\",\n  \"reasoning\": \"Found 8 failed attempts from 115.151.117.55, then Accepted password for git from 10.0.0.20 port 59131 ssh2 at Dec 10 06:04:30 (Stage 2). Then later at Dec 10 06:11:30, internal host 10.0.2.50 opens a new SSH session, indicating lateral movement (Stage 3).\"\n}"
+  }
+}

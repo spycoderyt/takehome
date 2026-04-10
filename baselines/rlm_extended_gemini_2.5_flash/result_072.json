@@ -1,0 +1,26 @@
+{
+  "case_id": "072",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 15.12,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 12190,
+    "total_output_tokens": 2004,
+    "total_cost": 0.00811674,
+    "raw_response": "Based on the provided context and available tools, the following questions can be answered:\n\n1.  **Which IP addresses are potential brute-force attackers?** (Answered by `find_brute_force_candidates()`)\n2.  **What are the details (user, timestamp) of successful logins originating from a specific IP address?** (Answered by `get_successful_logins(ip)`)\n3.  **Did a specific user perform lateral movement into internal machines, and what are the timestamps of such movements?** (Answered by `find_lateral_movement(user)`)\n4.  **Which external IP addresses have recorded login failures?** (Answered by `get_external_ips_with_failures()`)\n5.  **What are the login activities associated with a particular user?** (Answered by `get_user_logins(user)`)"
+  }
+}

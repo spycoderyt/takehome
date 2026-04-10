@@ -1,0 +1,29 @@
+{
+  "case_id": "004",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "135.68.114.145",
+    "compromised_user": "oracle",
+    "stage2_timestamp": "Dec 10 06:07:07",
+    "stage3_timestamp": "Dec 10 06:21:06",
+    "reasoning": "Found 2 Failed password attempts from 135.68.114.145, then Accepted password for oracle from 10.0.2.51 at 06:21:06"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.1333
+  },
+  "usage": {
+    "wall_clock_s": 4.89,
+    "prompt_tokens": 246614,
+    "completion_tokens": 145,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"135.68.114.145\",\n  \"compromised_user\": \"oracle\",\n  \"stage2_timestamp\": \"Dec 10 06:07:07\",\n  \"stage3_timestamp\": \"Dec 10 06:21:06\",\n  \"reasoning\": \"Found 2 Failed password attempts from 135.68.114.145, then Accepted password for oracle from 10.0.2.51 at 06:21:06\"\n}\n```"
+  }
+}

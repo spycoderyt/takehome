@@ -1,0 +1,29 @@
+{
+  "case_id": "060",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "38.183.86.142",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:00:18",
+    "stage3_timestamp": "Dec 10 06:00:22",
+    "reasoning": "The IP address 38.183.86.142 shows 8 'Failed password' attempts for user 'ftp' between 06:00:02 and 06:00:16, indicating a brute-force attack. This is followed by an 'Accepted password' for 'ftp' from the same IP at 06:00:18, marking initial access. Subsequently, at 06:00:22, there's an 'Accepted password' for 'ftp' from an internal IP address (10.0.1.100), indicating lateral movement from the compromised host."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.92,
+    "prompt_tokens": 116154,
+    "completion_tokens": 234,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"38.183.86.142\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 06:00:18\",\n  \"stage3_timestamp\": \"Dec 10 06:00:22\",\n  \"reasoning\": \"The IP address 38.183.86.142 shows 8 'Failed password' attempts for user 'ftp' between 06:00:02 and 06:00:16, indicating a brute-force attack. This is followed by an 'Accepted password' for 'ftp' from the same IP at 06:00:18, marking initial access. Subsequently, at 06:00:22, there's an 'Accepted password' for 'ftp' from an internal IP address (10.0.1.100), indicating lateral movement from the compromised host.\"\n}\n```"
+  }
+}

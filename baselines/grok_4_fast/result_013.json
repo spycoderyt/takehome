@@ -1,0 +1,29 @@
+{
+  "case_id": "013",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "21.76.169.54",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 07:48:58",
+    "stage3_timestamp": "Dec 10 07:49:05",
+    "reasoning": "Found 8 failed password attempts for invalid user root from 21.76.169.54, then Accepted password for root from external IP 21.76.169.54 at 07:48:58, followed by lateral movement with Accepted password for root from internal IP 172.16.0.157 at 07:49:05"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 19.81,
+    "prompt_tokens": 182321,
+    "completion_tokens": 1708,
+    "raw_response": "{\n  \"attacker_ip\": \"21.76.169.54\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 07:48:58\",\n  \"stage3_timestamp\": \"Dec 10 07:49:05\",\n  \"reasoning\": \"Found 8 failed password attempts for invalid user root from 21.76.169.54, then Accepted password for root from external IP 21.76.169.54 at 07:48:58, followed by lateral movement with Accepted password for root from internal IP 172.16.0.157 at 07:49:05\"\n}"
+  }
+}

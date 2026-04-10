@@ -1,0 +1,30 @@
+{
+  "case_id": "093",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "114.172.192.92",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:05:47",
+    "stage3_timestamp": "Dec 10 06:17:25",
+    "reasoning": "Found 8 failed attempts from 114.172.192.92, then Accepted password for admin at Dec 10 06:05:47, followed by lateral movement from internal IP 192.168.2.10 at Dec 10 06:17:25"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.62,
+    "prompt_tokens": 244257,
+    "completion_tokens": 159,
+    "raw_response": "{\n  \"attacker_ip\": \"114.172.192.92\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:05:47\",\n  \"stage3_timestamp\": \"Dec 10 06:17:25\",\n  \"reasoning\": \"Found 8 failed attempts from 114.172.192.92, then Accepted password for admin at Dec 10 06:05:47, followed by lateral movement from internal IP 192.168.2.10 at Dec 10 06:17:25\"\n}"
+  }
+}

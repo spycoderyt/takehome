@@ -1,0 +1,32 @@
+{
+  "case_id": "049",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "23.222.219.85",
+    "compromised_user": "git",
+    "stage2_timestamp": "Dec 10 06:00:20",
+    "stage3_timestamp": "Dec 10 06:00:23",
+    "reasoning": "Identified brute-force candidate 23.222.219.85 with successful login for user 'git'. This successful login occurred at Dec 10 06:00:20. Subsequently, lateral movement was detected for user 'git' at Dec 10 06:00:23 to internal IP 192.168.1.119."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.55,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 18513,
+    "total_output_tokens": 946,
+    "total_cost": 0.00545299,
+    "raw_response": "{'attacker_ip': '23.222.219.85', 'compromised_user': 'git', 'stage2_timestamp': 'Dec 10 06:00:20', 'stage3_timestamp': 'Dec 10 06:00:23', 'reasoning': \"Identified brute-force candidate 23.222.219.85 with successful login for user 'git'. This successful login occurred at Dec 10 06:00:20. Subsequently, lateral movement was detected for user 'git' at Dec 10 06:00:23 to internal IP 192.168.1.119.\"}"
+  }
+}

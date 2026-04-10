@@ -1,0 +1,32 @@
+{
+  "case_id": "029",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "56.19.169.202",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 08:41:30",
+    "stage3_timestamp": "Dec 10 08:41:40",
+    "reasoning": "Identified successful login from an external IP after failed attempts, followed by a login from an internal IP as the same user."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11669,
+    "total_output_tokens": 1315,
+    "total_cost": 0.0016929,
+    "raw_response": "{'attacker_ip': '56.19.169.202', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 08:41:30', 'stage3_timestamp': 'Dec 10 08:41:40', 'reasoning': 'Identified successful login from an external IP after failed attempts, followed by a login from an internal IP as the same user.'}"
+  }
+}

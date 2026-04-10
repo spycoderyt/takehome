@@ -1,0 +1,32 @@
+{
+  "case_id": "017",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "165.49.46.20",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:31:55",
+    "stage3_timestamp": "Dec 10 08:39:46",
+    "reasoning": "Stage 1: Brute force attempts from external IP 165.49.46.20 for user ftp (e.g., failed attempts before Dec 10 07:31:55).\nStage 2: Successful login by ftp from external IP 165.49.46.20 at Dec 10 07:31:55.\nStage 3: Lateral movement \u2013 user ftp logged in from internal IP 192.168.0.10 at Dec 10 08:39:46, after the compromise."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 14.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 13935,
+    "total_output_tokens": 2362,
+    "total_cost": 0.00898606,
+    "raw_response": "{'attacker_ip': '165.49.46.20', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 07:31:55', 'stage3_timestamp': 'Dec 10 08:39:46', 'reasoning': 'Stage 1: Brute force attempts from external IP 165.49.46.20 for user ftp (e.g., failed attempts before Dec 10 07:31:55).\\nStage 2: Successful login by ftp from external IP 165.49.46.20 at Dec 10 07:31:55.\\nStage 3: Lateral movement \u2013 user ftp logged in from internal IP 192.168.0.10 at Dec 10 08:39:46, after the compromise.'}"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "002",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "215.183.14.136",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:45:59",
+    "stage3_timestamp": "Dec 10 09:07:10",
+    "reasoning": "Found 10 failed password attempts from 215.183.14.136 (not in internal IP ranges), then Accepted password for root from 215.183.14.136 at 06:45:59 (Stage 2). Later, Accepted password for root from 192.168.2.5 at 09:07:10 (Stage 3), indicating lateral movement from internal host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.44,
+    "prompt_tokens": 241733,
+    "completion_tokens": 189,
+    "raw_response": "{\n  \"attacker_ip\": \"215.183.14.136\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:45:59\",\n  \"stage3_timestamp\": \"Dec 10 09:07:10\",\n  \"reasoning\": \"Found 10 failed password attempts from 215.183.14.136 (not in internal IP ranges), then Accepted password for root from 215.183.14.136 at 06:45:59 (Stage 2). Later, Accepted password for root from 192.168.2.5 at 09:07:10 (Stage 3), indicating lateral movement from internal host.\"\n}"
+  }
+}

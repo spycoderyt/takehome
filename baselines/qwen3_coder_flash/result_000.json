@@ -1,0 +1,29 @@
+{
+  "case_id": "000",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "161.81.216.153",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:04:54",
+    "stage3_timestamp": "Dec 10 06:37:40",
+    "reasoning": "Stage 1: Multiple failed password attempts from 161.81.216.153 (external IP) including 'Failed password for invalid user user from 161.81.216.153 port 46062 ssh2' and 'Failed password for invalid user test from 161.81.216.153 port 51377 ssh2'. Stage 2: Accepted password for admin from 161.81.216.153 at Dec 10 06:04:54. Stage 3: Later, internal host 10.0.2.51 (from initial successful connection) opens a new SSH session to 10.0.1.101 at Dec 10 06:37:40, which matches the pattern of lateral movement from internal host to another internal host."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 47.59,
+    "prompt_tokens": 242441,
+    "completion_tokens": 288,
+    "raw_response": "{\n  \"attacker_ip\": \"161.81.216.153\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:04:54\",\n  \"stage3_timestamp\": \"Dec 10 06:37:40\",\n  \"reasoning\": \"Stage 1: Multiple failed password attempts from 161.81.216.153 (external IP) including 'Failed password for invalid user user from 161.81.216.153 port 46062 ssh2' and 'Failed password for invalid user test from 161.81.216.153 port 51377 ssh2'. Stage 2: Accepted password for admin from 161.81.216.153 at Dec 10 06:04:54. Stage 3: Later, internal host 10.0.2.51 (from initial successful connection) opens a new SSH session to 10.0.1.101 at Dec 10 06:37:40, which matches the pattern of lateral movement from internal host to another internal host.\"\n}"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "005",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "90.203.98.235",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:03:18",
+    "stage3_timestamp": "Dec 10 06:11:29",
+    "reasoning": "Found 8 failed attempts from 90.203.98.235, then Accepted password for admin from 192.168.2.15 port 47635 at Dec 10 06:03:18 (Stage 2). Then found subsequent connection from internal IP 10.0.0.25 to 192.168.0.30 port 61271 at Dec 10 06:11:29 which indicates lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 44.35,
+    "prompt_tokens": 241760,
+    "completion_tokens": 209,
+    "raw_response": "{\n  \"attacker_ip\": \"90.203.98.235\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:03:18\",\n  \"stage3_timestamp\": \"Dec 10 06:11:29\",\n  \"reasoning\": \"Found 8 failed attempts from 90.203.98.235, then Accepted password for admin from 192.168.2.15 port 47635 at Dec 10 06:03:18 (Stage 2). Then found subsequent connection from internal IP 10.0.0.25 to 192.168.0.30 port 61271 at Dec 10 06:11:29 which indicates lateral movement (Stage 3).\"\n}"
+  }
+}

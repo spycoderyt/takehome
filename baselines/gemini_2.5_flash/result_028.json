@@ -1,0 +1,29 @@
+{
+  "case_id": "028",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "80.137.27.39",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 08:45:53",
+    "stage3_timestamp": "Dec 10 08:46:10",
+    "reasoning": "The IP 80.137.27.39 shows multiple 'Failed password' attempts for user 'ubuntu' between 08:45:25 and 08:45:43. At 08:45:53, there is a successful 'Accepted password' for 'ubuntu' from this IP, marking Stage 2. Subsequently, at 08:46:10, there is another 'Accepted password' for 'ubuntu' from an internal IP 172.16.0.11, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 11.39,
+    "prompt_tokens": 248465,
+    "completion_tokens": 218,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"80.137.27.39\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 08:45:53\",\n  \"stage3_timestamp\": \"Dec 10 08:46:10\",\n  \"reasoning\": \"The IP 80.137.27.39 shows multiple 'Failed password' attempts for user 'ubuntu' between 08:45:25 and 08:45:43. At 08:45:53, there is a successful 'Accepted password' for 'ubuntu' from this IP, marking Stage 2. Subsequently, at 08:46:10, there is another 'Accepted password' for 'ubuntu' from an internal IP 172.16.0.11, indicating lateral movement (Stage 3).\"\n}\n```"
+  }
+}

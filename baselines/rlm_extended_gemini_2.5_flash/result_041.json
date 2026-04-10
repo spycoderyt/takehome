@@ -1,0 +1,32 @@
+{
+  "case_id": "041",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "131.188.180.130",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "The attack kill chain began with a brute force attempt from IP 131.188.180.130. This led to the compromise of user account ubuntu at Dec 10 06:00:23, followed by lateral movement activities using this compromised account, observed at Dec 10 06:00:25."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 10.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 12956,
+    "total_output_tokens": 1484,
+    "total_cost": 0.0059473700000000004,
+    "raw_response": "{'attacker_ip': '131.188.180.130', 'compromised_user': 'ubuntu', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:25', 'reasoning': 'The attack kill chain began with a brute force attempt from IP 131.188.180.130. This led to the compromise of user account ubuntu at Dec 10 06:00:23, followed by lateral movement activities using this compromised account, observed at Dec 10 06:00:25.'}"
+  }
+}

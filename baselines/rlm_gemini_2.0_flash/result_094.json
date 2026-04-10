@@ -1,0 +1,33 @@
+{
+  "case_id": "094",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "77.71.67.76",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 07:33:14",
+    "stage3_timestamp": "Dec 10 07:52:51",
+    "reasoning": "The attacker with IP 77.71.67.76 brute-forced the password for user postgres. This attacker successfully logged in. Subsequently, user postgres logged in from internal IP 192.168.0.10, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667,
+    "distractor_rejection": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 14.59,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 30778,
+    "total_output_tokens": 1532,
+    "total_cost": 0.0036906,
+    "raw_response": "{'attacker_ip': '77.71.67.76', 'compromised_user': 'postgres', 'stage2_timestamp': 'Dec 10 07:33:14', 'stage3_timestamp': 'Dec 10 07:52:51', 'reasoning': 'The attacker with IP 77.71.67.76 brute-forced the password for user postgres. This attacker successfully logged in. Subsequently, user postgres logged in from internal IP 192.168.0.10, indicating lateral movement.'}"
+  }
+}

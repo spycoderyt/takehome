@@ -1,0 +1,32 @@
+{
+  "case_id": "008",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "203.0.113.10",
+    "compromised_user": "jane_doe",
+    "stage2_timestamp": "Oct 26 10:05:30",
+    "stage3_timestamp": "Oct 26 10:15:20",
+    "reasoning": "Stage 1 (Brute Force) identified by multiple 'Failed password' attempts for user 'jane_doe' from external IP '203.0.113.10'. The first failed attempt observed was at Oct 26 10:00:10. Stage 2 (Successful Brute Force) is indicated by 'Accepted password for jane_doe from 203.0.113.10' at Oct 26 10:05:30, confirming the compromise of user 'jane_doe' by '203.0.113.10'. Stage 3 (Lateral Movement) is identified by 'Accepted password for jane_doe from 192.168.1.5' at Oct 26 10:15:20. This is a successful login for the compromised user 'jane_doe' originating from an internal IP address '192.168.1.5', occurring after the successful brute force."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 106.34,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 256627,
+    "total_output_tokens": 20550,
+    "total_cost": 0.08432097000000001,
+    "raw_response": "{'attacker_ip': '203.0.113.10', 'compromised_user': 'jane_doe', 'stage2_timestamp': 'Oct 26 10:05:30', 'stage3_timestamp': 'Oct 26 10:15:20', 'reasoning': \"Stage 1 (Brute Force) identified by multiple 'Failed password' attempts for user 'jane_doe' from external IP '203.0.113.10'. The first failed attempt observed was at Oct 26 10:00:10. Stage 2 (Successful Brute Force) is indicated by 'Accepted password for jane_doe from 203.0.113.10' at Oct 26 10:05:30, confirming the compromise of user 'jane_doe' by '203.0.113.10'. Stage 3 (Lateral Movement) is identified by 'Accepted password for jane_doe from 192.168.1.5' at Oct 26 10:15:20. This is a successful login for the compromised user 'jane_doe' originating from an internal IP address '192.168.1.5', occurring after the successful brute force.\"}"
+  }
+}

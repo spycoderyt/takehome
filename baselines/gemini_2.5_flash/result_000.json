@@ -1,0 +1,29 @@
+{
+  "case_id": "000",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "164.57.12.190",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:15:26",
+    "stage3_timestamp": "Dec 10 06:15:36",
+    "reasoning": "The IP 164.57.12.190 shows 8 failed password attempts for user 'deploy' between 06:15:03 and 06:15:17, followed by a successful login for 'deploy' at 06:15:26. This marks the initial access. Subsequently, at 06:15:36, there's another successful login for 'deploy' from an internal IP (192.168.1.64), indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 9.75,
+    "prompt_tokens": 248167,
+    "completion_tokens": 211,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"164.57.12.190\",\n  \"compromised_user\": \"deploy\",\n  \"stage2_timestamp\": \"Dec 10 06:15:26\",\n  \"stage3_timestamp\": \"Dec 10 06:15:36\",\n  \"reasoning\": \"The IP 164.57.12.190 shows 8 failed password attempts for user 'deploy' between 06:15:03 and 06:15:17, followed by a successful login for 'deploy' at 06:15:26. This marks the initial access. Subsequently, at 06:15:36, there's another successful login for 'deploy' from an internal IP (192.168.1.64), indicating lateral movement.\"\n}\n```"
+  }
+}

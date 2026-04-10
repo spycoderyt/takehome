@@ -1,0 +1,30 @@
+{
+  "case_id": "092",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "medium",
+  "prediction": {
+    "attacker_ip": "185.94.26.50",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:01:14",
+    "stage3_timestamp": "Dec 10 06:01:54",
+    "reasoning": "Found 8 failed attempts from 185.94.26.50, then Accepted password for admin from 10.0.0.25 port 63955 at Dec 10 06:01:14, followed by lateral movement from internal IP 10.0.1.100 port 39033 at Dec 10 06:01:54"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 41.48,
+    "prompt_tokens": 244109,
+    "completion_tokens": 178,
+    "raw_response": "{\n  \"attacker_ip\": \"185.94.26.50\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:01:14\",\n  \"stage3_timestamp\": \"Dec 10 06:01:54\",\n  \"reasoning\": \"Found 8 failed attempts from 185.94.26.50, then Accepted password for admin from 10.0.0.25 port 63955 at Dec 10 06:01:14, followed by lateral movement from internal IP 10.0.1.100 port 39033 at Dec 10 06:01:54\"\n}"
+  }
+}

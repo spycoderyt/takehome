@@ -1,0 +1,44 @@
+{
+  "case_id": "009",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "214.255.90.27",
+    "compromised_user": "git",
+    "initial_login_timestamp": [
+      "Dec",
+      "10",
+      "06:22:32"
+    ],
+    "internal_login_timestamp": [
+      "Dec",
+      "10",
+      "08:00:26"
+    ],
+    "failed_login_timestamp": [
+      "Dec",
+      "10",
+      "06:21:59"
+    ]
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.6333
+  },
+  "usage": {
+    "wall_clock_s": 20.84,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 32548,
+    "total_output_tokens": 3074,
+    "total_cost": 0.0044844,
+    "raw_response": "{'attacker_ip': '214.255.90.27', 'compromised_user': 'git', 'initial_login_timestamp': ['Dec', '10', '06:22:32'], 'internal_login_timestamp': ['Dec', '10', '08:00:26'], 'failed_login_timestamp': ['Dec', '10', '06:21:59']}"
+  }
+}

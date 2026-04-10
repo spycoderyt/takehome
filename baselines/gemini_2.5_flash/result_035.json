@@ -1,0 +1,29 @@
+{
+  "case_id": "035",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 4,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "70.197.172.198",
+    "compromised_user": "test",
+    "stage2_timestamp": "Dec 10 06:00:22",
+    "stage3_timestamp": "Dec 10 06:00:25",
+    "reasoning": "Found 8 failed password attempts for user 'test' from external IP 70.197.172.198 between 06:00:02 and 06:00:19. This was followed by a successful login (Accepted password) for 'test' from the same IP at 06:00:22 (Stage 2). Subsequently, a new SSH session was initiated from an internal IP 192.168.1.149, successfully authenticating as 'test' at 06:00:25 (Stage 3, lateral movement)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 1.75,
+    "prompt_tokens": 8148,
+    "completion_tokens": 229,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"70.197.172.198\",\n  \"compromised_user\": \"test\",\n  \"stage2_timestamp\": \"Dec 10 06:00:22\",\n  \"stage3_timestamp\": \"Dec 10 06:00:25\",\n  \"reasoning\": \"Found 8 failed password attempts for user 'test' from external IP 70.197.172.198 between 06:00:02 and 06:00:19. This was followed by a successful login (Accepted password) for 'test' from the same IP at 06:00:22 (Stage 2). Subsequently, a new SSH session was initiated from an internal IP 192.168.1.149, successfully authenticating as 'test' at 06:00:25 (Stage 3, lateral movement).\"\n}\n```"
+  }
+}

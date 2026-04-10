@@ -1,0 +1,29 @@
+{
+  "case_id": "028",
+  "mode": "flat",
+  "model": "x-ai/grok-4-fast",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "80.137.27.39",
+    "compromised_user": "ubuntu",
+    "stage2_timestamp": "Dec 10 08:45:53",
+    "stage3_timestamp": "Dec 10 08:46:10",
+    "reasoning": "Found 8 failed attempts from 80.137.27.39 for invalid user ubuntu, then Accepted password for ubuntu at 08:45:53 from external IP 80.137.27.39, followed by lateral movement Accepted password for ubuntu from internal IP 172.16.0.11 at 08:46:10"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 33.02,
+    "prompt_tokens": 181996,
+    "completion_tokens": 3292,
+    "raw_response": "{\n  \"attacker_ip\": \"80.137.27.39\",\n  \"compromised_user\": \"ubuntu\",\n  \"stage2_timestamp\": \"Dec 10 08:45:53\",\n  \"stage3_timestamp\": \"Dec 10 08:46:10\",\n  \"reasoning\": \"Found 8 failed attempts from 80.137.27.39 for invalid user ubuntu, then Accepted password for ubuntu at 08:45:53 from external IP 80.137.27.39, followed by lateral movement Accepted password for ubuntu from internal IP 172.16.0.11 at 08:46:10\"\n}"
+  }
+}

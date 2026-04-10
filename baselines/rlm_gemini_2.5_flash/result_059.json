@@ -1,0 +1,32 @@
+{
+  "case_id": "059",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "N/A",
+    "compromised_user": "N/A",
+    "stage2_timestamp": "N/A",
+    "stage3_timestamp": "N/A",
+    "reasoning": "No complete 3-stage kill chain identified based on the provided rules. "
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 104.29,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 129489,
+    "total_output_tokens": 21073,
+    "total_cost": 0.07500277,
+    "raw_response": "{'attacker_ip': 'N/A', 'compromised_user': 'N/A', 'stage2_timestamp': 'N/A', 'stage3_timestamp': 'N/A', 'reasoning': 'No complete 3-stage kill chain identified based on the provided rules. '}"
+  }
+}

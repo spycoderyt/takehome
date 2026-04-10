@@ -1,0 +1,32 @@
+{
+  "case_id": "063",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 128,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "110.239.52.222",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:23",
+    "stage3_timestamp": "Dec 10 06:00:27",
+    "reasoning": "Stage 1 & 2 Identified: Attacker IP 110.239.52.222 brute-forced user guest and successfully logged in at Dec 10 06:00:23.\nStage 3 Identified: Lateral movement by compromised user guest from internal IP 172.16.0.79 at Dec 10 06:00:27."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 11.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 12800,
+    "total_output_tokens": 1835,
+    "total_cost": 0.007053469999999999,
+    "raw_response": "{'attacker_ip': '110.239.52.222', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 06:00:23', 'stage3_timestamp': 'Dec 10 06:00:27', 'reasoning': 'Stage 1 & 2 Identified: Attacker IP 110.239.52.222 brute-forced user guest and successfully logged in at Dec 10 06:00:23.\\nStage 3 Identified: Lateral movement by compromised user guest from internal IP 172.16.0.79 at Dec 10 06:00:27.'}"
+  }
+}

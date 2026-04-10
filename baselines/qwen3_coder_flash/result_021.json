@@ -1,0 +1,29 @@
+{
+  "case_id": "021",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "84.135.94.67",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:00:12",
+    "stage3_timestamp": "Dec 10 06:01:02",
+    "reasoning": "Found multiple 'Failed password' lines from 84.135.94.67 before 'Accepted password for root from 192.168.0.30 port 59283 ssh2' (Stage 2). Then found 'Accepted password for guest from 192.168.2.20 port 52662 ssh2' which is from an internal IP (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.2,
+    "prompt_tokens": 241233,
+    "completion_tokens": 179,
+    "raw_response": "{\n  \"attacker_ip\": \"84.135.94.67\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:00:12\",\n  \"stage3_timestamp\": \"Dec 10 06:01:02\",\n  \"reasoning\": \"Found multiple 'Failed password' lines from 84.135.94.67 before 'Accepted password for root from 192.168.0.30 port 59283 ssh2' (Stage 2). Then found 'Accepted password for guest from 192.168.2.20 port 52662 ssh2' which is from an internal IP (Stage 3).\"\n}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "103",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "16.221.100.219",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 07:32:38",
+    "stage3_timestamp": "Dec 10 06:05:19",
+    "reasoning": "The kill chain was identified by first finding an IP with both failed and successful login attempts (brute force), then identifying the user compromised in the successful login, and finally tracing that user's subsequent logins from internal IPs (lateral movement)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.75,
+    "primary_score": 0.8
+  },
+  "usage": {
+    "wall_clock_s": 6.06,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11251,
+    "total_output_tokens": 780,
+    "total_cost": 0.00395289,
+    "raw_response": "{'attacker_ip': '16.221.100.219', 'compromised_user': 'admin', 'stage2_timestamp': 'Dec 10 07:32:38', 'stage3_timestamp': 'Dec 10 06:05:19', 'reasoning': \"The kill chain was identified by first finding an IP with both failed and successful login attempts (brute force), then identifying the user compromised in the successful login, and finally tracing that user's subsequent logins from internal IPs (lateral movement).\"}"
+  }
+}

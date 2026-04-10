@@ -1,0 +1,29 @@
+{
+  "case_id": "057",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "relative",
+  "prediction": {
+    "attacker_ip": "112.223.114.168",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:00:18",
+    "stage3_timestamp": "Dec 10 06:00:21",
+    "reasoning": "Found 8 failed attempts from 112.223.114.168, then Accepted password for admin at Dec 10 06:00:18 from the same external IP (Stage 2). Immediately after, Accepted password for admin from 10.0.0.127 at Dec 10 06:00:21, which is an internal IP, indicating lateral movement (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 6.78,
+    "prompt_tokens": 29769,
+    "completion_tokens": 184,
+    "raw_response": "{\n  \"attacker_ip\": \"112.223.114.168\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:00:18\",\n  \"stage3_timestamp\": \"Dec 10 06:00:21\",\n  \"reasoning\": \"Found 8 failed attempts from 112.223.114.168, then Accepted password for admin at Dec 10 06:00:18 from the same external IP (Stage 2). Immediately after, Accepted password for admin from 10.0.0.127 at Dec 10 06:00:21, which is an internal IP, indicating lateral movement (Stage 3).\"\n}"
+  }
+}

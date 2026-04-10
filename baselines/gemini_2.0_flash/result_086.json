@@ -1,0 +1,30 @@
+{
+  "case_id": "086",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "140.179.235.252",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 07:34:53",
+    "stage3_timestamp": "Dec 10 07:47:39",
+    "reasoning": "Found 8 failed attempts from 140.179.235.252, then Accepted password for pi from internal IP 130.216.33.48 at 07:34:53, followed by lateral movement from internal IP 192.168.1.84 at 07:47:39"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.3333333333333333,
+    "primary_score": 0.4833,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.95,
+    "prompt_tokens": 249098,
+    "completion_tokens": 183,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"140.179.235.252\",\n  \"compromised_user\": \"pi\",\n  \"stage2_timestamp\": \"Dec 10 07:34:53\",\n  \"stage3_timestamp\": \"Dec 10 07:47:39\",\n  \"reasoning\": \"Found 8 failed attempts from 140.179.235.252, then Accepted password for pi from internal IP 130.216.33.48 at 07:34:53, followed by lateral movement from internal IP 192.168.1.84 at 07:47:39\"\n}\n```"
+  }
+}

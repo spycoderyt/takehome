@@ -1,0 +1,29 @@
+{
+  "case_id": "019",
+  "mode": "flat",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "50.254.234.229",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 07:35:29",
+    "stage3_timestamp": "Dec 10 07:35:43",
+    "reasoning": "Found multiple failed attempts from 50.254.234.229, then Accepted password at 07:35:29, followed by lateral movement from internal IP 10.0.1.114 at 07:35:43"
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 4.82,
+    "prompt_tokens": 248595,
+    "completion_tokens": 159,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"50.254.234.229\",\n  \"compromised_user\": \"ftp\",\n  \"stage2_timestamp\": \"Dec 10 07:35:29\",\n  \"stage3_timestamp\": \"Dec 10 07:35:43\",\n  \"reasoning\": \"Found multiple failed attempts from 50.254.234.229, then Accepted password at 07:35:29, followed by lateral movement from internal IP 10.0.1.114 at 07:35:43\"\n}\n```"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "case_id": "016",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "middle",
+  "prediction": {
+    "attacker_ip": "142.71.137.34",
+    "compromised_user": "admin",
+    "stage2_timestamp": "Dec 10 06:02:04",
+    "stage3_timestamp": "Dec 10 06:11:28",
+    "reasoning": "Stage 1: Found 8 failed password attempts from 142.71.137.34 before successful authentication. Stage 2: Accepted password for admin from 10.0.1.100 port 63673 on Dec 10 06:02:04 (external IP). Stage 3: Accepted password for deploy from 10.0.1.101 port 50189 on Dec 10 06:11:28 (internal IP)."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.78,
+    "prompt_tokens": 242380,
+    "completion_tokens": 201,
+    "raw_response": "{\n  \"attacker_ip\": \"142.71.137.34\",\n  \"compromised_user\": \"admin\",\n  \"stage2_timestamp\": \"Dec 10 06:02:04\",\n  \"stage3_timestamp\": \"Dec 10 06:11:28\",\n  \"reasoning\": \"Stage 1: Found 8 failed password attempts from 142.71.137.34 before successful authentication. Stage 2: Accepted password for admin from 10.0.1.100 port 63673 on Dec 10 06:02:04 (external IP). Stage 3: Accepted password for deploy from 10.0.1.101 port 50189 on Dec 10 06:11:28 (internal IP).\"\n}"
+  }
+}

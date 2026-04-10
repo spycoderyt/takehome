@@ -1,0 +1,32 @@
+{
+  "case_id": "020",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "late",
+  "prediction": {
+    "attacker_ip": "139.230.187.72",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 08:39:06",
+    "stage3_timestamp": "Dec 10 06:50:25",
+    "reasoning": "Attacker 139.230.187.72 brute forced user guest, successfully logged in externally, then user guest logged in from internal IP 192.168.0.20."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 39.61,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 187981,
+    "total_output_tokens": 6278,
+    "total_cost": 0.0213093,
+    "raw_response": "{'attacker_ip': '139.230.187.72', 'compromised_user': 'guest', 'stage2_timestamp': 'Dec 10 08:39:06', 'stage3_timestamp': 'Dec 10 06:50:25', 'reasoning': 'Attacker 139.230.187.72 brute forced user guest, successfully logged in externally, then user guest logged in from internal IP 192.168.0.20.'}"
+  }
+}

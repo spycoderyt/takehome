@@ -1,0 +1,29 @@
+{
+  "case_id": "051",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "11.212.51.221",
+    "compromised_user": "guest",
+    "stage2_timestamp": "Dec 10 06:00:26",
+    "stage3_timestamp": "Dec 10 06:00:27",
+    "reasoning": "Found 8 failed password attempts for 'guest' from external IP 11.212.51.221, then an accepted password for 'guest' from 11.212.51.221 at Dec 10 06:00:26 (Stage 2). This was followed by an accepted password for 'guest' from internal IP 172.16.0.117 at Dec 10 06:00:27 (Stage 3)."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 3.74,
+    "prompt_tokens": 116138,
+    "completion_tokens": 208,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"11.212.51.221\",\n  \"compromised_user\": \"guest\",\n  \"stage2_timestamp\": \"Dec 10 06:00:26\",\n  \"stage3_timestamp\": \"Dec 10 06:00:27\",\n  \"reasoning\": \"Found 8 failed password attempts for 'guest' from external IP 11.212.51.221, then an accepted password for 'guest' from 11.212.51.221 at Dec 10 06:00:26 (Stage 2). This was followed by an accepted password for 'guest' from internal IP 172.16.0.117 at Dec 10 06:00:27 (Stage 3).\"\n}\n```"
+  }
+}

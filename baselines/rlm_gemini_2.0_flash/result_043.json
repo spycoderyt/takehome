@@ -1,0 +1,32 @@
+{
+  "case_id": "043",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 16,
+  "position_variant": "absolute",
+  "prediction": {
+    "attacker_ip": "201.124.201.59",
+    "compromised_user": "deploy",
+    "stage2_timestamp": "Dec 10 06:00:24",
+    "stage3_timestamp": "Dec 10 06:00:27",
+    "reasoning": "The attacker IP 201.124.201.59 brute-forced the password for user deploy, successfully logged in, and then an internal IP also logged in as deploy."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 8.57,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 11824,
+    "total_output_tokens": 1378,
+    "total_cost": 0.0017335999999999999,
+    "raw_response": "{'attacker_ip': '201.124.201.59', 'compromised_user': 'deploy', 'stage2_timestamp': 'Dec 10 06:00:24', 'stage3_timestamp': 'Dec 10 06:00:27', 'reasoning': 'The attacker IP 201.124.201.59 brute-forced the password for user deploy, successfully logged in, and then an internal IP also logged in as deploy.'}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "050",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "whitespace_noise",
+  "context_length_k": 64,
+  "position_variant": "absolute",
+  "prediction": {
+    "timestamp": "Dec 10 06:00:31",
+    "ip": "172.16.0.237",
+    "line_num": 916
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 28.96,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 34764,
+    "total_output_tokens": 4766,
+    "total_cost": 0.01740293,
+    "raw_response": "Security Incident Analysis:\nPotential Brute Force Attacks Detected:\n- Source IP: 73.225.59.3, Failure Count: 8, Successful Logins: 1, Compromised Users: postgres\n\nPotential Lateral Movement Detected:\n- User: postgres\n  Details: [{'timestamp': 'Dec 10 06:00:31', 'ip': '172.16.0.237', 'line_num': 916}]"
+  }
+}

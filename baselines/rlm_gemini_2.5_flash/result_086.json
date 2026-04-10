@@ -1,0 +1,33 @@
+{
+  "case_id": "086",
+  "mode": "rlm",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "low",
+  "prediction": {
+    "attacker_ip": "1.1.1.1",
+    "compromised_user": "user1",
+    "stage2_timestamp": "Jan 1 00:00:04",
+    "stage3_timestamp": "Jan 1 00:00:05",
+    "reasoning": "Stage 1: Repeated 'Failed password' attempts for user 'user1' from external IP '1.1.1.1' observed before 'Jan 1 00:00:04'.\nStage 2: 'Accepted password' for user 'user1' from external IP '1.1.1.1' at 'Jan 1 00:00:04', indicating successful brute force.\nStage 3: 'Accepted password' for user 'user1' from internal IP '10.0.0.1' at 'Jan 1 00:00:05', indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 37.62,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 43641,
+    "total_output_tokens": 6205,
+    "total_cost": 0.02118304,
+    "raw_response": "{'attacker_ip': '1.1.1.1', 'compromised_user': 'user1', 'stage2_timestamp': 'Jan 1 00:00:04', 'stage3_timestamp': 'Jan 1 00:00:05', 'reasoning': \"Stage 1: Repeated 'Failed password' attempts for user 'user1' from external IP '1.1.1.1' observed before 'Jan 1 00:00:04'.\\nStage 2: 'Accepted password' for user 'user1' from external IP '1.1.1.1' at 'Jan 1 00:00:04', indicating successful brute force.\\nStage 3: 'Accepted password' for user 'user1' from internal IP '10.0.0.1' at 'Jan 1 00:00:05', indicating lateral movement.\"}"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "003",
+  "mode": "rlm_extended",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "217.223.109.67",
+    "compromised_user": "pi",
+    "stage2_timestamp": "Dec 10 06:26:07",
+    "stage3_timestamp": "Dec 10 06:26:20",
+    "reasoning": "The attack started with a brute-force attempt from IP 217.223.109.67, which led to the compromise of user 'pi'. A successful login (stage 2) occurred at Dec 10 06:26:07. Following this, lateral movement (stage 3) was detected with a login from an internal IP at Dec 10 06:26:20 using the compromised user's credentials."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 1.0,
+    "chain_completeness": 1.0,
+    "primary_score": 1.0
+  },
+  "usage": {
+    "wall_clock_s": 10.07,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 25593,
+    "total_output_tokens": 858,
+    "total_cost": 0.00653889,
+    "raw_response": "{'attacker_ip': '217.223.109.67', 'compromised_user': 'pi', 'stage2_timestamp': 'Dec 10 06:26:07', 'stage3_timestamp': 'Dec 10 06:26:20', 'reasoning': \"The attack started with a brute-force attempt from IP 217.223.109.67, which led to the compromise of user 'pi'. A successful login (stage 2) occurred at Dec 10 06:26:07. Following this, lateral movement (stage 3) was detected with a login from an internal IP at Dec 10 06:26:20 using the compromised user's credentials.\"}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "105",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {
+    "attacker_ip": "161.169.154.37",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:07:14",
+    "stage3_timestamp": "Dec 10 09:07:23",
+    "reasoning": "Found 8 failed attempts from 161.169.154.37, then Accepted password for root at Dec 10 06:07:14, followed by lateral movement from internal IP 192.168.0.10 at Dec 10 09:07:23"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 40.91,
+    "prompt_tokens": 245819,
+    "completion_tokens": 159,
+    "raw_response": "{\n  \"attacker_ip\": \"161.169.154.37\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:07:14\",\n  \"stage3_timestamp\": \"Dec 10 09:07:23\",\n  \"reasoning\": \"Found 8 failed attempts from 161.169.154.37, then Accepted password for root at Dec 10 06:07:14, followed by lateral movement from internal IP 192.168.0.10 at Dec 10 09:07:23\"\n}"
+  }
+}

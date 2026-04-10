@@ -1,0 +1,29 @@
+{
+  "case_id": "071",
+  "mode": "flat",
+  "model": "qwen/qwen3-coder-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "33.103.98.30",
+    "compromised_user": "root",
+    "stage2_timestamp": "Dec 10 06:00:11",
+    "stage3_timestamp": "Dec 10 06:08:02",
+    "reasoning": "Found 8 failed attempts from 33.103.98.30, then Accepted password for guest from 10.0.2.51 port 33208 ssh2 at 06:08:02, followed by lateral movement from internal IP 192.168.0.30 at 06:08:02"
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 42.23,
+    "prompt_tokens": 241599,
+    "completion_tokens": 167,
+    "raw_response": "{\n  \"attacker_ip\": \"33.103.98.30\",\n  \"compromised_user\": \"root\",\n  \"stage2_timestamp\": \"Dec 10 06:00:11\",\n  \"stage3_timestamp\": \"Dec 10 06:08:02\",\n  \"reasoning\": \"Found 8 failed attempts from 33.103.98.30, then Accepted password for guest from 10.0.2.51 port 33208 ssh2 at 06:08:02, followed by lateral movement from internal IP 192.168.0.30 at 06:08:02\"\n}"
+  }
+}

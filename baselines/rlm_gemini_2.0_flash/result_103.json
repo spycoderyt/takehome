@@ -1,0 +1,27 @@
+{
+  "case_id": "103",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "high",
+  "prediction": {},
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0,
+    "distractor_rejection": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 78.22,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 557041,
+    "total_output_tokens": 9464,
+    "total_cost": 0.05948970000000001,
+    "raw_response": "\n```repl\nimport re\n\ndef is_external_ip(ip):\n    return not (ip.startswith(\"10.\") or ip.startswith(\"192.168.\") or ip.startswith(\"172.16.\"))\n\nfailed_passwords = {}\nsuccessful_logins = {}\nlateral_movements = {}\n\nfor line in lines:\n    # Stage 1: Brute Force\n    if \"Failed password\" in line:\n        match = re.search(r\"Failed password for (\\w+) from (\\d+\\.\\d+\\.\\d+\\.\\d+)\", line)\n        if match:\n            user = match.group(1)\n            ip = match.group(2)\n            if is_external_ip(ip):\n                if ip not in failed_passwords:\n                    failed_passwords[ip] = []\n                failed_passwords[ip].append({\"user\": user, \"timestamp\": line.split()[0:3]})\n                #print(f\"Failed password attempt: IP={ip}, User={user}\")\n\n    # Stage 2: Successful Login (after Brute Force)\n    if \"Accepted password\" in line:\n        match = re.search(r\"Accepted password for (\\w+) from (\\d+\\.\\d+\\.\\d+\\.\\d+)\", line)\n        if match:\n            user = match.group(1)\n            ip = match.group(2)\n            is_ext = is_external_ip(ip)\n            if is_ext: #Check if it's an external IP first\n                in_fail = ip in failed_passwords\n                user_match = False\n                if in_fail:\n                    user_match = any(attempt[\"user\"] == user for attempt in failed_passwords[ip])\n\n                print(f\"Trying to match: user={user}, ip={ip}, is_ext={is_ext}, in_fail={in_fail}, user_match={user_match}\")\n                if in_fail:\n                    print(f\"Failed password attempts for {ip}: {failed_passwords[ip]}\")\n                print(f\"Accepted password line: {line.strip()}\")\n\n\n                if is_ext and in_fail and user_match:\n                    timestamp = line.split()[0:3]\n                    successful_logins[ip] = {\"user\": user, \"timestamp\": timestamp}\n                    print(f\"Successful login: IP={ip}, User={user}, Timestamp={' '.join(timestamp)}\")\n\n    # Stage 3: Lateral Movement (Internal IP login as compromised user)\n    if \"Accepted password\" in line:\n        match = re.search(r\"Accepted password for (\\w+) from (\\d+\\.\\d+\\.\\d+\\.\\d+)\", line)\n        if match:\n            user = match.group(1)\n            ip = match.group(2)\n            if not is_external_ip(ip):\n                for attacker_ip, login_info in successful_logins.items():\n                    if login_info[\"user\"] == user:\n                        timestamp = line.split()[0:3]\n                        lateral_movements[ip] = {\"user\": user, \"timestamp\": timestamp}\n                        print(f\"Lateral movement: IP={ip}, User={user}, Timestamp={' '.join(timestamp)}\")\n                        break\n\n# Find the kill chain\nanswer = None\nfor attacker_ip, login_info in successful_logins.items():\n    compromised_user = login_info[\"user\"]\n    stage2_timestamp = \" \".join(login_info[\"timestamp\"])\n\n    for internal_ip, lateral_info in lateral_movements.items():\n        if lateral_info[\"user\"] == compromised_user:\n            stage3_timestamp = \" \".join(lateral_info[\"timestamp\"])\n            answer = {\n                \"attacker_ip\": attacker_ip,\n                \"compromised_user\": compromised_user,\n                \"stage2_timestamp\": stage2_timestamp,\n                \"stage3_timestamp\": stage3_timestamp,\n                \"reasoning\": f\"The attacker with IP {attacker_ip} successfully logged in as user {compromised_user} after a brute force attack (Stage 2). Later, the same user {compromised_user} logged in from an internal IP {internal_ip} (Stage 3), indicating lateral movement.\"\n            }\n            break\n    if answer:\n        break\n\nif answer:\n    print(answer)\nelse:\n    answer = {}\n    print(\"No attack kill chain found.\")\n```"
+  }
+}

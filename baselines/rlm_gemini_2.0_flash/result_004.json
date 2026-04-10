@@ -1,0 +1,32 @@
+{
+  "case_id": "004",
+  "mode": "rlm",
+  "model": "google/gemini-2.0-flash-001",
+  "diagnostic": "evidence_position",
+  "context_length_k": 200,
+  "position_variant": "early",
+  "prediction": {
+    "attacker_ip": "33.59.131.125",
+    "compromised_user": "ftp",
+    "stage2_timestamp": "Dec 10 06:21:03",
+    "stage3_timestamp": "Dec 10 09:06:44",
+    "reasoning": "The attacker IP 33.59.131.125 had multiple failed login attempts for the user 'ftp'. A successful login was then recorded from the same IP for 'ftp' at Dec 10 06:21:03. Subsequently, a successful login for 'ftp' was recorded from the internal IP 192.168.0.40 at Dec 10 09:06:44, indicating lateral movement."
+  },
+  "scores": {
+    "attacker_ip": 1.0,
+    "compromised_user": 1.0,
+    "stage2_timestamp": 1.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.6666666666666666,
+    "primary_score": 0.8667
+  },
+  "usage": {
+    "wall_clock_s": 14.58,
+    "recursion_depth": null,
+    "total_iterations": null,
+    "total_input_tokens": 54225,
+    "total_output_tokens": 1808,
+    "total_cost": 0.0061457,
+    "raw_response": "{'attacker_ip': '33.59.131.125', 'compromised_user': 'ftp', 'stage2_timestamp': 'Dec 10 06:21:03', 'stage3_timestamp': 'Dec 10 09:06:44', 'reasoning': \"The attacker IP 33.59.131.125 had multiple failed login attempts for the user 'ftp'. A successful login was then recorded from the same IP for 'ftp' at Dec 10 06:21:03. Subsequently, a successful login for 'ftp' was recorded from the internal IP 192.168.0.40 at Dec 10 09:06:44, indicating lateral movement.\"}"
+  }
+}

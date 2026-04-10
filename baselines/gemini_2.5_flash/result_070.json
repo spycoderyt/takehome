@@ -1,0 +1,29 @@
+{
+  "case_id": "070",
+  "mode": "flat",
+  "model": "google/gemini-2.5-flash",
+  "diagnostic": "semantic_distractor",
+  "context_length_k": 200,
+  "position_variant": "none",
+  "prediction": {
+    "attacker_ip": "3.232.193.110",
+    "compromised_user": "postgres",
+    "stage2_timestamp": "Dec 10 06:02:50",
+    "stage3_timestamp": "Dec 10 06:03:20",
+    "reasoning": "The IP 3.232.193.110 made multiple failed login attempts for user 'postgres' (Dec 10 06:00:58, Dec 10 06:02:50). It then successfully authenticated as 'postgres' at Dec 10 06:03:20. This is followed by a lateral movement from an internal IP 10.0.0.10 at Dec 10 06:03:20, also for user 'postgres'."
+  },
+  "scores": {
+    "attacker_ip": 0.0,
+    "compromised_user": 0.0,
+    "stage2_timestamp": 0.0,
+    "stage3_timestamp": 0.0,
+    "chain_completeness": 0.0,
+    "primary_score": 0.0
+  },
+  "usage": {
+    "wall_clock_s": 4.89,
+    "prompt_tokens": 247410,
+    "completion_tokens": 214,
+    "raw_response": "```json\n{\n  \"attacker_ip\": \"3.232.193.110\",\n  \"compromised_user\": \"postgres\",\n  \"stage2_timestamp\": \"Dec 10 06:02:50\",\n  \"stage3_timestamp\": \"Dec 10 06:03:20\",\n  \"reasoning\": \"The IP 3.232.193.110 made multiple failed login attempts for user 'postgres' (Dec 10 06:00:58, Dec 10 06:02:50). It then successfully authenticated as 'postgres' at Dec 10 06:03:20. This is followed by a lateral movement from an internal IP 10.0.0.10 at Dec 10 06:03:20, also for user 'postgres'.\"\n}\n```"
+  }
+}
